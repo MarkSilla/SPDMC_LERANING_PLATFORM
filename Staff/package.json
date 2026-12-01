@@ -1,0 +1,29 @@
+{
+  "name": "my-react-app",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:staff": "vite --config vite.staff.config.js",
+    "build": "vite build",
+    "build:staff": "vite build --mode staff",
+    "format": "prettier --write \"package.json\" \"src/**/*.{js,jsx,css}\" \"vite*.js\" \"index.html\" \"README.md\" \"../Backend/src/**/*.js\" \"../Backend/package.json\" \"../User/src/**/*.{js,jsx,css}\" \"../User/vite*.js\" \"../User/index.html\" \"../User/README.md\" \"../User/package.json\"",
+    "lint": "oxlint",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "axios": "^1.21.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "oxlint": "^1.94.0",
+    "prettier": "^3.10.1",
+    "vite": "^8.4.0"
+  }
+}
