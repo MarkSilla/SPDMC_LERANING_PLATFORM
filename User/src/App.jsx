@@ -1,5 +1,6 @@
 import { BrowserRouter, Route, Routes, useLocation } from "react-router-dom";
 import SiteLayout from "./components/layout/SiteLayout";
+import ScrollToTop from "./components/layout/ScrollToTop";
 import HomePage from "./pages/HomePage";
 import VideoLibraryPage from "./pages/videos/VideoLibraryPage";
 import VideoPage from "./pages/videos/VideoPage";
@@ -46,6 +47,7 @@ function AppRoutes() {
 export default function App() {
   return (
     <BrowserRouter>
+      <ScrollToTop />
       <AppRoutes />
     </BrowserRouter>
   );

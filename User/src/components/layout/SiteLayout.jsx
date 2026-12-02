@@ -1,6 +1,7 @@
 ﻿import { Link, NavLink, Outlet } from "react-router-dom";
 import { useEffect, useState } from "react";
 import Brand from "../brand/Brand";
+import NavIcon from "./NavIcon";
 import { clinic, clinicHours } from "../../data/clinic";
 import shortLogo from "../../assets/Short_Logo.png";
 export default function SiteLayout() {
@@ -71,22 +72,28 @@ export default function SiteLayout() {
               </button>
             </div>
             <NavLink to="/" onClick={closeMenu}>
-              Home
+              <NavIcon name="home" />
+              <span>Home</span>
             </NavLink>
             <NavLink to="/videos" onClick={closeMenu}>
-              Video library
+              <NavIcon name="videos" />
+              <span>Video library</span>
             </NavLink>
             <NavLink to="/health-awareness" onClick={closeMenu}>
-              Health gallery
+              <NavIcon name="gallery" />
+              <span>Health gallery</span>
             </NavLink>
             <NavLink to="/clinic-highlights" onClick={closeMenu}>
-              Clinic highlights
+              <NavIcon name="highlights" />
+              <span>Clinic highlights</span>
             </NavLink>
             <NavLink to="/about" onClick={closeMenu}>
-              About
+              <NavIcon name="about" />
+              <span>About</span>
             </NavLink>
             <NavLink to="/contact" onClick={closeMenu}>
-              Contact
+              <NavIcon name="contact" />
+              <span>Contact</span>
             </NavLink>
           </nav>
         </div>

@@ -53,7 +53,7 @@ export default function ContactPage() {
             rel="noreferrer"
             href={`https://www.google.com/maps/dir/?api=1&destination=${clinic.coordinates}`}
           >
-            Get directions <span aria-hidden="true">â†’</span>
+            Get directions <span aria-hidden="true">&rarr;</span>
           </a>
         </div>
 
