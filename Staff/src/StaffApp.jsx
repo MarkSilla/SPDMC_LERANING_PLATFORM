@@ -13,6 +13,8 @@ import StaffAnalyticsPage from './pages/staff/StaffAnalyticsPage.jsx'
 import StaffDashboardPage from './pages/staff/StaffDashboardPage'
 import StaffLoginPage from './pages/staff/StaffLoginPage'
 import StaffVideoUploadPage from './pages/staff/StaffVideoUploadPage'
+import StaffGalleryPage from './pages/staff/StaffGalleryPage'
+import StaffHighlightsPage from './pages/staff/StaffHighlightsPage'
 
 function StaffShell() {
   const navigate = useNavigate()
@@ -51,6 +53,12 @@ function StaffShell() {
           <NavLink to="/staff/videos/new">
             <span aria-hidden="true">+</span> Upload video
           </NavLink>
+          <NavLink to="/staff/health-gallery">
+            <span aria-hidden="true">G</span> Health gallery
+          </NavLink>
+          <NavLink to="/staff/clinic-highlights">
+            <span aria-hidden="true">H</span> Clinic highlights
+          </NavLink>
         </nav>
         <div className="staff-sidebar-bottom">
           <span>Signed in as {user.name || 'staff'}</span>
@@ -76,6 +84,8 @@ export default function StaffApp() {
           <Route path="/staff" element={<StaffDashboardPage />} />
           <Route path="/staff/analytics" element={<StaffAnalyticsPage />} />
           <Route path="/staff/videos/new" element={<StaffVideoUploadPage />} />
+          <Route path="/staff/health-gallery" element={<StaffGalleryPage />} />
+          <Route path="/staff/clinic-highlights" element={<StaffHighlightsPage />} />
         </Route>
         <Route path="*" element={<Navigate to="/staff/login" replace />} />
       </Routes>

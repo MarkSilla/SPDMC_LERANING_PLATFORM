@@ -10,6 +10,7 @@ export default function VideoPlayer({ source, title, poster }) {
         src={media.embedUrl}
         title={title}
         loading="lazy"
+        scrolling="no"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
         allowFullScreen
         referrerPolicy="strict-origin-when-cross-origin"

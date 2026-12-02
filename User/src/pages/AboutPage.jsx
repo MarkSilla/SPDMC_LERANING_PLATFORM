@@ -1,5 +1,5 @@
 import { clinic } from "../data/clinic";
-import doctorPortrait from "../assets/Doctor_Hero.jpg";
+import doctorPortrait from "../assets/Doctor_Portrait.jpg";
 
 const healthConcerns = [
   "Heart disease",
@@ -58,7 +58,7 @@ export default function AboutPage() {
           alt="Dr. Samuel P. Dizon"
         />
         <div>
-          <small>ABOUT SPDMC</small>
+          <small>ABOUT SAMUEL P. DIZON CLINIC (SPDMC)</small>
           <h1>
             Medicine that sees <em>the whole you.</em>
           </h1>
@@ -78,7 +78,8 @@ export default function AboutPage() {
       </main>
 
       <section className="clinic-programs" aria-labelledby="program-title">
-        <div className="clinic-programs-inner">
+        <div className="clinic-programs-inner clinic-programs-layout">
+          <div className="programs-column">
           <header className="program-heading">
             <small>SPDMC PROGRAMS</small>
             <h2 id="program-title">
@@ -100,11 +101,14 @@ export default function AboutPage() {
             </ul>
           </div>
 
-          <div className="services-heading">
-            <small>CLINIC SERVICES</small>
-            <h3>Services offered</h3>
           </div>
-          <div className="services-grid">
+
+          <div className="services-column">
+            <div className="services-heading">
+              <small>CLINIC SERVICES</small>
+              <h3>Services offered</h3>
+            </div>
+            <div className="services-grid">
             {services.map((service) => (
               <article className="service-card" key={service.title}>
                 <h4>{service.title}</h4>
@@ -115,6 +119,7 @@ export default function AboutPage() {
                 </ul>
               </article>
             ))}
+            </div>
           </div>
         </div>
       </section>

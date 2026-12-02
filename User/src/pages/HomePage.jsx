@@ -5,6 +5,9 @@ import { clinic } from "../data/clinic";
 import HoursTable from "../components/clinic/HoursTable";
 import ClinicStatusBar from "../components/clinic/ClinicStatusBar";
 import VideoCard from "../components/videos/VideoCard";
+import AwarenessPreviewSection from "../components/awareness/AwarenessPreviewSection";
+import HighlightsPreviewSection from "../components/highlights/HighlightsPreviewSection";
+import clinicLocationImage from "../assets/Clinic_Loc.jpg";
 export default function HomePage() {
   const [videos, setVideos] = useState([]);
   useEffect(() => {
@@ -14,7 +17,7 @@ export default function HomePage() {
       .catch(() => {});
   }, []);
   return (
-    <main>
+    <main className="home-page">
       <section className="hero">
         <div>
           <small>CARE THAT SEES THE WHOLE YOU</small>
@@ -40,7 +43,7 @@ export default function HomePage() {
         <span>GUIDANCE WITH CARE</span>
       </section>
       <section className="section">
-        <div className="section-title">
+        <div className="section-title home-section-title">
           <div>
             <small>LEARN WITH SPDMC</small>
             <h2>Knowledge for your wellbeing journey.</h2>
@@ -57,12 +60,24 @@ export default function HomePage() {
           <p className="empty">New clinic videos are coming soon.</p>
         )}
       </section>
+      <AwarenessPreviewSection />
+      <HighlightsPreviewSection />
       <section className="visit">
         <div>
-          <small>VISIT THE CLINIC</small>
-          <h2>Care, close to home.</h2>
+          <div className="home-section-heading">
+            <small>VISIT THE CLINIC</small>
+            <h2>Care, close to home.</h2>
+          </div>
           <p>{clinic.address}</p>
-          <Link to="/contact">Plan your visit →</Link>
+          <img
+            className="visit-clinic-photo"
+            src={clinicLocationImage}
+            alt="Outside view of the SPDMC clinic"
+            loading="lazy"
+          />
+          <Link className="visit-plan-link" to="/contact">
+            Plan your visit →
+          </Link>
         </div>
         <HoursTable />
       </section>

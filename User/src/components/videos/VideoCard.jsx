@@ -1,13 +1,17 @@
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { detectMediaLink } from "../../utils/mediaLink";
 
 export default function VideoCard({ video }) {
+  const location = useLocation();
+  const returnTo = `${location.pathname}${location.search}`;
   const media = detectMediaLink(video.videoUrl);
   const hasEmbed = ["facebook", "youtube"].includes(media.provider);
 
   return (
     <article className="video-card">
-      <div className="video-card-preview">
+      <div
+        className={`video-card-preview${media.isPortrait ? " is-portrait" : ""}${hasEmbed ? " is-embedded" : ""}`}
+      >
         {video.thumbnailUrl ? (
           <img
             src={video.thumbnailUrl}
@@ -19,6 +23,7 @@ export default function VideoCard({ video }) {
             src={media.embedUrl}
             title={`${video.title} preview`}
             loading="lazy"
+            scrolling="no"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
             allowFullScreen
             referrerPolicy="strict-origin-when-cross-origin"
@@ -37,16 +42,27 @@ export default function VideoCard({ video }) {
         <Link
           className="video-card-open"
           to={`/video/${video._id}`}
+          state={{ backgroundLocation: location, from: returnTo }}
           aria-label={`Open video preview: ${video.title}`}
         >
           <span aria-hidden="true">▶</span>
         </Link>
       </div>
       <div className="video-card-content">
-        <small>{video.category}</small>
+        <small className="awareness-topic">{video.category}</small>
         <h3>
-          <Link to={`/video/${video._id}`}>{video.title}</Link>
+          <Link
+            to={`/video/${video._id}`}
+            state={{ backgroundLocation: location, from: returnTo }}
+          >
+            {video.title}
+          </Link>
         </h3>
+        {video.description && (
+          <p className="awareness-summary video-card-description">
+            {video.description}
+          </p>
+        )}
         <p>{(video.views || 0).toLocaleString()} views · SPDMC</p>
       </div>
     </article>

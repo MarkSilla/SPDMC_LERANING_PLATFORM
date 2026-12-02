@@ -1,4 +1,3 @@
-
 require("dotenv").config();
 
 const express = require("express");
@@ -9,6 +8,10 @@ const rateLimit = require("express-rate-limit");
 const authRoutes = require("./routes/auth");
 const videoRoutes = require("./routes/videos");
 const adminVideoRoutes = require("./routes/adminVideos");
+const galleryRoutes = require("./routes/gallery");
+const adminGalleryRoutes = require("./routes/adminGallery");
+const highlightRoutes = require("./routes/highlights");
+const adminHighlightRoutes = require("./routes/adminHighlights");
 
 const Message = require("./models/Message");
 const { auth, admin } = require("./middleware/auth");
@@ -41,7 +44,7 @@ app.use(
 
       return done(new Error("Origin is not allowed by CORS."));
     },
-  })
+  }),
 );
 
 app.use(express.json({ limit: "1mb" }));
@@ -60,7 +63,7 @@ app.use(
   rateLimit({
     windowMs: 15 * 60 * 1000,
     limit: 300,
-  })
+  }),
 );
 
 // Health Check
@@ -79,6 +82,12 @@ app.use("/api/videos", videoRoutes);
 
 // Admin Video Routes
 app.use("/api/admin/videos", adminVideoRoutes);
+
+// Public health awareness gallery and staff management routes
+app.use("/api/gallery", galleryRoutes);
+app.use("/api/admin/gallery", adminGalleryRoutes);
+app.use("/api/highlights", highlightRoutes);
+app.use("/api/admin/highlights", adminHighlightRoutes);
 
 // Categories Route
 app.get("/api/categories", async (req, res, next) => {

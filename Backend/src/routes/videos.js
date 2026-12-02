@@ -10,7 +10,10 @@ router.get("/", async (req, res) => {
   res.json({ videos });
 });
 router.get("/:id", async (req, res) => {
-  const video = await Video.findOne({ _id: req.params.id, published: true });
+  const video = await Video.findOne({
+    _id: req.params.id,
+    published: true,
+  }).populate("createdBy", "name role");
   if (!video) return res.status(404).json({ message: "Video not found." });
   Video.updateOne({ _id: video.id }, { $inc: { views: 1 } }).exec();
   res.json({ video });

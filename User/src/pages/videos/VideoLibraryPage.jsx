@@ -20,7 +20,7 @@ export default function VideoLibraryPage() {
       `${v.title} ${v.description}`.toLowerCase().includes(q.toLowerCase()),
   );
   return (
-    <main className="page">
+    <main className="page video-library-page">
       <small>THE SPDMC VIDEO LIBRARY</small>
       <h1>
         Learn something <em>good for you.</em>
