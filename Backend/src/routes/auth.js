@@ -1,11 +1,31 @@
 const router = require("express").Router();
+const rateLimit = require("express-rate-limit");
 const jwt = require("jsonwebtoken");
 const User = require("../models/User");
-router.post("/login", async (req, res) => {
-  const email = String(req.body.email || "")
+
+const loginRateLimit = rateLimit({
+  windowMs: 15 * 60 * 1000,
+  limit: 10,
+  standardHeaders: true,
+  legacyHeaders: false,
+  handler: (req, res) =>
+    res.status(429).json({ message: "Too many login attempts. Please try again later." }),
+});
+const registerRateLimit = rateLimit({
+  windowMs: 60 * 60 * 1000,
+  limit: 5,
+  standardHeaders: true,
+  legacyHeaders: false,
+  handler: (req, res) =>
+    res.status(429).json({ message: "Too many registration attempts. Please try again later." }),
+});
+
+router.post("/login", loginRateLimit, async (req, res) => {
+  const body = req.body || {};
+  const email = String(body.email || "")
       .trim()
       .toLowerCase(),
-    password = String(req.body.password || "");
+    password = String(body.password || "");
   if (!email || !password)
     return res
       .status(400)
@@ -21,13 +41,17 @@ router.post("/login", async (req, res) => {
     user: { id: user.id, name: user.name, email: user.email, role: user.role },
   });
 });
-module.exports = router;
-router.post("/register", async (req, res) => {
-  const name = String(req.body.name || "").trim(),
-    email = String(req.body.email || "")
+router.post("/register", registerRateLimit, async (req, res) => {
+  if (process.env.ALLOW_PUBLIC_REGISTRATION !== "true") {
+    return res.status(403).json({ message: "Public registration is disabled." });
+  }
+
+  const body = req.body || {};
+  const name = String(body.name || "").trim(),
+    email = String(body.email || "")
       .trim()
       .toLowerCase(),
-    password = String(req.body.password || "");
+    password = String(body.password || "");
   if (
     name.length < 2 ||
     name.length > 100 ||

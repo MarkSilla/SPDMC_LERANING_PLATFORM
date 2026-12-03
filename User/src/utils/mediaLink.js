@@ -48,7 +48,10 @@ export function detectMediaLink(input = "") {
     return {
       provider: "facebook",
       embedUrl: `https://www.facebook.com/plugins/video.php?href=${encodeURIComponent(url.href)}&show_text=false&width=720`,
-      isPortrait: /\/(?:share\/r|reel)\//i.test(url.pathname),
+      // Facebook share/reel URLs do not reliably reveal the video's aspect ratio.
+      // Keep the responsive plugin in its native landscape frame to avoid tall
+      // containers with a large black area below landscape videos.
+      isPortrait: false,
     };
   }
 

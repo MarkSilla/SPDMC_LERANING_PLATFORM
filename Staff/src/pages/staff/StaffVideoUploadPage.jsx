@@ -12,7 +12,13 @@ export default function StaffVideoUploadPage() {
   const [categories, setCategories] = useState(videoCategories)
   const [source, setSource] = useState('')
   const [file, setFile] = useState(null)
-  const [form, setForm] = useState({ title: '', description: '', category: '', published: false })
+  const [form, setForm] = useState({
+    title: '',
+    description: '',
+    category: '',
+    orientation: 'auto',
+    published: false,
+  })
   const [error, setError] = useState('')
   const [saving, setSaving] = useState(false)
   useEffect(() => {
@@ -119,6 +125,18 @@ export default function StaffVideoUploadPage() {
               </option>
             ))}
           </select>
+        </label>
+        <label>
+          Video layout
+          <select name="orientation" value={form.orientation} onChange={update}>
+            <option value="auto">Auto detect when available</option>
+            <option value="landscape">Landscape (wide)</option>
+            <option value="portrait">Portrait (vertical)</option>
+          </select>
+          <small>
+            Facebook does not share reliable video dimensions. Choose Portrait or Landscape
+            when Auto does not match the original video.
+          </small>
         </label>
         <fieldset className="media-source-group">
           <legend>Video source</legend>

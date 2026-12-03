@@ -13,6 +13,7 @@ import StaffAnalyticsPage from './pages/staff/StaffAnalyticsPage.jsx'
 import StaffDashboardPage from './pages/staff/StaffDashboardPage'
 import StaffLoginPage from './pages/staff/StaffLoginPage'
 import StaffVideoUploadPage from './pages/staff/StaffVideoUploadPage'
+import StaffVideoEditPage from './pages/staff/StaffVideoEditPage'
 import StaffGalleryPage from './pages/staff/StaffGalleryPage'
 import StaffHighlightsPage from './pages/staff/StaffHighlightsPage'
 
@@ -84,6 +85,7 @@ export default function StaffApp() {
           <Route path="/staff" element={<StaffDashboardPage />} />
           <Route path="/staff/analytics" element={<StaffAnalyticsPage />} />
           <Route path="/staff/videos/new" element={<StaffVideoUploadPage />} />
+          <Route path="/staff/videos/:id/edit" element={<StaffVideoEditPage />} />
           <Route path="/staff/health-gallery" element={<StaffGalleryPage />} />
           <Route path="/staff/clinic-highlights" element={<StaffHighlightsPage />} />
         </Route>

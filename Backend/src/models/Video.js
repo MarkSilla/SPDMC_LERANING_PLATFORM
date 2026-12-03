@@ -7,6 +7,12 @@ const schema = new mongoose.Schema(
     videoUrl: { type: String, required: true },
     thumbnailUrl: { type: String, default: "" },
     duration: { type: String, default: "" },
+    orientation: {
+      type: String,
+      enum: ["auto", "landscape", "portrait"],
+      // Existing videos predate the orientation setting; show those as portrait.
+      default: "portrait",
+    },
     views: { type: Number, default: 0 },
     published: { type: Boolean, default: false },
     createdBy: { type: mongoose.Schema.Types.ObjectId, ref: "User" },

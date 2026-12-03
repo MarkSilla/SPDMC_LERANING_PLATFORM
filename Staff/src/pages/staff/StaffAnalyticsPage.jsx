@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useState } from 'react'
 import { Link, Navigate } from 'react-router-dom'
 import { api } from '../../api/client'
 
@@ -10,30 +10,18 @@ export default function StaffAnalyticsPage() {
   useEffect(() => {
     if (user?.role !== 'admin') return
     api
-      .get('/admin/dashboard')
+      .get('/admin/analytics')
       .then((response) => setData(response.data))
       .catch((requestError) =>
         setError(requestError.response?.data?.message || 'Unable to load analytics.'),
       )
   }, [])
 
-  const videos = data?.videos || []
-  const publishedVideos = videos.filter((video) => video.published)
   const totalViews = data?.stats?.totalViews || 0
-  const averageViews = publishedVideos.length ? Math.round(totalViews / publishedVideos.length) : 0
-
-  const categories = useMemo(() => {
-    const summary = publishedVideos.reduce((result, video) => {
-      const name = video.category || 'Uncategorized'
-      result[name] ||= { name, videos: 0, views: 0 }
-      result[name].videos += 1
-      result[name].views += video.views || 0
-      return result
-    }, {})
-    return Object.values(summary).sort((a, b) => b.views - a.views)
-  }, [data])
-
-  const topVideos = [...publishedVideos].sort((a, b) => (b.views || 0) - (a.views || 0)).slice(0, 5)
+  const averageViews = data?.stats?.averageViews || 0
+  const publishedVideos = data?.stats?.publishedVideos || 0
+  const categories = data?.categories || []
+  const topVideos = data?.topVideos || []
   const highestCategoryViews = Math.max(...categories.map((category) => category.views), 0)
 
   if (user?.role !== 'admin') return <Navigate to="/staff/login" replace />
@@ -63,7 +51,7 @@ export default function StaffAnalyticsPage() {
           <section className="staff-stats staff-stats-4" aria-label="Video summary">
             <article>
               <span>Published videos</span>
-              <b>{publishedVideos.length}</b>
+              <b>{publishedVideos}</b>
             </article>
             <article>
               <span>Total views</span>

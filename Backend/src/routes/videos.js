@@ -9,6 +9,9 @@ router.get("/", async (req, res) => {
   const videos = await Video.find(filter).sort({ createdAt: -1 }).limit(limit);
   res.json({ videos });
 });
+router.get("/meta/categories", async (req, res) =>
+  res.json({ categories: await Category.find().sort({ name: 1 }) }),
+);
 router.get("/:id", async (req, res) => {
   const video = await Video.findOne({
     _id: req.params.id,
@@ -18,9 +21,6 @@ router.get("/:id", async (req, res) => {
   Video.updateOne({ _id: video.id }, { $inc: { views: 1 } }).exec();
   res.json({ video });
 });
-router.get("/meta/categories", async (req, res) =>
-  res.json({ categories: await Category.find().sort({ name: 1 }) }),
-);
 router.post("/", auth, admin, async (req, res) => {
   const video = await Video.create({ ...req.body, createdBy: req.user.id });
   res.status(201).json({ video });

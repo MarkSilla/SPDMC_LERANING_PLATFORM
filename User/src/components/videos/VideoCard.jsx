@@ -5,12 +5,15 @@ export default function VideoCard({ video }) {
   const location = useLocation();
   const returnTo = `${location.pathname}${location.search}`;
   const media = detectMediaLink(video.videoUrl);
+  const isPortrait =
+    video.orientation === "portrait" ||
+    (video.orientation !== "landscape" && media.isPortrait);
   const hasEmbed = ["facebook", "youtube"].includes(media.provider);
 
   return (
     <article className="video-card">
       <div
-        className={`video-card-preview${media.isPortrait ? " is-portrait" : ""}${hasEmbed ? " is-embedded" : ""}`}
+        className={`video-card-preview${isPortrait ? " is-portrait" : ""}${hasEmbed ? " is-embedded" : ""}`}
       >
         {video.thumbnailUrl ? (
           <img

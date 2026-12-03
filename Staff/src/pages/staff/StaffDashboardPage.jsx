@@ -9,13 +9,26 @@ export default function StaffDashboardPage() {
     stats: { totalVideos: 0, totalViews: 0, categories: 0 },
   })
   const [error, setError] = useState('')
-  const load = () =>
+  const [savingLayout, setSavingLayout] = useState('')
+  const [page, setPage] = useState(1)
+  const [pagination, setPagination] = useState({ page: 1, totalPages: 1, totalItems: 0 })
+  const load = (requestedPage = page) =>
     api
-      .get('/admin/dashboard')
-      .then((r) => setData(r.data))
+      .get('/admin/dashboard', { params: { page: requestedPage } })
+      .then((r) => {
+        setData(r.data)
+        setError('')
+        const nextPagination = r.data.pagination || {
+          page: requestedPage,
+          totalPages: 1,
+          totalItems: 0,
+        }
+        setPagination(nextPagination)
+        setPage(nextPagination.page)
+      })
       .catch((e) => setError(e.response?.data?.message || 'Unable to load the staff dashboard.'))
   useEffect(() => {
-    if (user?.role === 'admin') load()
+    if (user?.role === 'admin') load(1)
   }, [])
   if (user?.role !== 'admin') return <Navigate to="/staff/login" replace />
   const togglePublish = async (video) => {
@@ -24,6 +37,18 @@ export default function StaffDashboardPage() {
       load()
     } catch {
       setError('Could not update publishing status.')
+    }
+  }
+  const updateLayout = async (video, orientation) => {
+    setSavingLayout(video._id)
+    setError('')
+    try {
+      await api.patch(`/admin/videos/${video._id}`, { orientation })
+      await load()
+    } catch {
+      setError('Could not update this video layout.')
+    } finally {
+      setSavingLayout('')
     }
   }
   const remove = async (video) => {
@@ -82,6 +107,22 @@ export default function StaffDashboardPage() {
                 <span className={`staff-status ${video.published ? 'published' : ''}`}>
                   {video.published ? 'Published' : 'Draft'}
                 </span>
+                <label className="staff-video-layout">
+                  <span>Layout</span>
+                  <select
+                    aria-label={`Video layout for ${video.title}`}
+                    value={video.orientation || 'portrait'}
+                    disabled={savingLayout === video._id}
+                    onChange={(event) => updateLayout(video, event.target.value)}
+                  >
+                    <option value="auto">Auto</option>
+                    <option value="landscape">Landscape</option>
+                    <option value="portrait">Portrait</option>
+                  </select>
+                </label>
+                <Link className="staff-edit-link" to={`/staff/videos/${video._id}/edit`}>
+                  Edit
+                </Link>
                 <button onClick={() => togglePublish(video)}>
                   {video.published ? 'Unpublish' : 'Publish'}
                 </button>
@@ -98,6 +139,17 @@ export default function StaffDashboardPage() {
             <Link to="/staff/videos/new">Add your first video →</Link>
           </div>
         )}
+        <nav className="staff-pagination" aria-label="Video pages">
+          <button disabled={page <= 1} onClick={() => load(page - 1)}>
+            Previous
+          </button>
+          <span>
+            Page {pagination.page} of {pagination.totalPages} · {pagination.totalItems} videos
+          </span>
+          <button disabled={page >= pagination.totalPages} onClick={() => load(page + 1)}>
+            Next
+          </button>
+        </nav>
       </section>
     </main>
   )
