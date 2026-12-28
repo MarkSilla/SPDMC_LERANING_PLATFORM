@@ -12,13 +12,13 @@ export default function AdminDashboardPage() {
   }, []);
   if (!user) return <Navigate to="/admin/login" />;
   return (
-    <main className="page">
-      <small>SPDMC ADMIN</small>
-      <h1>Video dashboard</h1>
-      <Link className="button" to="/admin/videos/new">
+    <main className="min-h-[65vh] w-full px-3 py-12 sm:px-5 md:py-[70px]">
+      <small className="text-[11px] font-bold tracking-[0.13em] text-spdmc-dark">SPDMC ADMIN</small>
+      <h1 className="my-5 font-serif text-[clamp(38px,5vw,60px)] font-medium leading-[1.1] tracking-[-0.03em]">Video dashboard</h1>
+      <Link className="mb-4 inline-block rounded-[7px] bg-spdmc-green px-[18px] py-[13px] text-sm font-semibold text-white" to="/admin/videos/new">
         Add video
       </Link>
-      <button
+      <button className="ml-3 rounded-md border border-[#dce5dd] px-4 py-2 text-sm text-[#405146] hover:bg-[#f5f9f4]"
         onClick={() => {
           setToken("");
           localStorage.removeItem("spdmc-user");
@@ -28,10 +28,10 @@ export default function AdminDashboardPage() {
         Sign out
       </button>
       {v.map((x) => (
-        <article className="admin-row" key={x._id}>
+        <article className="border-b border-[#e8eee9] p-4" key={x._id}>
           <b>{x.title}</b> · {x.category} ·{" "}
           {x.published ? "Published" : "Draft"}{" "}
-          <Link to={`/admin/videos/${x._id}/edit`}>Edit</Link>
+          <Link className="ml-3 font-semibold text-spdmc-dark underline underline-offset-2" to={`/admin/videos/${x._id}/edit`}>Edit</Link>
         </article>
       ))}
     </main>

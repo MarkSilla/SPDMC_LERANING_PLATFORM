@@ -1,0 +1,2641 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 1.4,
+  "n": 1,
+  "nvar": 1,
+  "text": "WT",
+  "conf": 0.91,
+  "variants": [
+   [
+    "wt",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 1,
+  "start": 1.6,
+  "end": 2.6,
+  "n": 1,
+  "nvar": 1,
+  "text": "CREATININE NA NAG",
+  "conf": 0.95,
+  "variants": [
+   [
+    "creatininena nag",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 2,
+  "start": 2.8,
+  "end": 3.0,
+  "n": 1,
+  "nvar": 1,
+  "text": "WINORMAL NA PO",
+  "conf": 0.9,
+  "variants": [
+   [
+    "winormalnapo",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 3,
+  "start": 3.2,
+  "end": 4.6,
+  "n": 1,
+  "nvar": 1,
+  "text": "J",
+  "conf": 0.83,
+  "variants": [
+   [
+    "j",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 4,
+  "start": 5.2,
+  "end": 5.8,
+  "n": 1,
+  "nvar": 1,
+  "text": "W-TI U",
+  "conf": 0.68,
+  "variants": [
+   [
+    "wti u",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 5,
+  "start": 6.0,
+  "end": 6.2,
+  "n": 1,
+  "nvar": 1,
+  "text": "WTHELLO PO GOOD",
+  "conf": 0.95,
+  "variants": [
+   [
+    "wthellopogood",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 6,
+  "start": 6.4,
+  "end": 7.0,
+  "n": 2,
+  "nvar": 1,
+  "text": "AFTERNOON PO",
+  "conf": 0.95,
+  "variants": [
+   [
+    "afternoonpo",
+    2
+   ]
+  ]
+ },
+ {
+  "i": 7,
+  "start": 7.2,
+  "end": 8.2,
+  "n": 3,
+  "nvar": 2,
+  "text": "KUMUSTA PO SILA",
+  "conf": 0.93,
+  "variants": [
+   [
+    "kumustapo sila",
+    2
+   ],
+   [
+    "kumustapos sila",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 8,
+  "start": 8.4,
+  "end": 8.6,
+  "n": 1,
+  "nvar": 1,
+  "text": "WI ANO PO",
+  "conf": 0.82,
+  "variants": [
+   [
+    "wi ano po",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 9,
+  "start": 8.8,
+  "end": 9.8,
+  "n": 3,
+  "nvar": 2,
+  "text": "PANGALAN NILA",
+  "conf": 0.93,
+  "variants": [
+   [
+    "pangalannila",
+    2
+   ],
+   [
+    "wmpangalannila",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 10,
+  "start": 10.0,
+  "end": 11.8,
+  "n": 4,
+  "nvar": 1,
+  "text": "PO SI NORBY",
+  "conf": 0.85,
+  "variants": [
+   [
+    "posinorby",
+    4
+   ]
+  ]
+ },
+ {
+  "i": 11,
+  "start": 12.0,
+  "end": 12.6,
+  "n": 1,
+  "nvar": 1,
+  "text": "KALIGID ISANG AH",
+  "conf": 0.88,
+  "variants": [
+   [
+    "kaligidisangah",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 12,
+  "start": 12.8,
+  "end": 13.0,
+  "n": 1,
+  "nvar": 1,
+  "text": "JD",
+  "conf": 0.66,
+  "variants": [
+   [
+    "jd",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 13,
+  "start": 13.2,
+  "end": 14.6,
+  "n": 4,
+  "nvar": 1,
+  "text": "RETIRED NA",
+  "conf": 0.94,
+  "variants": [
+   [
+    "retiredna",
+    4
+   ]
+  ]
+ },
+ {
+  "i": 14,
+  "start": 14.8,
+  "end": 16.2,
+  "n": 1,
+  "nvar": 1,
+  "text": "ZHMM",
+  "conf": 0.84,
+  "variants": [
+   [
+    "zhmm",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 15,
+  "start": 16.4,
+  "end": 18.2,
+  "n": 2,
+  "nvar": 1,
+  "text": "DOCTOR",
+  "conf": 0.97,
+  "variants": [
+   [
+    "doctor",
+    2
+   ]
+  ]
+ },
+ {
+  "i": 16,
+  "start": 18.4,
+  "end": 19.0,
+  "n": 1,
+  "nvar": 1,
+  "text": "7",
+  "conf": 0.79,
+  "variants": [
+   [
+    "7",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 17,
+  "start": 19.2,
+  "end": 19.8,
+  "n": 2,
+  "nvar": 2,
+  "text": "mom AH LAST YEAR",
+  "conf": 0.76,
+  "variants": [
+   [
+    "mom ahlastyear",
+    1
+   ],
+   [
+    "ahlastyear",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 18,
+  "start": 20.0,
+  "end": 20.6,
+  "n": 2,
+  "nvar": 2,
+  "text": "PARA SA CONCERN",
+  "conf": 0.93,
+  "variants": [
+   [
+    "parasaconcern",
+    1
+   ],
+   [
+    "wparasaconcern",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 19,
+  "start": 20.8,
+  "end": 21.4,
+  "n": 2,
+  "nvar": 2,
+  "text": "Dubli KO NG ANO",
+  "conf": 0.82,
+  "variants": [
+   [
+    "dubli kongano",
+    1
+   ],
+   [
+    "dulnli ko ngano",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 20,
+  "start": 21.6,
+  "end": 22.2,
+  "n": 1,
+  "nvar": 1,
+  "text": "Duhli",
+  "conf": 0.69,
+  "variants": [
+   [
+    "duhli",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 21,
+  "start": 22.4,
+  "end": 22.6,
+  "n": 1,
+  "nvar": 1,
+  "text": "Dlblil",
+  "conf": 0.51,
+  "variants": [
+   [
+    "dlblil",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 22,
+  "start": 22.8,
+  "end": 23.4,
+  "n": 1,
+  "nvar": 1,
+  "text": "KO YUNG FATTY",
+  "conf": 0.96,
+  "variants": [
+   [
+    "koyungfatty",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 23,
+  "start": 23.6,
+  "end": 24.2,
+  "n": 2,
+  "nvar": 1,
+  "text": "AT TSAKA YUNG",
+  "conf": 0.92,
+  "variants": [
+   [
+    "attsakayung",
+    2
+   ]
+  ]
+ },
+ {
+  "i": 24,
+  "start": 24.4,
+  "end": 24.6,
+  "n": 1,
+  "nvar": 1,
+  "text": "CREATININE KO NA",
+  "conf": 0.95,
+  "variants": [
+   [
+    "creatinineko na",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 25,
+  "start": 24.8,
+  "end": 25.0,
+  "n": 1,
+  "nvar": 1,
+  "text": "NA",
+  "conf": 0.99,
+  "variants": [
+   [
+    "na",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 26,
+  "start": 25.2,
+  "end": 25.8,
+  "n": 2,
+  "nvar": 2,
+  "text": "DilnLi NA",
+  "conf": 0.78,
+  "variants": [
+   [
+    "dilnli na",
+    1
+   ],
+   [
+    "duloli nagito",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 27,
+  "start": 26.0,
+  "end": 26.2,
+  "n": 1,
+  "nvar": 1,
+  "text": "NAG1TO",
+  "conf": 0.94,
+  "variants": [
+   [
+    "nag1to",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 28,
+  "start": 26.4,
+  "end": 26.6,
+  "n": 1,
+  "nvar": 1,
+  "text": "8 NA SIYA",
+  "conf": 0.91,
+  "variants": [
+   [
+    "8nasiya",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 29,
+  "start": 26.8,
+  "end": 27.8,
+  "n": 2,
+  "nvar": 2,
+  "text": "WMATAAS NA HMM",
+  "conf": 0.88,
+  "variants": [
+   [
+    "wmataasnahmm",
+    1
+   ],
+   [
+    "mataasnahmm",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 30,
+  "start": 28.0,
+  "end": 28.6,
+  "n": 1,
+  "nvar": 1,
+  "text": "J",
+  "conf": 0.92,
+  "variants": [
+   [
+    "j",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 31,
+  "start": 28.8,
+  "end": 29.0,
+  "n": 1,
+  "nvar": 1,
+  "text": "ISO NUNG BINIGAY",
+  "conf": 0.89,
+  "variants": [
+   [
+    "isonungbinigay",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 32,
+  "start": 29.2,
+  "end": 29.4,
+  "n": 1,
+  "nvar": 1,
+  "text": "NI DOKTOR SA",
+  "conf": 0.97,
+  "variants": [
+   [
+    "nidoktorsa",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 33,
+  "start": 29.6,
+  "end": 29.8,
+  "n": 1,
+  "nvar": 1,
+  "text": "AKIN",
+  "conf": 0.94,
+  "variants": [
+   [
+    "akin",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 34,
+  "start": 30.0,
+  "end": 32.2,
+  "n": 3,
+  "nvar": 2,
+  "text": "YUNG MGA GAMOT",
+  "conf": 0.94,
+  "variants": [
+   [
+    "yungmgagamot",
+    2
+   ],
+   [
+    "iyungmgagamot",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 35,
+  "start": 32.4,
+  "end": 33.0,
+  "n": 1,
+  "nvar": 1,
+  "text": "HERBAL NA ININOM",
+  "conf": 0.96,
+  "variants": [
+   [
+    "herbalnaininom",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 36,
+  "start": 33.2,
+  "end": 33.4,
+  "n": 1,
+  "nvar": 1,
+  "text": "ZKo",
+  "conf": 0.75,
+  "variants": [
+   [
+    "zko",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 37,
+  "start": 33.6,
+  "end": 33.8,
+  "n": 1,
+  "nvar": 1,
+  "text": "J",
+  "conf": 0.91,
+  "variants": [
+   [
+    "j",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 38,
+  "start": 34.0,
+  "end": 34.2,
+  "n": 1,
+  "nvar": 1,
+  "text": "MGA",
+  "conf": 0.98,
+  "variants": [
+   [
+    "mga",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 39,
+  "start": 34.4,
+  "end": 34.6,
+  "n": 1,
+  "nvar": 1,
+  "text": "N MA JAN MGA",
+  "conf": 0.82,
+  "variants": [
+   [
+    "nmajanmga",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 40,
+  "start": 34.8,
+  "end": 35.4,
+  "n": 1,
+  "nvar": 1,
+  "text": "W FEB",
+  "conf": 0.95,
+  "variants": [
+   [
+    "w feb",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 41,
+  "start": 35.6,
+  "end": 37.4,
+  "n": 2,
+  "nvar": 1,
+  "text": "MGA MARCH NAG",
+  "conf": 0.87,
+  "variants": [
+   [
+    "mgamarchnag",
+    2
+   ]
+  ]
+ },
+ {
+  "i": 42,
+  "start": 37.6,
+  "end": 38.6,
+  "n": 1,
+  "nvar": 1,
+  "text": "NAG",
+  "conf": 0.95,
+  "variants": [
+   [
+    "nag",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 43,
+  "start": 38.8,
+  "end": 39.0,
+  "n": 1,
+  "nvar": 1,
+  "text": "WINORMAL NA PO",
+  "conf": 0.9,
+  "variants": [
+   [
+    "winormalnapo",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 44,
+  "start": 39.2,
+  "end": 39.8,
+  "n": 1,
+  "nvar": 1,
+  "text": "WM",
+  "conf": 0.58,
+  "variants": [
+   [
+    "wm",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 45,
+  "start": 40.0,
+  "end": 41.4,
+  "n": 1,
+  "nvar": 1,
+  "text": "YUNG PO SA",
+  "conf": 0.94,
+  "variants": [
+   [
+    "yungposa",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 46,
+  "start": 41.6,
+  "end": 43.0,
+  "n": 2,
+  "nvar": 1,
+  "text": "NIYO PINA",
+  "conf": 0.95,
+  "variants": [
+   [
+    "niyopina",
+    2
+   ]
+  ]
+ },
+ {
+  "i": 47,
+  "start": 43.2,
+  "end": 43.4,
+  "n": 1,
+  "nvar": 1,
+  "text": "SABAY PO SILA",
+  "conf": 0.96,
+  "variants": [
+   [
+    "sabayposila",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 48,
+  "start": 43.6,
+  "end": 43.8,
+  "n": 1,
+  "nvar": 1,
+  "text": "BVY",
+  "conf": 0.5,
+  "variants": [
+   [
+    "bvy",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 49,
+  "start": 44.0,
+  "end": 45.4,
+  "n": 4,
+  "nvar": 1,
+  "text": "EH NA NA",
+  "conf": 0.94,
+  "variants": [
+   [
+    "ehnana",
+    4
+   ]
+  ]
+ },
+ {
+  "i": 50,
+  "start": 45.6,
+  "end": 48.6,
+  "n": 6,
+  "nvar": 5,
+  "text": "ANO NUNG",
+  "conf": 0.97,
+  "variants": [
+   [
+    "anonung",
+    2
+   ],
+   [
+    "ljanonung",
+    1
+   ],
+   [
+    "lianonung",
+    1
+   ],
+   [
+    "lhanonung",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 51,
+  "start": 48.8,
+  "end": 49.0,
+  "n": 1,
+  "nvar": 1,
+  "text": "NAGULAT NGA YUNG",
+  "conf": 0.94,
+  "variants": [
+   [
+    "nagulatngayung",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 52,
+  "start": 49.2,
+  "end": 50.2,
+  "n": 1,
+  "nvar": 1,
+  "text": "DOKTOR EH",
+  "conf": 0.98,
+  "variants": [
+   [
+    "doktoreh",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 53,
+  "start": 50.4,
+  "end": 51.0,
+  "n": 1,
+  "nvar": 1,
+  "text": "NGANO NG",
+  "conf": 0.91,
+  "variants": [
+   [
+    "nganong",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 54,
+  "start": 51.2,
+  "end": 51.8,
+  "n": 1,
+  "nvar": 1,
+  "text": "M",
+  "conf": 0.52,
+  "variants": [
+   [
+    "m",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 55,
+  "start": 52.0,
+  "end": 52.2,
+  "n": 1,
+  "nvar": 1,
+  "text": "DELIVER MO AH",
+  "conf": 0.97,
+  "variants": [
+   [
+    "delivermoah",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 56,
+  "start": 52.4,
+  "end": 53.4,
+  "n": 2,
+  "nvar": 1,
+  "text": "SUMUNOD KA KASI",
+  "conf": 0.96,
+  "variants": [
+   [
+    "sumunodkakasi",
+    2
+   ]
+  ]
+ },
+ {
+  "i": 57,
+  "start": 53.6,
+  "end": 53.8,
+  "n": 1,
+  "nvar": 1,
+  "text": "YUNG MGA J",
+  "conf": 0.91,
+  "variants": [
+   [
+    "yungmgaj",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 58,
+  "start": 54.0,
+  "end": 55.0,
+  "n": 2,
+  "nvar": 2,
+  "text": "SUMUSUNOD",
+  "conf": 0.94,
+  "variants": [
+   [
+    "sumusunod",
+    1
+   ],
+   [
+    "sumusunodt",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 59,
+  "start": 55.2,
+  "end": 55.8,
+  "n": 1,
+  "nvar": 1,
+  "text": "MAY NAKUHA NA",
+  "conf": 0.91,
+  "variants": [
+   [
+    "maynakuhana",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 60,
+  "start": 56.0,
+  "end": 56.6,
+  "n": 1,
+  "nvar": 1,
+  "text": "TAPOS AH YUNG",
+  "conf": 0.97,
+  "variants": [
+   [
+    "taposahyung",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 61,
+  "start": 56.8,
+  "end": 57.8,
+  "n": 3,
+  "nvar": 1,
+  "text": "DOC NA DIET",
+  "conf": 0.94,
+  "variants": [
+   [
+    "docnadiet",
+    3
+   ]
+  ]
+ },
+ {
+  "i": 62,
+  "start": 58.0,
+  "end": 58.2,
+  "n": 1,
+  "nvar": 1,
+  "text": "WM",
+  "conf": 0.77,
+  "variants": [
+   [
+    "wm",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 63,
+  "start": 58.4,
+  "end": 58.6,
+  "n": 1,
+  "nvar": 1,
+  "text": "WSINUNOD KO TLGA",
+  "conf": 0.91,
+  "variants": [
+   [
+    "wsinunodkotlga",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 64,
+  "start": 58.8,
+  "end": 59.0,
+  "n": 1,
+  "nvar": 1,
+  "text": "YUN",
+  "conf": 1.0,
+  "variants": [
+   [
+    "yun",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 65,
+  "start": 59.2,
+  "end": 59.8,
+  "n": 2,
+  "nvar": 2,
+  "text": "WT NAA",
+  "conf": 0.58,
+  "variants": [
+   [
+    "wt naa",
+    1
+   ],
+   [
+    "naa",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 66,
+  "start": 60.0,
+  "end": 61.0,
+  "n": 3,
+  "nvar": 1,
+  "text": "TAPOS AH",
+  "conf": 0.92,
+  "variants": [
+   [
+    "taposah",
+    3
+   ]
+  ]
+ },
+ {
+  "i": 67,
+  "start": 61.2,
+  "end": 62.2,
+  "n": 1,
+  "nvar": 1,
+  "text": "WT",
+  "conf": 0.53,
+  "variants": [
+   [
+    "wt",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 68,
+  "start": 62.4,
+  "end": 63.0,
+  "n": 2,
+  "nvar": 2,
+  "text": "Y NA WALA YUNG",
+  "conf": 0.88,
+  "variants": [
+   [
+    "ynawalayung",
+    1
+   ],
+   [
+    "wnawalayung",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 69,
+  "start": 63.2,
+  "end": 65.0,
+  "n": 4,
+  "nvar": 3,
+  "text": "KO NUNG HA",
+  "conf": 0.9,
+  "variants": [
+   [
+    "konungha",
+    2
+   ],
+   [
+    "uu konungha",
+    1
+   ],
+   [
+    "cfu konungha",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 70,
+  "start": 65.2,
+  "end": 65.8,
+  "n": 2,
+  "nvar": 1,
+  "text": "CREATININE",
+  "conf": 0.95,
+  "variants": [
+   [
+    "creatinine",
+    2
+   ]
+  ]
+ },
+ {
+  "i": 71,
+  "start": 66.0,
+  "end": 66.2,
+  "n": 1,
+  "nvar": 1,
+  "text": "3 EVERYTIME NA",
+  "conf": 0.72,
+  "variants": [
+   [
+    "3 everytimena",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 72,
+  "start": 66.4,
+  "end": 67.0,
+  "n": 2,
+  "nvar": 2,
+  "text": "MAKAKITA AKO NG",
+  "conf": 0.97,
+  "variants": [
+   [
+    "makakitaako ng",
+    1
+   ],
+   [
+    "makakitaakong",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 73,
+  "start": 67.2,
+  "end": 68.6,
+  "n": 4,
+  "nvar": 3,
+  "text": "VIDEO NA",
+  "conf": 0.98,
+  "variants": [
+   [
+    "video na",
+    2
+   ],
+   [
+    "r video na",
+    1
+   ],
+   [
+    "videona",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 74,
+  "start": 68.8,
+  "end": 70.6,
+  "n": 5,
+  "nvar": 4,
+  "text": "UPARA AKONG",
+  "conf": 0.9,
+  "variants": [
+   [
+    "uparaakong",
+    2
+   ],
+   [
+    "sparaakong",
+    1
+   ],
+   [
+    "m uparaakong",
+    1
+   ],
+   [
+    "jparaakong",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 75,
+  "start": 70.8,
+  "end": 71.0,
+  "n": 1,
+  "nvar": 1,
+  "text": "UU 一",
+  "conf": 0.68,
+  "variants": [
+   [
+    "uu",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 76,
+  "start": 71.2,
+  "end": 71.8,
+  "n": 1,
+  "nvar": 1,
+  "text": "3",
+  "conf": 0.51,
+  "variants": [
+   [
+    "3",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 77,
+  "start": 72.0,
+  "end": 72.6,
+  "n": 2,
+  "nvar": 2,
+  "text": "STALAGA ANG",
+  "conf": 0.9,
+  "variants": [
+   [
+    "stalagaang",
+    1
+   ],
+   [
+    "mtalagaang",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 78,
+  "start": 72.8,
+  "end": 73.8,
+  "n": 3,
+  "nvar": 3,
+  "text": "UCU PKAYA NAGPA",
+  "conf": 0.71,
+  "variants": [
+   [
+    "ucu pkayanagpa",
+    1
+   ],
+   [
+    "kayanagpa",
+    1
+   ],
+   [
+    "nkayanagpa",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 79,
+  "start": 74.0,
+  "end": 75.0,
+  "n": 3,
+  "nvar": 3,
+  "text": "C AKO SA DOKTOR",
+  "conf": 0.85,
+  "variants": [
+   [
+    "c akosadoktor",
+    1
+   ],
+   [
+    "akosadoktor",
+    1
+   ],
+   [
+    "w akosadoktor",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 80,
+  "start": 75.2,
+  "end": 75.8,
+  "n": 1,
+  "nvar": 1,
+  "text": "w",
+  "conf": 0.6,
+  "variants": [
+   [
+    "w",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 81,
+  "start": 76.0,
+  "end": 76.6,
+  "n": 1,
+  "nvar": 1,
+  "text": "GINAMIT NI LORD",
+  "conf": 0.95,
+  "variants": [
+   [
+    "ginamitnilord",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 82,
+  "start": 76.8,
+  "end": 77.8,
+  "n": 3,
+  "nvar": 2,
+  "text": "NA NA",
+  "conf": 0.95,
+  "variants": [
+   [
+    "nana",
+    2
+   ],
+   [
+    "j05 nana",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 83,
+  "start": 78.0,
+  "end": 78.6,
+  "n": 2,
+  "nvar": 2,
+  "text": "500 MAKATULONG NA NA",
+  "conf": 0.9,
+  "variants": [
+   [
+    "500 makatulong nana",
+    1
+   ],
+   [
+    "makatulong nana",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 84,
+  "start": 78.8,
+  "end": 79.4,
+  "n": 2,
+  "nvar": 1,
+  "text": "SA MGA PASYENTE",
+  "conf": 0.89,
+  "variants": [
+   [
+    "samgapasyente",
+    2
+   ]
+  ]
+ },
+ {
+  "i": 85,
+  "start": 79.6,
+  "end": 79.8,
+  "n": 1,
+  "nvar": 1,
+  "text": "3 NA",
+  "conf": 0.85,
+  "variants": [
+   [
+    "3 na",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 86,
+  "start": 80.0,
+  "end": 81.0,
+  "n": 3,
+  "nvar": 3,
+  "text": "33 KAGAYA KO 00",
+  "conf": 0.82,
+  "variants": [
+   [
+    "33 kagayako 00",
+    1
+   ],
+   [
+    "u kagayako 0o",
+    1
+   ],
+   [
+    "u kagayako 00",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 87,
+  "start": 81.2,
+  "end": 81.4,
+  "n": 1,
+  "nvar": 1,
+  "text": "SA NGAYON ANG",
+  "conf": 0.94,
+  "variants": [
+   [
+    "sangayonang",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 88,
+  "start": 81.6,
+  "end": 82.2,
+  "n": 1,
+  "nvar": 1,
+  "text": "UU",
+  "conf": 0.61,
+  "variants": [
+   [
+    "uu",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 89,
+  "start": 82.4,
+  "end": 82.6,
+  "n": 1,
+  "nvar": 1,
+  "text": "NAMAN",
+  "conf": 0.96,
+  "variants": [
+   [
+    "naman",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 90,
+  "start": 82.8,
+  "end": 84.6,
+  "n": 5,
+  "nvar": 4,
+  "text": "INA PROSTATE",
+  "conf": 0.95,
+  "variants": [
+   [
+    "inaprostate",
+    2
+   ],
+   [
+    "lmyungprostate",
+    1
+   ],
+   [
+    "unaprostate",
+    1
+   ],
+   [
+    "lwinaprostate",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 91,
+  "start": 84.8,
+  "end": 85.8,
+  "n": 2,
+  "nvar": 2,
+  "text": "PO SiYA AHL",
+  "conf": 0.82,
+  "variants": [
+   [
+    "posiyaahl",
+    1
+   ],
+   [
+    "posiyaah",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 92,
+  "start": 86.0,
+  "end": 87.0,
+  "n": 1,
+  "nvar": 1,
+  "text": "TOKAY OPO AH",
+  "conf": 0.93,
+  "variants": [
+   [
+    "tokayopoah",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 93,
+  "start": 87.2,
+  "end": 87.4,
+  "n": 1,
+  "nvar": 1,
+  "text": "KAMI",
+  "conf": 0.98,
+  "variants": [
+   [
+    "kami",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 94,
+  "start": 87.6,
+  "end": 87.8,
+  "n": 1,
+  "nvar": 1,
+  "text": "WNATUTUWA PO KAMI",
+  "conf": 0.94,
+  "variants": [
+   [
+    "wnatutuwa po kami",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 95,
+  "start": 88.0,
+  "end": 88.2,
+  "n": 1,
+  "nvar": 1,
+  "text": "ATAH",
+  "conf": 0.97,
+  "variants": [
+   [
+    "atah",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 96,
+  "start": 88.4,
+  "end": 88.6,
+  "n": 1,
+  "nvar": 1,
+  "text": "UUHANG BILIS NG",
+  "conf": 0.84,
+  "variants": [
+   [
+    "uuhangbilisng",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 97,
+  "start": 88.8,
+  "end": 89.0,
+  "n": 1,
+  "nvar": 1,
+  "text": "NINYO",
+  "conf": 0.98,
+  "variants": [
+   [
+    "ninyo",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 98,
+  "start": 89.2,
+  "end": 91.4,
+  "n": 3,
+  "nvar": 2,
+  "text": "XNAGING RESPONSE",
+  "conf": 0.95,
+  "variants": [
+   [
+    "xnagingresponse",
+    2
+   ],
+   [
+    "lnagingresponse",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 99,
+  "start": 92.0,
+  "end": 92.2,
+  "n": 1,
+  "nvar": 1,
+  "text": "T",
+  "conf": 0.86,
+  "variants": [
+   [
+    "t",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 100,
+  "start": 92.4,
+  "end": 93.4,
+  "n": 3,
+  "nvar": 2,
+  "text": "NAKIKITA NAMIN",
+  "conf": 0.97,
+  "variants": [
+   [
+    "nakikitanamin",
+    2
+   ],
+   [
+    "xnakikitanamin",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 101,
+  "start": 93.6,
+  "end": 95.0,
+  "n": 4,
+  "nvar": 1,
+  "text": "MA SUMUSUNOD",
+  "conf": 0.98,
+  "variants": [
+   [
+    "masumusunod",
+    4
+   ]
+  ]
+ },
+ {
+  "i": 102,
+  "start": 95.2,
+  "end": 95.8,
+  "n": 2,
+  "nvar": 2,
+  "text": "UUYUNG PASYENTE SA",
+  "conf": 0.93,
+  "variants": [
+   [
+    "uuyungpasyentesa",
+    1
+   ],
+   [
+    "uwyungpasyentesa",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 103,
+  "start": 96.0,
+  "end": 97.0,
+  "n": 3,
+  "nvar": 2,
+  "text": "DIETNILA",
+  "conf": 0.98,
+  "variants": [
+   [
+    "dietnila",
+    2
+   ],
+   [
+    "ep dietnila",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 104,
+  "start": 97.2,
+  "end": 97.8,
+  "n": 2,
+  "nvar": 2,
+  "text": "Hepe SA MGAININOM",
+  "conf": 0.77,
+  "variants": [
+   [
+    "hepe samgaininom",
+    1
+   ],
+   [
+    "uepu samgaininom",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 105,
+  "start": 98.0,
+  "end": 99.4,
+  "n": 4,
+  "nvar": 2,
+  "text": "UNILA MAKAKAKUHA",
+  "conf": 0.94,
+  "variants": [
+   [
+    "unilamakakakuha",
+    3
+   ],
+   [
+    "uinilamakakakuha",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 106,
+  "start": 99.6,
+  "end": 99.8,
+  "n": 1,
+  "nvar": 1,
+  "text": "UWH NG MABILIS",
+  "conf": 0.79,
+  "variants": [
+   [
+    "uwhngmabilis",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 107,
+  "start": 100.0,
+  "end": 100.2,
+  "n": 1,
+  "nvar": 1,
+  "text": "UWHISA PO KAYO",
+  "conf": 0.77,
+  "variants": [
+   [
+    "uwhisapokayo",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 108,
+  "start": 100.4,
+  "end": 101.4,
+  "n": 3,
+  "nvar": 3,
+  "text": "UUSAIPINAKAMABILIS",
+  "conf": 0.91,
+  "variants": [
+   [
+    "uusaipinakamabilis",
+    1
+   ],
+   [
+    "usaupinakamabilis",
+    1
+   ],
+   [
+    "psatpinakamabilis",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 109,
+  "start": 101.6,
+  "end": 101.8,
+  "n": 1,
+  "nvar": 1,
+  "text": "RESULT",
+  "conf": 0.96,
+  "variants": [
+   [
+    "result",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 110,
+  "start": 102.0,
+  "end": 103.0,
+  "n": 1,
+  "nvar": 1,
+  "text": "JJ四",
+  "conf": 0.55,
+  "variants": [
+   [
+    "jj",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 111,
+  "start": 103.2,
+  "end": 103.8,
+  "n": 2,
+  "nvar": 2,
+  "text": "DHINDI PA GANUN",
+  "conf": 0.89,
+  "variants": [
+   [
+    "dhindipaganun",
+    1
+   ],
+   [
+    "udhindipaganun",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 112,
+  "start": 104.0,
+  "end": 104.2,
+  "n": 1,
+  "nvar": 1,
+  "text": "Uepu KALALAYUNG",
+  "conf": 0.79,
+  "variants": [
+   [
+    "uepu kalalayung",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 113,
+  "start": 104.4,
+  "end": 105.8,
+  "n": 1,
+  "nvar": 1,
+  "text": "KIDNEY",
+  "conf": 0.98,
+  "variants": [
+   [
+    "kidney",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 114,
+  "start": 107.6,
+  "end": 109.0,
+  "n": 1,
+  "nvar": 1,
+  "text": "PO MASASABI",
+  "conf": 0.94,
+  "variants": [
+   [
+    "po masasabi",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 115,
+  "start": 109.6,
+  "end": 110.2,
+  "n": 2,
+  "nvar": 1,
+  "text": "MAGKAKAPROBLEMA- SA LIVER",
+  "conf": 0.96,
+  "variants": [
+   [
+    "magkakaproblema saliver",
+    2
+   ]
+  ]
+ },
+ {
+  "i": 116,
+  "start": 110.4,
+  "end": 111.8,
+  "n": 1,
+  "nvar": 1,
+  "text": "SA LIVER",
+  "conf": 0.96,
+  "variants": [
+   [
+    "saliver",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 117,
+  "start": 113.2,
+  "end": 114.2,
+  "n": 3,
+  "nvar": 2,
+  "text": "UNA",
+  "conf": 0.99,
+  "variants": [
+   [
+    "una",
+    2
+   ],
+   [
+    "puna",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 118,
+  "start": 114.4,
+  "end": 114.6,
+  "n": 1,
+  "nvar": 1,
+  "text": "TAYO PO",
+  "conf": 0.97,
+  "variants": [
+   [
+    "tayo po",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 119,
+  "start": 114.8,
+  "end": 115.0,
+  "n": 1,
+  "nvar": 1,
+  "text": "SA DIYOS",
+  "conf": 0.92,
+  "variants": [
+   [
+    "sadiyos",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 120,
+  "start": 115.2,
+  "end": 116.6,
+  "n": 3,
+  "nvar": 2,
+  "text": "MANALANGIN",
+  "conf": 0.99,
+  "variants": [
+   [
+    "manalangin",
+    2
+   ],
+   [
+    "tmanalangin",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 121,
+  "start": 116.8,
+  "end": 117.0,
+  "n": 1,
+  "nvar": 1,
+  "text": "JV",
+  "conf": 0.68,
+  "variants": [
+   [
+    "jv",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 122,
+  "start": 117.2,
+  "end": 118.6,
+  "n": 2,
+  "nvar": 1,
+  "text": "ATAH",
+  "conf": 0.97,
+  "variants": [
+   [
+    "atah",
+    2
+   ]
+  ]
+ },
+ {
+  "i": 123,
+  "start": 118.8,
+  "end": 119.4,
+  "n": 2,
+  "nvar": 2,
+  "text": "DUMAGANDA PO",
+  "conf": 0.9,
+  "variants": [
+   [
+    "dumagandapo",
+    1
+   ],
+   [
+    "magandapo",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 124,
+  "start": 119.6,
+  "end": 119.8,
+  "n": 1,
+  "nvar": 1,
+  "text": "PUYUNG PUMUNTA",
+  "conf": 0.9,
+  "variants": [
+   [
+    "puyungpumunta",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 125,
+  "start": 120.0,
+  "end": 120.6,
+  "n": 2,
+  "nvar": 1,
+  "text": "TAYO",
+  "conf": 0.99,
+  "variants": [
+   [
+    "tayo",
+    2
+   ]
+  ]
+ },
+ {
+  "i": 126,
+  "start": 120.8,
+  "end": 121.0,
+  "n": 1,
+  "nvar": 1,
+  "text": "ODUYUNG PUMUNTA",
+  "conf": 0.8,
+  "variants": [
+   [
+    "oduyungpumunta",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 127,
+  "start": 121.2,
+  "end": 121.4,
+  "n": 1,
+  "nvar": 1,
+  "text": "-KAY",
+  "conf": 0.89,
+  "variants": [
+   [
+    "kay",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 128,
+  "start": 121.6,
+  "end": 122.2,
+  "n": 2,
+  "nvar": 1,
+  "text": "DOKTOR",
+  "conf": 0.99,
+  "variants": [
+   [
+    "doktor",
+    2
+   ]
+  ]
+ },
+ {
+  "i": 129,
+  "start": 122.4,
+  "end": 124.2,
+  "n": 2,
+  "nvar": 1,
+  "text": "'NA NATURAL",
+  "conf": 0.91,
+  "variants": [
+   [
+    "nanatural",
+    2
+   ]
+  ]
+ },
+ {
+  "i": 130,
+  "start": 124.8,
+  "end": 125.0,
+  "n": 1,
+  "nvar": 1,
+  "text": "J05 ALTERNATE",
+  "conf": 0.92,
+  "variants": [
+   [
+    "j05 alternate",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 131,
+  "start": 125.2,
+  "end": 125.8,
+  "n": 2,
+  "nvar": 2,
+  "text": "KY DOON SA HINDI",
+  "conf": 0.79,
+  "variants": [
+   [
+    "ky doonsahindi",
+    1
+   ],
+   [
+    "kepr doonsahindi",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 132,
+  "start": 126.0,
+  "end": 126.2,
+  "n": 1,
+  "nvar": 1,
+  "text": "Kepu LANG YUNG MGA",
+  "conf": 0.77,
+  "variants": [
+   [
+    "kepu langyungmga",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 133,
+  "start": 126.4,
+  "end": 126.6,
+  "n": 1,
+  "nvar": 1,
+  "text": "KSYNT HETICMEDICINE",
+  "conf": 0.91,
+  "variants": [
+   [
+    "ksyntheticmedicine",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 134,
+  "start": 126.8,
+  "end": 127.4,
+  "n": 2,
+  "nvar": 1,
+  "text": "NA",
+  "conf": 0.99,
+  "variants": [
+   [
+    "na",
+    2
+   ]
+  ]
+ },
+ {
+  "i": 135,
+  "start": 127.6,
+  "end": 128.6,
+  "n": 1,
+  "nvar": 1,
+  "text": "ININOM NATIN",
+  "conf": 0.95,
+  "variants": [
+   [
+    "ininomnatin",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 136,
+  "start": 128.8,
+  "end": 129.4,
+  "n": 2,
+  "nvar": 2,
+  "text": "DAHIL MINSAN MAS",
+  "conf": 0.94,
+  "variants": [
+   [
+    "dahilminsanmas",
+    1
+   ],
+   [
+    "yudahilminsanmas",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 137,
+  "start": 129.6,
+  "end": 129.8,
+  "n": 1,
+  "nvar": 1,
+  "text": "OepLuo MLALOYPA",
+  "conf": 0.71,
+  "variants": [
+   [
+    "oepluo mlaloypa",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 138,
+  "start": 130.0,
+  "end": 130.2,
+  "n": 1,
+  "nvar": 1,
+  "text": "NAKAKASAMA LALO/PA",
+  "conf": 0.94,
+  "variants": [
+   [
+    "nakakasama lalopa",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 139,
+  "start": 130.4,
+  "end": 130.6,
+  "n": 1,
+  "nvar": 1,
+  "text": "TLALOPA",
+  "conf": 0.99,
+  "variants": [
+   [
+    "tlalopa",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 140,
+  "start": 130.8,
+  "end": 131.8,
+  "n": 2,
+  "nvar": 2,
+  "text": "MAY MGA DELATA",
+  "conf": 0.93,
+  "variants": [
+   [
+    "maymgadelata",
+    1
+   ],
+   [
+    "pmaymgadelata",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 141,
+  "start": 132.0,
+  "end": 132.2,
+  "n": 1,
+  "nvar": 1,
+  "text": "MGA",
+  "conf": 0.98,
+  "variants": [
+   [
+    "mga",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 142,
+  "start": 132.4,
+  "end": 133.8,
+  "n": 1,
+  "nvar": 1,
+  "text": "SINTOMAS",
+  "conf": 0.9,
+  "variants": [
+   [
+    "sintomas",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 143,
+  "start": 134.0,
+  "end": 135.0,
+  "n": 1,
+  "nvar": 1,
+  "text": "MGA GANUN SO",
+  "conf": 0.91,
+  "variants": [
+   [
+    "mgaganunso",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 144,
+  "start": 135.2,
+  "end": 135.4,
+  "n": 1,
+  "nvar": 1,
+  "text": "50",
+  "conf": 0.71,
+  "variants": [
+   [
+    "50",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 145,
+  "start": 135.6,
+  "end": 135.8,
+  "n": 1,
+  "nvar": 1,
+  "text": "Snr",
+  "conf": 0.62,
+  "variants": [
+   [
+    "snr",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 146,
+  "start": 136.0,
+  "end": 137.0,
+  "n": 3,
+  "nvar": 3,
+  "text": "50 DUN SA NAKAPUNTA",
+  "conf": 0.86,
+  "variants": [
+   [
+    "50 dunsanakapunta",
+    1
+   ],
+   [
+    "sq dunsanakapunta",
+    1
+   ],
+   [
+    "dunsanakapunta",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 147,
+  "start": 137.2,
+  "end": 137.4,
+  "n": 1,
+  "nvar": 1,
+  "text": "AKO KAY DOKTOR",
+  "conf": 0.98,
+  "variants": [
+   [
+    "akokaydoktor",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 148,
+  "start": 137.6,
+  "end": 139.8,
+  "n": 5,
+  "nvar": 1,
+  "text": "DAHIL MALAKING",
+  "conf": 0.98,
+  "variants": [
+   [
+    "dahilmalaking",
+    5
+   ]
+  ]
+ },
+ {
+  "i": 149,
+  "start": 140.0,
+  "end": 140.2,
+  "n": 1,
+  "nvar": 1,
+  "text": "NA GINAMIT NI",
+  "conf": 0.96,
+  "variants": [
+   [
+    "naginamitni",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 150,
+  "start": 140.4,
+  "end": 140.6,
+  "n": 1,
+  "nvar": 1,
+  "text": "SLORD",
+  "conf": 0.83,
+  "variants": [
+   [
+    "slord",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 151,
+  "start": 140.8,
+  "end": 141.4,
+  "n": 2,
+  "nvar": 1,
+  "text": "PARA MAAYOS",
+  "conf": 0.96,
+  "variants": [
+   [
+    "paramaayos",
+    2
+   ]
+  ]
+ },
+ {
+  "i": 152,
+  "start": 141.6,
+  "end": 142.2,
+  "n": 2,
+  "nvar": 2,
+  "text": "KMGA KONDISYON NG",
+  "conf": 0.95,
+  "variants": [
+   [
+    "kmgakondisyonng",
+    1
+   ],
+   [
+    "mgakondisyonng",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 153,
+  "start": 142.4,
+  "end": 143.4,
+  "n": 3,
+  "nvar": 1,
+  "text": "CONCERN",
+  "conf": 0.98,
+  "variants": [
+   [
+    "concern",
+    3
+   ]
+  ]
+ },
+ {
+  "i": 154,
+  "start": 143.6,
+  "end": 144.6,
+  "n": 1,
+  "nvar": 1,
+  "text": "AKING MGA",
+  "conf": 0.96,
+  "variants": [
+   [
+    "akingmga",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 155,
+  "start": 144.8,
+  "end": 145.4,
+  "n": 2,
+  "nvar": 1,
+  "text": "PAGPALAIN KA YO",
+  "conf": 0.96,
+  "variants": [
+   [
+    "pagpalainkayo",
+    2
+   ]
+  ]
+ },
+ {
+  "i": 156,
+  "start": 145.6,
+  "end": 145.8,
+  "n": 1,
+  "nvar": 1,
+  "text": "PANGINOON",
+  "conf": 0.98,
+  "variants": [
+   [
+    "panginoon",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 157,
+  "start": 146.0,
+  "end": 147.4,
+  "n": 1,
+  "nvar": 1,
+  "text": "CH",
+  "conf": 0.61,
+  "variants": [
+   [
+    "ch",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 158,
+  "start": 147.6,
+  "end": 148.2,
+  "n": 2,
+  "nvar": 2,
+  "text": "Yepu GOD BLESS PO",
+  "conf": 0.78,
+  "variants": [
+   [
+    "yepu godblesspo",
+    1
+   ],
+   [
+    "ugodblesspo",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 159,
+  "start": 148.4,
+  "end": 149.4,
+  "n": 3,
+  "nvar": 3,
+  "text": "USALAMAT PO DOC",
+  "conf": 0.94,
+  "variants": [
+   [
+    "usalamatpodoc",
+    1
+   ],
+   [
+    "nsalamatpodoc",
+    1
+   ],
+   [
+    "salamatpo doc",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 160,
+  "start": 149.6,
+  "end": 152.6,
+  "n": 8,
+  "nvar": 1,
+  "text": "COR. MAGSAYSAY DRIVE, EAST TAPINAC,",
+  "conf": 0.96,
+  "variants": [
+   [
+    "cormagsaysaydriveeasttapinac",
+    8
+   ]
+  ]
+ }
+]

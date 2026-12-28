@@ -6,7 +6,10 @@
   "scripts": {
     "dev": "node src/server.js",
     "start": "node src/server.js",
-    "seed": "node src/seed.js"
+    "seed": "node src/seed.js",
+    "seed:stories": "node src/seedPatientStories.js",
+    "test": "node --test test/facebookReel.test.js",
+    "test:integration": "node test/highlights.integration.js"
   },
   "keywords": [],
   "author": "",

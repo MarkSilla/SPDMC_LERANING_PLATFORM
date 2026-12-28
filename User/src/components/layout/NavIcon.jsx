@@ -28,10 +28,32 @@ const iconContent = {
       <path d="M4 21a8 8 0 0 1 16 0" />
     </>
   ),
+  services: (
+    <>
+      <path d="M10 3h4v7h7v4h-7v7h-4v-7H3v-4h7z" />
+    </>
+  ),
   contact: (
     <>
       <rect x="3" y="5" width="18" height="14" rx="2" />
       <path d="m4 7 8 6 8-6" />
+    </>
+  ),
+  location: (
+    <>
+      <path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z" />
+      <circle cx="12" cy="10" r="2.5" />
+    </>
+  ),
+  phone: (
+    <>
+      <path d="M5 3h4l2 5-3 2a15 15 0 0 0 6 6l2-3 5 2v4a2 2 0 0 1-2 2C10 20 4 14 3 5a2 2 0 0 1 2-2Z" />
+    </>
+  ),
+  clock: (
+    <>
+      <circle cx="12" cy="12" r="9" />
+      <path d="M12 7v5l3 2" />
     </>
   ),
 };
@@ -39,7 +61,7 @@ const iconContent = {
 export default function NavIcon({ name }) {
   return (
     <svg
-      className="nav-icon"
+      className="block size-4 shrink-0 opacity-[0.84]"
       viewBox="0 0 24 24"
       fill="none"
       stroke="currentColor"

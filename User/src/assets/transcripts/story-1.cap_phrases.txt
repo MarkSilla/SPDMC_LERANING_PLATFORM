@@ -1,0 +1,143 @@
+﻿== story-1: 805 samples
+[  0.20-  2.40] n=11 v= 1 c=0.98 | Kung sira Ang kidney gawan ng paraan
+[  2.40-  3.20] n= 4 v= 1 c=0.96 | no opo
+[  3.20-  4.40] n= 6 v= 1 c=0.99 | kumbaga Kung sira Ang Pinto
+[  4.40-  6.20] n= 6 v= 1 c=0.99 | buksan Ang bintana
+[  6.20-  6.80] n= 3 v= 1 c=0.97 | magandang umaga magandang umaga
+[  6.80-  7.00] n= 1 v= 1 c=0.76 | ebewn 6uepue6ew e6ewn 6uepue6e
+[  7.00-  7.80] n= 4 v= 1 c=0.98 | magandang umaga magandang umaga
+[  7.80- 10.60] n=14 v= 5 c=0.96 | dok sabihin mo nga SA audience Kung anong
+[ 10.60- 14.20] n=18 v= 1 c=0.96 | anong sakit mo at gaano katagal na Yung
+[ 14.20- 16.20] n=10 v= 1 c=0.96 | pala Po si Donald oligario
+[ 16.20- 20.20] n=19 v= 2 c=0.91 | 42 years old problema K0 ahmm
+[ 20.20- 22.20] n= 7 v= 2 c=0.98 | SA kidnoy mm mm
+[ 22.20- 25.20] n=15 v= 2 c=0.96 | ah tatlong taon ako nagda dialysis okay
+[ 25.20- 28.00] n=11 v= 2 c=0.96 | so ano daw Ang dahilan ng nasira Yung kidney mo
+[ 28.40- 32.00] n=18 v= 1 c=0.95 | ah sabi Po nila Doon SA akin
+[ 32.00- 34.80] n=13 v= 2 c=0.94 | SA ibang bansa SA Germany
+[ 34.80- 39.00] n=21 v= 2 c=0.91 | Malit Po Yung kidney KO di Po nagpafunction ng
+[ 39.00- 43.00] n=17 v= 1 c=0.98 | so parang inborn opo tapos ahin
+[ 43.00- 43.60] n= 1 v= 1 c=0.53 | UC:
+[ 43.60- 46.20] n=13 v= 2 c=0.96 | dalawang beses Po nila akong Im biopsy taga
+[ 46.20- 49.60] n=17 v= 2 c=0.94 | saan ka bale taga dito Poako SA Castillejos
+[ 49.60- 50.60] n= 5 v= 1 c=0.98 | castillejos eh
+[ 50.60- 52.00] n= 7 v= 2 c=0.96 | Zambales Po
+[ 52.00- 53.60] n= 8 v= 1 c=0.99 | okay so
+[ 53.60- 55.00] n= 7 v= 2 c=0.95 | eh bale ilang beses kang nag da
+[ 55.00- 57.00] n=10 v= 1 c=0.97 | dialysis simula nung three years
+[ 57.00- 59.40] n=12 v= 4 c=0.94 | tatlong beses Po daw three times a week opo oo
+[ 59.40- 59.60] n= 1 v= 1 c=0.53 | W
+[ 59.60- 61.80] n= 7 v= 1 c=0.96 | tapos nagtuturo ka Rin ng pampataas ng pula ng
+[ 62.00- 63.40] n= 4 v= 1 c=0.99 | ano opo ahhh
+[ 63.60- 65.80] n= 6 v= 2 c=0.96 | pang hemoglobin nasalinan ka na BA ng dugo
+[ 66.00- 67.40] n= 4 v= 1 c=0.95 | opo nung first time first time Po
+[ 67.60- 69.00] n= 4 v= 1 c=0.99 | okay okay
+[ 69.20- 69.80] n= 2 v= 1 c=0.96 | so ah
+[ 70.00- 71.80] n= 5 v= 1 c=0.94 | kailan ka napunta Kay dito SA Amin eh
+[ 72.00- 75.40] n= 9 v= 2 c=0.98 | SA aming clinic September Po
+[ 75.60- 76.20] n= 2 v= 1 c=0.95 | oo anong
+[ 76.40- 77.80] n= 4 v= 1 c=0.91 | sabi KO sA iyo ah
+[ 78.00- 80.20] n= 3 v= 1 c=0.95 | sabimo Po DoC ah
+[ 80.80- 81.80] n= 3 v= 2 c=0.94 | detox ah
+[ 82.00- 83.40] n= 4 v= 1 c=0.99 | pagpapawis pagpapawis
+[ 83.60- 85.00] n= 4 v= 1 c=0.97 | hyperbaric chamber opo
+[ 85.20- 87.00] n= 5 v= 1 c=0.98 | nag papa acupuncture BA before opo ah
+[ 87.20- 88.20] n= 3 v= 1 c=0.96 | okay SA inyo Po
+[ 88.40- 89.80] n= 4 v= 1 c=0.98 | okay kasi Yung programa natin dito
+[ 90.00- 91.00] n= 3 v= 1 c=0.98 | tinutulungan natin Yung kidney
+[ 91.20- 94.60] n= 9 v= 1 c=0.96 | mong pwede pang mabuhayo magising
+[ 94.80- 95.80] n= 3 v= 1 c=0.98 | no opo at tsaka
+[ 96.00- 97.80] n= 5 v= 1 c=0.95 | dahil cleansing Ang natural healing
+[ 98.00- 99.80] n= 5 v= 1 c=0.97 | pinalalabas natin SA ibang paraan
+[100.00-102.20] n= 5 v= 2 c=0.98 | so anong nararamdaman mo during that time
+[102.40-103.80] n= 4 v= 1 c=0.98 | ah maganda naman Po no
+[104.00-104.60] n= 2 v= 2 c=1.00 | okay
+[104.80-111.40] n=16 v= 2 c=0.97 | ano Yung pinakamalaking improvement na nakita
+[111.60-113.40] n= 4 v= 1 c=0.95 | dati Po to Kung di Po ako pinapawisan
+[113.60-114.20] n= 2 v= 1 c=1.00 | mmmm
+[114.40-118.60] n=10 v= 1 c=0.97 | nung Po Yung sabi niyong mga herbal ninyong
+[118.80-121.00] n= 5 v= 1 c=0.99 | papawis magpunas ng balat
+[121.20-123.40] n= 6 v= 2 c=0.97 | tungkol SA creatinine mo ma'am kumusta ah
+[123.60-124.60] n= 3 v= 1 c=0.92 | SA creatinine KO Po DoC
+[124.80-129.40] n=12 v= 1 c=0.96 | Yung foot detox Yung dating 9 900
+[129.60-131.80] n= 6 v= 1 c=0.94 | 900 naging 6 na lang Po eh
+[132.00-133.00] n= 3 v= 1 c=0.92 | naging 600 0P0
+[133.20-134.60] n= 3 v= 1 c=0.98 | 600 Yung una ah
+[134.80-136.60] n= 5 v= 1 c=0.99 | Yung unang treatment oh
+[136.80-139.00] n= 6 v= 1 c=0.96 | oh Yung pinagawa niyo pong labor SA akin ah
+[139.20-139.40] n= 1 v= 1 c=0.96 | oh oh
+[139.60-140.60] n= 3 v= 1 c=0.98 | so Hindi na siguro
+[140.80-141.40] n= 2 v= 1 c=0.94 | masama Yun ah
+[141.60-143.80] n= 5 v= 1 c=0.99 | from 900 to 600 no
+[144.00-145.40] n= 4 v= 1 c=0.96 | ah naulit na BA Yung mga test mo nitong mga araw
+[145.60-146.20] n= 2 v= 2 c=0.92 | HindilPA Po DOCah
+[146.40-148.60] n= 5 v= 1 c=0.98 | Hindi PA siguro ulitin natin no
+[148.80-149.00] n= 1 v= 1 c=0.95 | Kasinung treatment na ginagawa opo ah
+[149.20-152.60] n= 8 v= 1 c=0.97 | Kasi nung time na Yun mas marami kang
+[152.80-155.40] n= 7 v= 1 c=0.94 | Yung sabi Ko sayo na iscrub mo Yung balat mo
+[155.60-158.60] n= 6 v= 1 c=0.97 | Yung sabi niyo pong ah
+[158.80-160.60] n= 4 v= 2 c=0.99 | Soob
+[160.80-161.40] n= 2 v= 1 c=0.99 | Ang soob Po ay
+[161.60-163.80] n= 6 v= 1 c=0.98 | steam bath opo Yun Po Yungah
+[164.00-165.40] n= 4 v= 1 c=0.98 | syempre kailangan mong papawisin
+[165.60-168.20] n= 7 v= 2 c=0.96 | Kung kailangan mong mag two timesa day na
+[168.40-169.40] n= 3 v= 1 c=0.96 | di mas maganda no
+[169.60-171.40] n= 5 v= 1 c=0.97 | at tsaka Po Yung gamot na binigay niyo Po SA akin
+[171.60-173.00] n= 2 v= 1 c=0.99 | mga gamot
+[173.20-174.20] n= 3 v= 1 c=1.00 | Yung mga Hindi Po
+[174.40-175.40] n= 3 v= 2 c=0.99 | herbal Yung tabletas
+[175.60-176.60] n= 3 v= 1 c=0.97 | Ang energy mo naman kumusta
+[176.80-177.00] n= 1 v= 1 c=0.95 | lantang guiayeh
+[177.20-177.40] n= 1 v= 1 c=0.94 | kasi di BA pag nag dialysis ka naman parakang
+[177.60-177.80] n= 1 v= 1 c=0.92 | lantang guiay eh
+[178.00-178.20] n= 1 v= 1 c=0.94 | kasi di BA pag nag dialysis ka naman parakang
+[178.40-179.40] n= 3 v= 1 c=0.95 | lantang guiayeh
+[179.60-179.80] n= 1 v= 1 c=0.93 | kasi di BA pag nag dialysis ka naman para kang
+[180.00-181.00] n= 3 v= 1 c=0.99 | kumusta na ngayon Hindi naman Po
+[181.20-181.40] n= 1 v= 1 c=0.98 | ako ganun ah
+[181.60-183.40] n= 4 v= 2 c=0.98 | Hindi kainaman ganun opo
+[183.60-184.60] n= 3 v= 1 c=0.94 | so lumakas
+[184.80-185.80] n= 3 v= 1 c=0.95 | lakas ka BA kahit paano
+[186.00-187.40] n= 3 v= 1 c=0.94 | lumakas PA ako DoC ah
+[187.60-188.60] n= 3 v= 1 c=0.99 | magana akong kumain ah
+[188.80-189.80] n= 3 v= 1 c=0.97 | kumpara SA dati so
+[190.00-191.40] n= 4 v= 1 c=0.94 | dati eh minsan walang gana
+[191.60-194.20] n= 7 v= 2 c=0.95 | so Hindi PA naman tayo totally magaling no
+[194.40-194.60] n= 1 v= 1 c=0.92 | so ako Doc
+[194.80-195.80] n= 3 v= 1 c=0.99 | kasi talagang ah
+[196.00-197.40] n= 4 v= 1 c=0.97 | SA atin ginagawa natin
+[197.60-198.60] n= 3 v= 1 c=0.99 | ginagawa natin Yung paraan
+[198.80-202.20] n= 9 v= 3 c=0.97 | para umakyat Yung percentage man langnung
+[202.40-203.80] n= 4 v= 1 c=0.97 | o Kung Hindi man mailis
+[204.00-205.40] n= 4 v= 1 c=0.95 | malinis natin SAibang paraan
+[205.60-206.20] n= 2 v= 1 c=0.99 | opo di naman
+[206.40-207.80] n= 4 v= 1 c=0.98 | kita sinabi Yung tigil mo Yung dialysis
+[208.00-210.20] n= 6 v= 2 c=0.99 | Hindi pero sabi ano
+[210.40-211.80] n= 4 v= 1 c=0.99 | tinigil mo Yung isang dialysis mo
+[212.00-213.40] n= 4 v= 2 c=0.99 | minsan Po ah
+[213.60-214.60] n= 3 v= 1 c=0.97 | he nakaya naman
+[214.80-216.20] n= 4 v= 1 c=0.97 | nakaya Po ah okay
+[216.40-219.40] n= 7 v= 1 c=0.95 | so anong masasabi mo sA mga viewers
+[219.60-221.80] n= 6 v= 2 c=0.95 | Kung meron silang katulad ng kaso mo na
+[222.00-225.00] n= 6 v= 1 c=0.94 | Kung may katulad Po kayo SA kaso Ko
+[225.20-226.20] n= 3 v= 1 c=0.94 | punta lang Po kayo Kay Doc
+[226.40-228.20] n= 5 v= 1 c=0.97 | Dizon dito SA olongapo ah
+[228.40-229.40] n= 3 v= 1 c=0.99 | si Lord naman Ang tumutulong
+[229.60-231.40] n= 5 v= 1 c=0.97 | Hindi naman tayo tinuturuan lang natin no
+[231.60-233.80] n= 6 v= 1 c=0.94 | kasi ikaw nga SA bahay mo na ginagawa eh
+[234.00-235.80] n= 4 v= 1 c=0.88 | di BA opo 00
+[236.00-237.00] n= 3 v= 1 c=0.94 | so Yung iba Po
+[237.20-240.20] n= 7 v= 1 c=0.96 | Yung iba tinuro namin para magawa mo SA bahay
+[240.40-242.20] n= 5 v= 1 c=0.94 | so l hope ituloy mo opo
+[242.40-244.20] n= 5 v= 1 c=0.98 | kasi Hindi PA totally malinis Ang lahat
+[244.40-245.40] n= 3 v= 1 c=0.96 | Hindi PA no opo
+[245.60-247.40] n= 5 v= 1 c=0.99 | Kung sira Ang kidney gawan ng paraan
+[247.60-248.20] n= 2 v= 1 c=0.90 | no:opo
+[248.40-249.40] n= 3 v= 1 c=0.99 | kumbaga Kung sira Ang Pinto
+[249.60-251.80] n= 6 v= 1 c=0.97 | buksan Ang bintana Yun Yung ginagawa natin opo
+[252.00-254.60] n= 6 v= 2 c=0.97 | doking kaya dapat palabasin mo SA mga bintana
+[254.80-256.20] n= 4 v= 1 c=0.95 | and sana pagpalain ka ng panginoon no
+[256.40-257.00] n= 2 v= 1 c=0.97 | salamat Po oh sige
+[257.20-258.60] n= 4 v= 1 c=0.99 | god bless salamat Po
+[258.80-261.80] n= 8 v= 3 c=0.90 | COR.MAGSAYSAYDRIVE.EAST TAPINAG
+phrases: 141

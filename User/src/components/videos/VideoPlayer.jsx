@@ -14,7 +14,7 @@ function VideoPlayer({ source, title, poster, autoplay = false }) {
   if (media.provider === "facebook" || media.provider === "youtube") {
     return (
       <iframe
-        className="video-embed"
+        className="block size-full border-0 bg-[#111]"
         src={embedUrl}
         title={title}
         // This iframe stays mounted in the persistent preview host. Lazy loading
@@ -32,7 +32,7 @@ function VideoPlayer({ source, title, poster, autoplay = false }) {
   if (media.provider === "file-url") {
     return (
       <video
-        className="video-native"
+        className="block size-full bg-[#111] object-contain"
         controls
         autoPlay={autoplay}
         playsInline
@@ -43,7 +43,7 @@ function VideoPlayer({ source, title, poster, autoplay = false }) {
   }
 
   return (
-    <p className="video-source-error" role="status">
+    <p className="p-6 text-sm text-white" role="status">
       This video source is unsupported. Please use a public YouTube or Facebook
       video link, or a direct video file URL.
     </p>

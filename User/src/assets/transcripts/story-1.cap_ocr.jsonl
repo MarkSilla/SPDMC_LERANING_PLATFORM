@@ -1,0 +1,805 @@
+{"t": 0.0, "toks": []}
+{"t": 0.2, "toks": [{"t": "Kung sira Ang kidney gawan ng paraan", "c": 0.984, "x0": 68.8, "x1": 292.0, "y0": 11.2, "y1": 24.8}]}
+{"t": 0.4, "toks": [{"t": "Kung sira Ang kidney gawan ng paraan", "c": 0.96, "x0": 68.5, "x1": 292.2, "y0": 11.0, "y1": 25.0}]}
+{"t": 0.6, "toks": [{"t": "Kung sira Ang kidney gawan ng paraan", "c": 0.992, "x0": 68.8, "x1": 292.2, "y0": 11.0, "y1": 25.0}]}
+{"t": 0.8, "toks": [{"t": "Kung sira Ang kidney gawan ng paraan", "c": 0.991, "x0": 68.8, "x1": 292.2, "y0": 11.0, "y1": 25.0}]}
+{"t": 1.0, "toks": [{"t": "Kung sira Ang kidney gawan ng paraan", "c": 0.991, "x0": 68.8, "x1": 292.2, "y0": 11.0, "y1": 25.0}]}
+{"t": 1.2, "toks": [{"t": "Kung sira Ang kidney gawan ng paraan", "c": 0.99, "x0": 68.8, "x1": 292.0, "y0": 11.0, "y1": 25.0}]}
+{"t": 1.4, "toks": [{"t": "Kung sira Ang kidney gawan ng paraan", "c": 0.992, "x0": 68.8, "x1": 292.0, "y0": 11.0, "y1": 25.0}]}
+{"t": 1.6, "toks": [{"t": "Kung sira Ang kidney gawan ng paraan", "c": 0.991, "x0": 68.8, "x1": 292.0, "y0": 11.0, "y1": 25.0}]}
+{"t": 1.8, "toks": [{"t": "Kung sira Ang kidney gawan ng paraan", "c": 0.977, "x0": 68.8, "x1": 292.0, "y0": 11.2, "y1": 24.5}]}
+{"t": 2.0, "toks": [{"t": "Kung sira Ang kidney gawan ng paraan", "c": 0.989, "x0": 68.8, "x1": 292.0, "y0": 11.2, "y1": 24.5}]}
+{"t": 2.2, "toks": [{"t": "Kung sira Ang kidney gawan ng paraan", "c": 0.988, "x0": 68.8, "x1": 292.0, "y0": 11.2, "y1": 24.5}]}
+{"t": 2.4, "toks": [{"t": "no opo", "c": 0.963, "x0": 159.2, "x1": 200.8, "y0": 10.8, "y1": 25.0}]}
+{"t": 2.6, "toks": [{"t": "no opo", "c": 0.992, "x0": 159.5, "x1": 200.5, "y0": 11.0, "y1": 24.8}]}
+{"t": 2.8, "toks": [{"t": "no opo", "c": 0.995, "x0": 159.5, "x1": 200.8, "y0": 11.0, "y1": 24.8}]}
+{"t": 3.0, "toks": [{"t": "no opo", "c": 0.994, "x0": 159.5, "x1": 200.8, "y0": 10.8, "y1": 24.8}]}
+{"t": 3.2, "toks": [{"t": "kumbaga Kung sira Ang Pinto", "c": 0.991, "x0": 95.2, "x1": 265.0, "y0": 11.0, "y1": 24.5}]}
+{"t": 3.4, "toks": [{"t": "kumbaga Kung sira Ang Pinto", "c": 0.993, "x0": 95.2, "x1": 265.0, "y0": 11.0, "y1": 24.5}]}
+{"t": 3.6, "toks": [{"t": "kumbaga Kung sira Ang Pinto", "c": 0.994, "x0": 95.0, "x1": 265.0, "y0": 10.8, "y1": 24.8}]}
+{"t": 3.8, "toks": [{"t": "kumbaga Kung sira Ang Pinto", "c": 0.996, "x0": 95.2, "x1": 265.0, "y0": 11.0, "y1": 24.5}]}
+{"t": 4.0, "toks": [{"t": "kumbaga Kung sira Ang Pinto", "c": 0.996, "x0": 95.2, "x1": 265.0, "y0": 11.0, "y1": 24.2}]}
+{"t": 4.2, "toks": [{"t": "kumbaga Kung sira Ang Pinto", "c": 0.983, "x0": 95.5, "x1": 265.0, "y0": 11.0, "y1": 24.2}]}
+{"t": 4.4, "toks": [{"t": "buksan Ang bintana", "c": 0.994, "x0": 122.0, "x1": 238.0, "y0": 11.5, "y1": 24.0}]}
+{"t": 4.6, "toks": [{"t": "buksan Ang bintana", "c": 0.994, "x0": 122.0, "x1": 238.0, "y0": 11.5, "y1": 24.0}]}
+{"t": 4.8, "toks": [{"t": "buksan Ang bintana", "c": 0.991, "x0": 122.0, "x1": 238.2, "y0": 10.8, "y1": 24.8}]}
+{"t": 5.0, "toks": [{"t": "buksan Ang bintana", "c": 0.997, "x0": 122.0, "x1": 238.2, "y0": 11.2, "y1": 24.2}]}
+{"t": 5.2, "toks": [{"t": "buksan Ang bintana", "c": 0.995, "x0": 122.2, "x1": 238.2, "y0": 11.5, "y1": 24.0}]}
+{"t": 5.4, "toks": [{"t": "buksan Ang bintana", "c": 0.969, "x0": 122.5, "x1": 238.2, "y0": 11.2, "y1": 24.2}]}
+{"t": 5.6, "toks": []}
+{"t": 5.8, "toks": []}
+{"t": 6.0, "toks": []}
+{"t": 6.2, "toks": [{"t": "magandang umaga magandang umaga", "c": 0.974, "x0": 70.0, "x1": 290.5, "y0": 12.5, "y1": 24.2}]}
+{"t": 6.4, "toks": [{"t": "magandang umaga magandang umaga", "c": 0.975, "x0": 70.0, "x1": 290.5, "y0": 12.5, "y1": 24.2}]}
+{"t": 6.6, "toks": [{"t": "magandang umaga magandang umaga", "c": 0.974, "x0": 70.0, "x1": 290.5, "y0": 12.5, "y1": 24.2}]}
+{"t": 6.8, "toks": [{"t": "ebewn 6uepue6ew e6ewn 6uepue6e", "c": 0.757, "x0": 69.5, "x1": 290.2, "y0": 12.2, "y1": 24.2}]}
+{"t": 7.0, "toks": [{"t": "magandang umaga magandang umaga", "c": 0.981, "x0": 69.5, "x1": 290.5, "y0": 12.2, "y1": 24.5}]}
+{"t": 7.2, "toks": [{"t": "magandang umaga magandang umaga", "c": 0.972, "x0": 69.5, "x1": 290.5, "y0": 12.2, "y1": 24.5}]}
+{"t": 7.4, "toks": [{"t": "magandang umaga magandang umaga", "c": 0.971, "x0": 69.5, "x1": 290.5, "y0": 12.0, "y1": 24.5}]}
+{"t": 7.6, "toks": [{"t": "magandang umaga magandang umaga", "c": 0.979, "x0": 69.5, "x1": 290.5, "y0": 12.0, "y1": 24.5}]}
+{"t": 7.8, "toks": [{"t": "dok sabihin mo nga SA audience Kung anong", "c": 0.96, "x0": 51.0, "x1": 307.0, "y0": 0.5, "y1": 15.8}, {"t": "pangalanmo", "c": 0.993, "x0": 143.2, "x1": 217.2, "y0": 21.5, "y1": 33.5}]}
+{"t": 8.0, "toks": [{"t": "dok sabihin mo nga SA audience Kung", "c": 0.955, "x0": 51.0, "x1": 270.5, "y0": 0.5, "y1": 15.5}, {"t": "ganong", "c": 0.973, "x0": 263.5, "x1": 305.8, "y0": 3.5, "y1": 14.2}, {"t": "pangalanmo", "c": 0.993, "x0": 143.2, "x1": 217.2, "y0": 21.5, "y1": 33.5}]}
+{"t": 8.2, "toks": [{"t": "dok sabihin mo nga SA audiance Kung", "c": 0.958, "x0": 50.8, "x1": 270.2, "y0": 1.0, "y1": 15.0}, {"t": "ganong", "c": 0.989, "x0": 263.5, "x1": 305.8, "y0": 3.5, "y1": 14.2}, {"t": "pangalanmo", "c": 0.991, "x0": 143.5, "x1": 217.0, "y0": 21.8, "y1": 33.5}]}
+{"t": 8.4, "toks": [{"t": "dok sabihin mo nga SA audiance Kung", "c": 0.955, "x0": 50.8, "x1": 270.2, "y0": 1.0, "y1": 15.0}, {"t": "ganong", "c": 0.987, "x0": 263.5, "x1": 305.8, "y0": 3.2, "y1": 14.5}, {"t": "pangalanmo", "c": 0.994, "x0": 143.2, "x1": 217.2, "y0": 21.5, "y1": 33.5}]}
+{"t": 8.6, "toks": [{"t": "dok sabihin mo nga SA audience Kung anong", "c": 0.956, "x0": 50.5, "x1": 307.0, "y0": 0.8, "y1": 15.8}, {"t": "pangalanmo", "c": 0.991, "x0": 143.5, "x1": 217.0, "y0": 21.8, "y1": 33.5}]}
+{"t": 8.8, "toks": [{"t": "dok sabihin mo nga SA audiance Kung anong", "c": 0.955, "x0": 50.8, "x1": 307.0, "y0": 0.8, "y1": 15.5}, {"t": "pangalanmo", "c": 0.994, "x0": 143.2, "x1": 217.2, "y0": 21.5, "y1": 33.5}]}
+{"t": 9.0, "toks": [{"t": "dok sabihin mo nga SA audience Kung anong", "c": 0.947, "x0": 50.5, "x1": 307.0, "y0": 0.5, "y1": 15.5}, {"t": "pangalanmo", "c": 0.994, "x0": 143.2, "x1": 217.2, "y0": 21.5, "y1": 33.5}]}
+{"t": 9.2, "toks": [{"t": "dok sabihin mo nga SA audience Kung anong", "c": 0.973, "x0": 50.5, "x1": 307.0, "y0": 0.5, "y1": 15.5}, {"t": "pangalanmo", "c": 0.994, "x0": 143.2, "x1": 217.2, "y0": 21.5, "y1": 33.5}]}
+{"t": 9.4, "toks": [{"t": "dok sabihin mo nga SA audience Kung anong", "c": 0.973, "x0": 50.8, "x1": 306.8, "y0": 0.8, "y1": 15.5}, {"t": "pangalanmo", "c": 0.993, "x0": 143.2, "x1": 217.2, "y0": 21.5, "y1": 33.5}]}
+{"t": 9.6, "toks": [{"t": "dok sabihin mo nga SA audience Kung", "c": 0.973, "x0": 50.8, "x1": 269.5, "y0": 0.8, "y1": 15.2}, {"t": "anong", "c": 0.976, "x0": 268.5, "x1": 305.8, "y0": 3.8, "y1": 14.2}, {"t": "pangalanmo", "c": 0.994, "x0": 143.2, "x1": 217.2, "y0": 21.5, "y1": 33.5}]}
+{"t": 9.8, "toks": [{"t": "dok sabihin mo nga SA audience Kung anong", "c": 0.966, "x0": 50.5, "x1": 306.5, "y0": 0.2, "y1": 16.0}, {"t": "pangalanmo", "c": 0.993, "x0": 143.2, "x1": 217.2, "y0": 21.5, "y1": 33.5}]}
+{"t": 10.0, "toks": [{"t": "dok sabihin mo nga SA audience Kung anong", "c": 0.971, "x0": 50.8, "x1": 306.5, "y0": 0.5, "y1": 16.0}, {"t": "pangalan mo", "c": 0.915, "x0": 143.8, "x1": 217.2, "y0": 22.0, "y1": 33.2}]}
+{"t": 10.2, "toks": [{"t": "dok sabihin mo nga SA audience Kung anong", "c": 0.972, "x0": 50.8, "x1": 306.5, "y0": 0.5, "y1": 16.0}, {"t": "pangalan mo", "c": 0.926, "x0": 143.8, "x1": 217.2, "y0": 22.0, "y1": 33.2}]}
+{"t": 10.4, "toks": [{"t": "dok sabihin mo nga SA audience Kung anong", "c": 0.972, "x0": 50.8, "x1": 306.5, "y0": 0.5, "y1": 16.0}, {"t": "pangalan mo", "c": 0.964, "x0": 143.5, "x1": 217.0, "y0": 21.8, "y1": 33.5}]}
+{"t": 10.6, "toks": [{"t": "anong sakit mo at gaano katagal na Yung", "c": 0.962, "x0": 60.0, "x1": 297.2, "y0": 0.5, "y1": 15.8}, {"t": "problema ako nga", "c": 0.97, "x0": 128.8, "x1": 231.5, "y0": 21.2, "y1": 34.0}]}
+{"t": 10.8, "toks": [{"t": "anong sakit mo at gaano katagal na Yung", "c": 0.964, "x0": 60.0, "x1": 297.2, "y0": 0.5, "y1": 15.8}, {"t": "problema ako nga", "c": 0.971, "x0": 128.8, "x1": 231.5, "y0": 21.2, "y1": 34.0}]}
+{"t": 11.0, "toks": [{"t": "anong sakit mo at gaano katagal na Yung", "c": 0.956, "x0": 60.0, "x1": 297.2, "y0": 0.8, "y1": 15.8}, {"t": "problema ako nga", "c": 0.973, "x0": 128.8, "x1": 231.5, "y0": 21.2, "y1": 34.0}]}
+{"t": 11.2, "toks": [{"t": "anong sakit mo at gaano katagal na Yung", "c": 0.963, "x0": 59.8, "x1": 297.2, "y0": 0.5, "y1": 15.8}, {"t": "problema ako nga", "c": 0.974, "x0": 128.8, "x1": 231.5, "y0": 21.2, "y1": 34.0}]}
+{"t": 11.4, "toks": [{"t": "anong sakit mo at gaano katagal na Yung", "c": 0.964, "x0": 60.2, "x1": 297.0, "y0": 1.2, "y1": 15.2}, {"t": "problema ako nga", "c": 0.969, "x0": 129.0, "x1": 231.8, "y0": 21.2, "y1": 34.0}]}
+{"t": 11.6, "toks": [{"t": "anong sakit mo at gaano katagal na Yung", "c": 0.952, "x0": 60.5, "x1": 297.0, "y0": 1.2, "y1": 15.5}, {"t": "problema ako nga", "c": 0.969, "x0": 129.0, "x1": 231.8, "y0": 21.2, "y1": 34.0}]}
+{"t": 11.8, "toks": [{"t": "anong sakit mo at gaano katagal na Yung", "c": 0.963, "x0": 60.0, "x1": 297.2, "y0": 0.8, "y1": 15.8}, {"t": "problema ako nga", "c": 0.972, "x0": 129.0, "x1": 231.8, "y0": 21.2, "y1": 34.0}]}
+{"t": 12.0, "toks": [{"t": "anong sakit mo at gaano katagal na Yung", "c": 0.966, "x0": 60.0, "x1": 297.2, "y0": 0.8, "y1": 15.8}, {"t": "problema ako nga", "c": 0.969, "x0": 128.8, "x1": 231.8, "y0": 21.2, "y1": 34.0}]}
+{"t": 12.2, "toks": [{"t": "anong sakit mo at gaano katagal na Yung", "c": 0.971, "x0": 60.0, "x1": 297.2, "y0": 0.8, "y1": 15.8}, {"t": "problema ako nga", "c": 0.968, "x0": 128.8, "x1": 231.8, "y0": 21.2, "y1": 34.0}]}
+{"t": 12.4, "toks": [{"t": "anong sakit mo at gaano katagal na Yung", "c": 0.97, "x0": 60.2, "x1": 297.2, "y0": 0.8, "y1": 15.8}, {"t": "problema ako nga", "c": 0.967, "x0": 129.0, "x1": 231.8, "y0": 21.2, "y1": 34.0}]}
+{"t": 12.6, "toks": [{"t": "anong sakit mo at gaano katagal na Yung", "c": 0.966, "x0": 60.2, "x1": 297.2, "y0": 0.8, "y1": 15.8}, {"t": "problema ako nga", "c": 0.968, "x0": 129.0, "x1": 231.8, "y0": 21.2, "y1": 34.0}]}
+{"t": 12.8, "toks": [{"t": "anong sakit mo at gaano katagal na Yung", "c": 0.965, "x0": 60.2, "x1": 297.2, "y0": 1.0, "y1": 15.8}, {"t": "problema ako nga", "c": 0.967, "x0": 128.8, "x1": 231.8, "y0": 21.2, "y1": 34.0}]}
+{"t": 13.0, "toks": [{"t": "anong sakit mo at gaano katagal na Yung", "c": 0.964, "x0": 60.2, "x1": 297.2, "y0": 0.8, "y1": 15.8}, {"t": "problema ako nga", "c": 0.968, "x0": 128.8, "x1": 231.8, "y0": 21.0, "y1": 34.0}]}
+{"t": 13.2, "toks": [{"t": "anong sakit mo at gaano katagal na Yung", "c": 0.965, "x0": 60.2, "x1": 297.2, "y0": 0.8, "y1": 15.8}, {"t": "problema ako nga", "c": 0.963, "x0": 128.8, "x1": 231.8, "y0": 21.0, "y1": 34.0}]}
+{"t": 13.4, "toks": [{"t": "anong sakit mo at gaano katagal na Yung", "c": 0.953, "x0": 60.0, "x1": 297.2, "y0": 0.8, "y1": 15.8}, {"t": "probiema ako nga", "c": 0.963, "x0": 128.8, "x1": 231.8, "y0": 21.0, "y1": 34.0}]}
+{"t": 13.6, "toks": [{"t": "anong sakit mo at gaano katagal na Yung", "c": 0.952, "x0": 60.0, "x1": 297.2, "y0": 0.8, "y1": 15.8}, {"t": "problema ako nga", "c": 0.962, "x0": 128.8, "x1": 231.8, "y0": 21.0, "y1": 34.0}]}
+{"t": 13.8, "toks": [{"t": "anong sakit mo at gaano katagal na Yung", "c": 0.952, "x0": 60.0, "x1": 297.2, "y0": 0.8, "y1": 15.8}, {"t": "problema ako nga", "c": 0.962, "x0": 128.8, "x1": 231.8, "y0": 21.0, "y1": 34.0}]}
+{"t": 14.0, "toks": [{"t": "anong sakit mo at gaano katagal na Yung", "c": 0.952, "x0": 60.0, "x1": 297.2, "y0": 0.8, "y1": 15.8}, {"t": "problema ako nga", "c": 0.988, "x0": 129.0, "x1": 231.8, "y0": 21.2, "y1": 34.0}]}
+{"t": 14.2, "toks": [{"t": "pala Po si Donald oligario", "c": 0.964, "x0": 107.8, "x1": 252.5, "y0": 10.5, "y1": 24.2}]}
+{"t": 14.4, "toks": [{"t": "pala Po si Donald oligario", "c": 0.965, "x0": 107.8, "x1": 252.5, "y0": 10.5, "y1": 24.2}]}
+{"t": 14.6, "toks": [{"t": "pala Po si Donald oligario", "c": 0.967, "x0": 107.8, "x1": 252.5, "y0": 10.5, "y1": 24.2}]}
+{"t": 14.8, "toks": [{"t": "pala Po si Donald Oligario", "c": 0.972, "x0": 107.8, "x1": 252.5, "y0": 10.8, "y1": 24.2}]}
+{"t": 15.0, "toks": [{"t": "pala Po si Donald Oligario", "c": 0.956, "x0": 107.8, "x1": 252.2, "y0": 10.8, "y1": 24.2}]}
+{"t": 15.2, "toks": [{"t": "pala Po si Donald Oligario", "c": 0.956, "x0": 107.8, "x1": 252.2, "y0": 10.8, "y1": 24.2}]}
+{"t": 15.4, "toks": [{"t": "pala Po si Donald Oligario", "c": 0.969, "x0": 107.8, "x1": 252.5, "y0": 11.0, "y1": 24.2}]}
+{"t": 15.6, "toks": [{"t": "pala Po si Donald Oligario", "c": 0.958, "x0": 107.8, "x1": 252.5, "y0": 11.0, "y1": 24.2}]}
+{"t": 15.8, "toks": [{"t": "pala Po si Donald Oligario", "c": 0.954, "x0": 107.8, "x1": 252.5, "y0": 11.0, "y1": 24.2}]}
+{"t": 16.0, "toks": [{"t": "pala Po si Donald Oligario", "c": 0.954, "x0": 107.8, "x1": 252.5, "y0": 11.0, "y1": 24.2}]}
+{"t": 16.2, "toks": [{"t": "42 years old problema K0 ahmm", "c": 0.905, "x0": 87.0, "x1": 273.2, "y0": 10.8, "y1": 24.8}]}
+{"t": 16.4, "toks": [{"t": "42 years old problema K0 ahmm", "c": 0.906, "x0": 87.0, "x1": 273.2, "y0": 10.8, "y1": 24.8}]}
+{"t": 16.6, "toks": [{"t": "42 years old problema K0 ahmm", "c": 0.906, "x0": 87.0, "x1": 273.2, "y0": 10.8, "y1": 24.8}]}
+{"t": 16.8, "toks": [{"t": "42 years old problema K0 ahmm", "c": 0.906, "x0": 87.0, "x1": 273.2, "y0": 10.8, "y1": 24.8}]}
+{"t": 17.0, "toks": [{"t": "42 years old problema K0 ahmm", "c": 0.907, "x0": 87.0, "x1": 273.2, "y0": 10.8, "y1": 24.8}]}
+{"t": 17.2, "toks": [{"t": "42 years old problema K0 ahmm", "c": 0.907, "x0": 87.0, "x1": 273.2, "y0": 10.8, "y1": 24.8}]}
+{"t": 17.4, "toks": [{"t": "42 years old problema K0 ahmm", "c": 0.907, "x0": 87.0, "x1": 273.2, "y0": 10.8, "y1": 24.8}]}
+{"t": 17.6, "toks": [{"t": "42 years oid problema K0 ahmm", "c": 0.937, "x0": 87.0, "x1": 273.0, "y0": 11.0, "y1": 24.2}]}
+{"t": 17.8, "toks": [{"t": "42 years oid problema K0 ahmm", "c": 0.939, "x0": 87.0, "x1": 273.0, "y0": 11.0, "y1": 24.2}]}
+{"t": 18.0, "toks": [{"t": "42 years old problema K0 ahmm", "c": 0.946, "x0": 87.0, "x1": 273.0, "y0": 11.0, "y1": 24.2}]}
+{"t": 18.2, "toks": [{"t": "42 years old problema K0 ahmm", "c": 0.939, "x0": 87.0, "x1": 273.0, "y0": 11.0, "y1": 24.2}]}
+{"t": 18.4, "toks": [{"t": "42 years old problema K0 ahmm", "c": 0.953, "x0": 87.0, "x1": 273.0, "y0": 11.0, "y1": 24.2}]}
+{"t": 18.6, "toks": [{"t": "42 years old problema K0 ahmm", "c": 0.961, "x0": 87.0, "x1": 273.0, "y0": 11.0, "y1": 24.2}]}
+{"t": 18.8, "toks": [{"t": "42 years old problema K0 ahmm", "c": 0.97, "x0": 87.2, "x1": 273.0, "y0": 11.0, "y1": 24.2}]}
+{"t": 19.0, "toks": [{"t": "42 years old problema K0 ahmm", "c": 0.979, "x0": 87.2, "x1": 273.0, "y0": 11.2, "y1": 24.0}]}
+{"t": 19.2, "toks": [{"t": "42 years old problema K0 ahmm", "c": 0.986, "x0": 87.2, "x1": 273.0, "y0": 11.2, "y1": 24.0}]}
+{"t": 19.4, "toks": [{"t": "42 years old problema K0 ahmm", "c": 0.986, "x0": 87.2, "x1": 273.0, "y0": 11.2, "y1": 24.0}]}
+{"t": 19.6, "toks": [{"t": "42 years old problema K0 ahmm", "c": 0.982, "x0": 87.2, "x1": 272.8, "y0": 11.2, "y1": 24.0}]}
+{"t": 19.8, "toks": [{"t": "42 years old problema K0 ahmm", "c": 0.981, "x0": 87.2, "x1": 272.8, "y0": 11.2, "y1": 24.0}]}
+{"t": 20.0, "toks": []}
+{"t": 20.2, "toks": [{"t": "SA kidney mm mm", "c": 0.991, "x0": 127.0, "x1": 233.5, "y0": 11.2, "y1": 24.5}]}
+{"t": 20.4, "toks": [{"t": "SA kidney mm mm", "c": 0.964, "x0": 126.8, "x1": 233.2, "y0": 11.5, "y1": 24.5}]}
+{"t": 20.6, "toks": [{"t": "SA kidnoy mm mm", "c": 0.982, "x0": 126.8, "x1": 233.5, "y0": 11.5, "y1": 24.5}]}
+{"t": 20.8, "toks": [{"t": "SA kidnoy mm mm", "c": 0.985, "x0": 126.8, "x1": 233.5, "y0": 11.5, "y1": 24.5}]}
+{"t": 21.0, "toks": [{"t": "SA kidney mm mm", "c": 0.934, "x0": 126.8, "x1": 233.5, "y0": 11.2, "y1": 24.5}]}
+{"t": 21.2, "toks": [{"t": "SA kidnoy mm mm", "c": 0.98, "x0": 126.8, "x1": 233.5, "y0": 11.5, "y1": 24.5}]}
+{"t": 21.4, "toks": [{"t": "SA kidnoy mm mm", "c": 0.951, "x0": 126.8, "x1": 233.5, "y0": 11.5, "y1": 24.5}]}
+{"t": 21.6, "toks": []}
+{"t": 21.8, "toks": []}
+{"t": 22.0, "toks": []}
+{"t": 22.2, "toks": [{"t": "ah tatlong taon ako nagda dialysis okay", "c": 0.96, "x0": 66.0, "x1": 293.2, "y0": 11.2, "y1": 24.2}]}
+{"t": 22.4, "toks": [{"t": "ah tatlong taon ako nagda dialysis okay", "c": 0.954, "x0": 66.0, "x1": 293.2, "y0": 11.2, "y1": 24.0}]}
+{"t": 22.6, "toks": [{"t": "ah tationg taon ako nagda dialysis okay", "c": 0.962, "x0": 65.5, "x1": 293.2, "y0": 11.5, "y1": 24.0}]}
+{"t": 22.8, "toks": [{"t": "ah tatlong taon ako nagda dialysis okay", "c": 0.963, "x0": 65.5, "x1": 293.2, "y0": 11.5, "y1": 24.0}]}
+{"t": 23.0, "toks": [{"t": "ah tatlong taon ako nagda dialysis okay", "c": 0.964, "x0": 65.5, "x1": 293.2, "y0": 11.5, "y1": 24.0}]}
+{"t": 23.2, "toks": [{"t": "ah tationg taon ako nagda dialysis okay", "c": 0.967, "x0": 65.5, "x1": 293.2, "y0": 11.2, "y1": 24.0}]}
+{"t": 23.4, "toks": [{"t": "ah tationg taon ako nagda dialysis okay", "c": 0.962, "x0": 65.5, "x1": 293.2, "y0": 11.2, "y1": 24.0}]}
+{"t": 23.6, "toks": [{"t": "ah tationg taon ako nagda dialysis okay", "c": 0.974, "x0": 65.2, "x1": 293.2, "y0": 11.0, "y1": 24.2}]}
+{"t": 23.8, "toks": [{"t": "ah tationg taon ako nagda dialysis okay", "c": 0.97, "x0": 65.2, "x1": 293.2, "y0": 11.0, "y1": 24.2}]}
+{"t": 24.0, "toks": [{"t": "ah tatlong taon ako nagda dialysis okay", "c": 0.963, "x0": 65.5, "x1": 293.2, "y0": 11.2, "y1": 24.0}]}
+{"t": 24.2, "toks": [{"t": "ah tatlong taon ako nagda dialysis okay", "c": 0.963, "x0": 65.5, "x1": 293.2, "y0": 11.2, "y1": 24.0}]}
+{"t": 24.4, "toks": [{"t": "ah tatlong taon ako nagda dialysis okay", "c": 0.961, "x0": 65.5, "x1": 293.2, "y0": 11.2, "y1": 24.0}]}
+{"t": 24.6, "toks": [{"t": "ah tatlong taon ako nagda dialysis okay", "c": 0.959, "x0": 65.5, "x1": 293.2, "y0": 11.2, "y1": 24.0}]}
+{"t": 24.8, "toks": [{"t": "ah tatlong taon ako nagda dialysis okay", "c": 0.961, "x0": 65.5, "x1": 293.8, "y0": 11.2, "y1": 24.0}]}
+{"t": 25.0, "toks": [{"t": "ah tatlong taonako nagda dialysis okay", "c": 0.966, "x0": 65.8, "x1": 293.8, "y0": 11.2, "y1": 24.0}]}
+{"t": 25.2, "toks": [{"t": "so ano daw Ang dahilan ng nasira Yung kidney mo", "c": 0.96, "x0": 37.0, "x1": 322.8, "y0": 11.2, "y1": 24.2}]}
+{"t": 25.4, "toks": [{"t": "so ano daw Ang dahilan ng nasira Yung kidney mo", "c": 0.961, "x0": 37.0, "x1": 322.8, "y0": 11.2, "y1": 24.2}]}
+{"t": 25.6, "toks": [{"t": "so ano daw Ang dahilan ng nasira Yung kidney mo", "c": 0.957, "x0": 37.0, "x1": 322.8, "y0": 11.2, "y1": 24.2}]}
+{"t": 25.8, "toks": [{"t": "so ano daw Ang dahilan ng nasira Yung kidney mo", "c": 0.962, "x0": 37.2, "x1": 322.5, "y0": 11.8, "y1": 24.0}]}
+{"t": 26.0, "toks": [{"t": "so ano daw Ang dahilan ng nasira Yung kidney mo", "c": 0.968, "x0": 37.0, "x1": 322.8, "y0": 11.5, "y1": 24.2}]}
+{"t": 26.2, "toks": [{"t": "so ano daw Ang dahilan ng nasira Yung kidney mo", "c": 0.959, "x0": 37.0, "x1": 322.8, "y0": 11.2, "y1": 24.5}]}
+{"t": 26.4, "toks": [{"t": "so ano daw Ang dahilan ng nasira Yung kidney mo", "c": 0.965, "x0": 37.0, "x1": 322.5, "y0": 11.2, "y1": 24.2}]}
+{"t": 26.6, "toks": [{"t": "so ano daw Ang dahilan ng nasira Yung kidney mo", "c": 0.968, "x0": 37.2, "x1": 322.5, "y0": 11.8, "y1": 24.0}]}
+{"t": 26.8, "toks": [{"t": "so ano daw Ang dahilan ng nasira Yung kidney", "c": 0.973, "x0": 37.0, "x1": 304.0, "y0": 11.2, "y1": 24.2}, {"t": "fmo", "c": 0.747, "x0": 298.5, "x1": 321.5, "y0": 14.0, "y1": 22.2}]}
+{"t": 27.0, "toks": [{"t": "so ano daw Ang dahilan ng nasira Yung kidney", "c": 0.973, "x0": 37.0, "x1": 304.0, "y0": 11.2, "y1": 24.2}, {"t": "fmo", "c": 0.737, "x0": 298.2, "x1": 321.8, "y0": 13.5, "y1": 22.5}]}
+{"t": 27.2, "toks": [{"t": "so ano daw Ang dahilan ng nasira Yung kidney mo", "c": 0.975, "x0": 37.0, "x1": 323.0, "y0": 11.2, "y1": 24.2}]}
+{"t": 27.4, "toks": []}
+{"t": 27.6, "toks": []}
+{"t": 27.8, "toks": []}
+{"t": 28.0, "toks": []}
+{"t": 28.2, "toks": []}
+{"t": 28.4, "toks": [{"t": "ah sabi Po nila Doon SA akin", "c": 0.949, "x0": 100.2, "x1": 259.5, "y0": 11.2, "y1": 22.8}]}
+{"t": 28.6, "toks": [{"t": "ah sabi Po nila Doon SA akin", "c": 0.928, "x0": 99.5, "x1": 259.5, "y0": 11.2, "y1": 22.8}]}
+{"t": 28.8, "toks": [{"t": "ah sabi Po nila Doon SA akin", "c": 0.954, "x0": 99.8, "x1": 259.5, "y0": 11.2, "y1": 22.5}]}
+{"t": 29.0, "toks": [{"t": "ah sabi Po nila Doon SA akin", "c": 0.944, "x0": 99.8, "x1": 259.5, "y0": 11.2, "y1": 22.5}]}
+{"t": 29.2, "toks": [{"t": "ah sabi Po nila Doon SA akin", "c": 0.948, "x0": 99.8, "x1": 259.5, "y0": 11.2, "y1": 22.5}]}
+{"t": 29.4, "toks": [{"t": "ah sabi Po nila Doon SA akin", "c": 0.948, "x0": 99.8, "x1": 259.5, "y0": 11.2, "y1": 22.5}]}
+{"t": 29.6, "toks": [{"t": "ah sabi Po nila Doon SA akin", "c": 0.949, "x0": 99.8, "x1": 259.5, "y0": 11.2, "y1": 22.5}]}
+{"t": 29.8, "toks": [{"t": "ah sabi Po nila Doon SA akin", "c": 0.95, "x0": 99.8, "x1": 259.5, "y0": 11.5, "y1": 22.2}]}
+{"t": 30.0, "toks": [{"t": "ah sabi Po nila Doon SA akin", "c": 0.958, "x0": 99.8, "x1": 259.5, "y0": 11.5, "y1": 22.5}]}
+{"t": 30.2, "toks": [{"t": "ah sabi Po nila Doon SA akin", "c": 0.956, "x0": 99.8, "x1": 259.5, "y0": 11.5, "y1": 22.5}]}
+{"t": 30.4, "toks": [{"t": "ah sabi Po nila Doon SA akin", "c": 0.956, "x0": 99.8, "x1": 259.2, "y0": 11.8, "y1": 22.5}]}
+{"t": 30.6, "toks": [{"t": "ah sabi Po nila Doon SA akin", "c": 0.956, "x0": 99.8, "x1": 259.5, "y0": 11.8, "y1": 22.5}]}
+{"t": 30.8, "toks": [{"t": "ah sabi Po nila Doon SA akin", "c": 0.967, "x0": 99.8, "x1": 259.5, "y0": 11.8, "y1": 22.5}]}
+{"t": 31.0, "toks": [{"t": "ah sabi Po nila Doon SA akin", "c": 0.964, "x0": 99.8, "x1": 259.5, "y0": 11.8, "y1": 22.5}]}
+{"t": 31.2, "toks": [{"t": "ah sabi Po nila Doon SA akin", "c": 0.965, "x0": 99.8, "x1": 259.5, "y0": 11.8, "y1": 22.5}]}
+{"t": 31.4, "toks": [{"t": "ah sabi Po nila Doon SA akin", "c": 0.964, "x0": 99.8, "x1": 259.5, "y0": 11.8, "y1": 22.5}]}
+{"t": 31.6, "toks": [{"t": "ah sabi Po nila Doon SA akin", "c": 0.964, "x0": 99.8, "x1": 259.5, "y0": 11.8, "y1": 22.5}]}
+{"t": 31.8, "toks": [{"t": "ah sabi Po nila Doon SA akin", "c": 0.954, "x0": 99.8, "x1": 259.2, "y0": 11.8, "y1": 22.5}]}
+{"t": 32.0, "toks": [{"t": "SA ibang bansa SA Germany", "c": 0.935, "x0": 98.5, "x1": 261.0, "y0": 11.0, "y1": 24.5}]}
+{"t": 32.2, "toks": [{"t": "SA ibang bansa SA Germany", "c": 0.941, "x0": 98.5, "x1": 261.0, "y0": 11.0, "y1": 24.5}]}
+{"t": 32.4, "toks": [{"t": "SA ibang bansa SA Germany", "c": 0.939, "x0": 98.5, "x1": 261.0, "y0": 11.0, "y1": 24.5}]}
+{"t": 32.6, "toks": [{"t": "SA ibang bansa SA Germany", "c": 0.938, "x0": 98.5, "x1": 261.0, "y0": 11.0, "y1": 24.5}]}
+{"t": 32.8, "toks": [{"t": "SA ibang bansa SA Germany", "c": 0.938, "x0": 98.5, "x1": 261.0, "y0": 11.0, "y1": 24.5}]}
+{"t": 33.0, "toks": [{"t": "SA ibang bansa SA Germany", "c": 0.938, "x0": 98.5, "x1": 261.0, "y0": 11.0, "y1": 24.5}]}
+{"t": 33.2, "toks": [{"t": "SA ibang bansa SA Germany", "c": 0.92, "x0": 98.5, "x1": 261.0, "y0": 11.0, "y1": 24.8}]}
+{"t": 33.4, "toks": [{"t": "SA ibang bansa SA Germany", "c": 0.929, "x0": 98.5, "x1": 261.0, "y0": 10.8, "y1": 24.8}]}
+{"t": 33.6, "toks": [{"t": "SA ibang bansa SA Germany", "c": 0.935, "x0": 98.8, "x1": 260.8, "y0": 11.2, "y1": 24.2}]}
+{"t": 33.8, "toks": [{"t": "SA ibang bansa SA Gormany", "c": 0.925, "x0": 98.5, "x1": 261.0, "y0": 11.0, "y1": 24.5}]}
+{"t": 34.0, "toks": [{"t": "SA ibang bansa SA Gormany", "c": 0.925, "x0": 98.5, "x1": 261.0, "y0": 11.0, "y1": 24.5}]}
+{"t": 34.2, "toks": [{"t": "SA ibang bansa SA Germany", "c": 0.918, "x0": 98.5, "x1": 261.0, "y0": 11.0, "y1": 24.5}]}
+{"t": 34.4, "toks": [{"t": "SA ibang bansa SA Germany", "c": 0.918, "x0": 98.5, "x1": 261.0, "y0": 11.0, "y1": 24.5}]}
+{"t": 34.6, "toks": []}
+{"t": 34.8, "toks": [{"t": "Malit Po Yung kidney KO di Po nagpafunction ng", "c": 0.913, "x0": 35.5, "x1": 317.0, "y0": 0.0, "y1": 16.0}, {"t": "00%ah", "c": 0.995, "x0": 159.5, "x1": 201.2, "y0": 21.8, "y1": 31.8}]}
+{"t": 35.0, "toks": [{"t": "Malit Po Yung kidney KO di Po nagpafunction ng", "c": 0.947, "x0": 36.2, "x1": 316.5, "y0": 0.8, "y1": 16.0}, {"t": "00%ah", "c": 0.995, "x0": 159.5, "x1": 201.0, "y0": 21.8, "y1": 31.8}]}
+{"t": 35.2, "toks": [{"t": "Malit Po Yung kidney KO di Po nagpafunction ng", "c": 0.936, "x0": 36.5, "x1": 316.8, "y0": 0.8, "y1": 16.0}, {"t": "00%ah", "c": 0.995, "x0": 159.5, "x1": 201.0, "y0": 21.8, "y1": 31.8}]}
+{"t": 35.4, "toks": [{"t": "Maliit Po Yung kidney KO di Po nagpafunction ng", "c": 0.945, "x0": 36.8, "x1": 316.5, "y0": 1.0, "y1": 15.0}, {"t": "00%ah", "c": 0.995, "x0": 159.5, "x1": 201.0, "y0": 21.8, "y1": 31.8}]}
+{"t": 35.6, "toks": [{"t": "Malit Po Yung kidney KO di Po nagpafunction ng", "c": 0.932, "x0": 36.2, "x1": 316.8, "y0": 0.8, "y1": 16.0}, {"t": "00%ah", "c": 0.995, "x0": 159.5, "x1": 201.0, "y0": 21.8, "y1": 31.8}]}
+{"t": 35.8, "toks": [{"t": "Malit Po Yung kidney KO di Po nagpafunction ng", "c": 0.93, "x0": 36.5, "x1": 316.5, "y0": 0.8, "y1": 15.8}, {"t": "00%ah", "c": 0.995, "x0": 159.5, "x1": 201.0, "y0": 21.8, "y1": 31.8}]}
+{"t": 36.0, "toks": [{"t": "Malit Po Yung kidney KO di Po nagpafunction ng", "c": 0.945, "x0": 36.5, "x1": 316.5, "y0": 0.8, "y1": 15.8}, {"t": "00%ah", "c": 0.995, "x0": 159.5, "x1": 201.0, "y0": 21.8, "y1": 31.8}]}
+{"t": 36.2, "toks": [{"t": "Malit Po Yung kidney KO di Po nagpafunction ng", "c": 0.947, "x0": 36.5, "x1": 317.2, "y0": 1.0, "y1": 15.8}, {"t": "00%ah", "c": 0.995, "x0": 159.5, "x1": 201.0, "y0": 21.8, "y1": 31.8}]}
+{"t": 36.4, "toks": [{"t": "Maliit Po Yung kidney KO di Po nagpafunction ng", "c": 0.944, "x0": 36.8, "x1": 317.0, "y0": 1.2, "y1": 15.5}, {"t": "00%ah", "c": 0.995, "x0": 159.5, "x1": 201.0, "y0": 21.8, "y1": 31.8}]}
+{"t": 36.6, "toks": [{"t": "Malit Po Yung kidney KO di Po nagpafunction ng", "c": 0.948, "x0": 36.5, "x1": 317.2, "y0": 1.0, "y1": 15.8}, {"t": "00%ah", "c": 0.995, "x0": 159.5, "x1": 201.0, "y0": 21.8, "y1": 31.8}]}
+{"t": 36.8, "toks": [{"t": "Malit Po Yung kidney KO di Po nagpafunction ng", "c": 0.943, "x0": 36.2, "x1": 316.5, "y0": 0.0, "y1": 16.5}, {"t": "00%ah", "c": 0.995, "x0": 159.5, "x1": 201.0, "y0": 21.8, "y1": 31.8}]}
+{"t": 37.0, "toks": [{"t": "Malit Po Yung kidney KO di Po nagpafunction ng", "c": 0.944, "x0": 36.2, "x1": 316.5, "y0": 0.0, "y1": 16.5}, {"t": "00%ah", "c": 0.995, "x0": 159.5, "x1": 201.0, "y0": 21.8, "y1": 31.8}]}
+{"t": 37.2, "toks": [{"t": "Malit Po Yung kidney KO di Po nagpafunction ng", "c": 0.947, "x0": 36.2, "x1": 316.5, "y0": 0.0, "y1": 16.5}, {"t": "00%ah", "c": 0.995, "x0": 159.5, "x1": 201.0, "y0": 21.8, "y1": 31.8}]}
+{"t": 37.4, "toks": [{"t": "Malit Po Yung kidney KO di Po nagpafunction ng", "c": 0.951, "x0": 36.2, "x1": 316.5, "y0": 0.0, "y1": 16.5}, {"t": "00%ah", "c": 0.995, "x0": 159.5, "x1": 201.0, "y0": 21.8, "y1": 31.8}]}
+{"t": 37.6, "toks": [{"t": "Maliit Po Yung kidney KO di Po nagpafunction ng", "c": 0.947, "x0": 36.8, "x1": 315.5, "y0": 1.2, "y1": 15.5}, {"t": "00%ah", "c": 0.997, "x0": 159.5, "x1": 201.0, "y0": 21.8, "y1": 31.8}]}
+{"t": 37.8, "toks": [{"t": "Maliit Po Yung kidney KO di Po nagpafunction ng", "c": 0.948, "x0": 36.8, "x1": 315.5, "y0": 1.2, "y1": 15.5}, {"t": "00%ah", "c": 0.997, "x0": 159.5, "x1": 201.2, "y0": 21.8, "y1": 31.8}]}
+{"t": 38.0, "toks": [{"t": "Maliit Po Yung kidney KO di Po nagpafunction ng", "c": 0.946, "x0": 36.8, "x1": 315.5, "y0": 1.2, "y1": 15.5}, {"t": "00%ah", "c": 0.997, "x0": 159.5, "x1": 201.2, "y0": 21.8, "y1": 31.8}]}
+{"t": 38.2, "toks": [{"t": "Maliit Po Yung kidney KO di Po nagpafunction ng", "c": 0.946, "x0": 36.8, "x1": 315.5, "y0": 1.2, "y1": 15.5}, {"t": "00%ah", "c": 0.996, "x0": 159.5, "x1": 201.2, "y0": 21.8, "y1": 31.8}]}
+{"t": 38.4, "toks": [{"t": "Maliit Po Yung kidney KO di Po nagpafunction ng", "c": 0.945, "x0": 36.8, "x1": 315.8, "y0": 1.2, "y1": 15.5}, {"t": "00%ah", "c": 0.996, "x0": 159.5, "x1": 201.2, "y0": 21.8, "y1": 31.8}]}
+{"t": 38.6, "toks": [{"t": "Maliit Po Yung kidney KO di Po nagpafunction ng", "c": 0.945, "x0": 36.8, "x1": 315.8, "y0": 1.2, "y1": 15.5}, {"t": "00%ah", "c": 0.996, "x0": 159.5, "x1": 201.2, "y0": 21.8, "y1": 31.8}]}
+{"t": 38.8, "toks": [{"t": "Malit Po Yung kidney KO di Po nagpafunction ng", "c": 0.937, "x0": 36.5, "x1": 316.2, "y0": 1.0, "y1": 15.8}, {"t": "00% ah", "c": 0.97, "x0": 159.5, "x1": 201.2, "y0": 21.5, "y1": 31.8}]}
+{"t": 39.0, "toks": [{"t": "so parang inborn opo tapos ahin", "c": 0.976, "x0": 85.8, "x1": 273.5, "y0": 11.2, "y1": 24.5}]}
+{"t": 39.2, "toks": [{"t": "so parang inborn opo tapos ahin", "c": 0.975, "x0": 85.5, "x1": 273.5, "y0": 10.8, "y1": 24.8}]}
+{"t": 39.4, "toks": [{"t": "so parang inborn opo tapos ahin", "c": 0.971, "x0": 85.5, "x1": 273.5, "y0": 10.8, "y1": 24.8}]}
+{"t": 39.6, "toks": [{"t": "so parang inborn opo tapos ah in", "c": 0.953, "x0": 86.0, "x1": 273.2, "y0": 11.2, "y1": 24.5}]}
+{"t": 39.8, "toks": [{"t": "so parang inborn opo tapos ah in", "c": 0.97, "x0": 86.0, "x1": 273.5, "y0": 11.2, "y1": 24.5}]}
+{"t": 40.0, "toks": [{"t": "so parang inborn opo tapos ah in", "c": 0.957, "x0": 85.8, "x1": 273.5, "y0": 11.2, "y1": 24.5}]}
+{"t": 40.2, "toks": [{"t": "so parang inborn opo tapos ahin", "c": 0.989, "x0": 85.8, "x1": 273.5, "y0": 11.2, "y1": 24.2}]}
+{"t": 40.4, "toks": [{"t": "so parang inborn opo tapos ah in", "c": 0.961, "x0": 85.8, "x1": 273.5, "y0": 11.2, "y1": 24.2}]}
+{"t": 40.6, "toks": [{"t": "so parang inborn opo tapos ahin", "c": 0.989, "x0": 85.8, "x1": 273.5, "y0": 11.2, "y1": 24.2}]}
+{"t": 40.8, "toks": [{"t": "so parang inborn opo tapos ah in", "c": 0.973, "x0": 85.5, "x1": 273.5, "y0": 11.2, "y1": 24.5}]}
+{"t": 41.0, "toks": [{"t": "so parang inborn opo tapos ahin", "c": 0.991, "x0": 85.8, "x1": 273.5, "y0": 11.2, "y1": 24.5}]}
+{"t": 41.2, "toks": [{"t": "so parang inborn opo tapos ah in", "c": 0.977, "x0": 85.8, "x1": 273.5, "y0": 11.2, "y1": 24.5}]}
+{"t": 41.4, "toks": [{"t": "so parang inborn opo tapos ah in", "c": 0.968, "x0": 85.8, "x1": 273.5, "y0": 11.0, "y1": 24.2}]}
+{"t": 41.6, "toks": [{"t": "so parang inborn opo tapos ah in", "c": 0.974, "x0": 85.8, "x1": 273.5, "y0": 11.0, "y1": 24.2}]}
+{"t": 41.8, "toks": [{"t": "so parang inborn opo tapos ah in", "c": 0.973, "x0": 85.8, "x1": 273.5, "y0": 11.0, "y1": 24.2}]}
+{"t": 42.0, "toks": [{"t": "so parang inborn opo tapos ah in", "c": 0.972, "x0": 85.8, "x1": 273.5, "y0": 11.0, "y1": 24.2}]}
+{"t": 42.2, "toks": [{"t": "so parang inborn opo tapos ah in", "c": 0.971, "x0": 85.8, "x1": 273.5, "y0": 11.0, "y1": 24.2}]}
+{"t": 42.4, "toks": []}
+{"t": 42.6, "toks": []}
+{"t": 42.8, "toks": []}
+{"t": 43.0, "toks": [{"t": "UC:", "c": 0.528, "x0": 87.0, "x1": 120.2, "y0": 0.0, "y1": 21.0}]}
+{"t": 43.2, "toks": []}
+{"t": 43.4, "toks": []}
+{"t": 43.6, "toks": [{"t": "dalawang beses Po nila akong Im biopsy taga", "c": 0.964, "x0": 50.5, "x1": 310.0, "y0": 10.5, "y1": 24.8}]}
+{"t": 43.8, "toks": [{"t": "dalawang beses Po nila akong Im biopsy taga", "c": 0.965, "x0": 50.5, "x1": 310.0, "y0": 10.5, "y1": 24.8}]}
+{"t": 44.0, "toks": [{"t": "dalawang beses Po nila akong lm biopsy taga", "c": 0.97, "x0": 50.8, "x1": 309.8, "y0": 10.8, "y1": 24.8}]}
+{"t": 44.2, "toks": [{"t": "dalawang beses Po nila akong Im biopsy taga", "c": 0.968, "x0": 50.5, "x1": 310.0, "y0": 10.5, "y1": 24.8}]}
+{"t": 44.4, "toks": [{"t": "dalawang beses Po nila akong Im biopsy taga", "c": 0.965, "x0": 50.5, "x1": 310.0, "y0": 10.8, "y1": 24.8}]}
+{"t": 44.6, "toks": [{"t": "dalawang beses Po nila akong Im biopsy taga", "c": 0.957, "x0": 50.5, "x1": 310.0, "y0": 10.8, "y1": 24.8}]}
+{"t": 44.8, "toks": [{"t": "dalawang beses Po nila akong Im biopsy taga", "c": 0.957, "x0": 50.5, "x1": 310.0, "y0": 10.8, "y1": 24.8}]}
+{"t": 45.0, "toks": [{"t": "dalawang beses Po nila akong Im biopsy taga", "c": 0.956, "x0": 50.2, "x1": 310.2, "y0": 10.2, "y1": 25.0}]}
+{"t": 45.2, "toks": [{"t": "dalawang beses Po nila akong Im biopsy taga", "c": 0.956, "x0": 50.2, "x1": 310.2, "y0": 10.2, "y1": 25.0}]}
+{"t": 45.4, "toks": [{"t": "dalawang beses Po nila akong Im biopsy taga", "c": 0.966, "x0": 50.2, "x1": 310.2, "y0": 10.5, "y1": 25.0}]}
+{"t": 45.6, "toks": [{"t": "dalawang beses Po nila akong Im biopsy taga", "c": 0.952, "x0": 50.2, "x1": 310.2, "y0": 10.5, "y1": 25.0}]}
+{"t": 45.8, "toks": [{"t": "dalawang beses Po nila akong Im biopsy taga", "c": 0.953, "x0": 50.2, "x1": 310.2, "y0": 10.5, "y1": 25.0}]}
+{"t": 46.0, "toks": [{"t": "dalawang beses Po nila akong Im biopsy taga", "c": 0.953, "x0": 50.2, "x1": 309.5, "y0": 10.5, "y1": 24.8}]}
+{"t": 46.2, "toks": [{"t": "saan ka bale taga dito Poako SA Castillejos", "c": 0.937, "x0": 55.8, "x1": 303.8, "y0": 11.5, "y1": 23.8}]}
+{"t": 46.4, "toks": [{"t": "saan ka bale taga dito Poako SA Castillejos", "c": 0.946, "x0": 55.8, "x1": 303.8, "y0": 11.5, "y1": 23.8}]}
+{"t": 46.6, "toks": [{"t": "saan ka bale taga dito Po ako SA Castillejos", "c": 0.932, "x0": 55.8, "x1": 303.8, "y0": 11.5, "y1": 23.8}]}
+{"t": 46.8, "toks": [{"t": "saan ka bale taga dito Po ako SA Castillejos", "c": 0.931, "x0": 55.8, "x1": 303.8, "y0": 11.5, "y1": 23.8}]}
+{"t": 47.0, "toks": [{"t": "saan ka bale taga dito Po ako SA Castillejos", "c": 0.929, "x0": 55.8, "x1": 303.8, "y0": 11.5, "y1": 23.8}]}
+{"t": 47.2, "toks": [{"t": "saan ka bale taga dito Po ako SA Castillejos", "c": 0.929, "x0": 55.8, "x1": 303.8, "y0": 11.5, "y1": 23.8}]}
+{"t": 47.4, "toks": [{"t": "saan ka bale taga dito Po ako SA Castillejos", "c": 0.954, "x0": 55.5, "x1": 304.0, "y0": 11.0, "y1": 24.2}]}
+{"t": 47.6, "toks": [{"t": "saan ka bale taga dito Po ako SA Castillejos", "c": 0.952, "x0": 55.5, "x1": 304.0, "y0": 11.0, "y1": 24.2}]}
+{"t": 47.8, "toks": [{"t": "saan ka bale taga dito Po ako SA Castillejos", "c": 0.957, "x0": 55.5, "x1": 304.0, "y0": 11.0, "y1": 24.2}]}
+{"t": 48.0, "toks": [{"t": "saan ka bale taga dito Po ako SA Castillejos", "c": 0.946, "x0": 55.5, "x1": 304.0, "y0": 11.2, "y1": 23.8}]}
+{"t": 48.2, "toks": [{"t": "saan ka bale taga dito Po ako SA Castillejos", "c": 0.952, "x0": 55.5, "x1": 304.0, "y0": 11.2, "y1": 23.8}]}
+{"t": 48.4, "toks": [{"t": "saan ka bale taga dito Po ako SA Castillejos", "c": 0.943, "x0": 55.8, "x1": 304.0, "y0": 11.2, "y1": 23.8}]}
+{"t": 48.6, "toks": [{"t": "saan ka bale taga dito Po ako SA Castillejos", "c": 0.943, "x0": 55.8, "x1": 304.0, "y0": 11.2, "y1": 23.8}]}
+{"t": 48.8, "toks": [{"t": "saan ka bale taga dito Po ako SA Castillejos", "c": 0.947, "x0": 55.8, "x1": 304.0, "y0": 11.2, "y1": 23.8}]}
+{"t": 49.0, "toks": [{"t": "saan ka bale taga dito Po ako SA Castillcjos", "c": 0.949, "x0": 55.8, "x1": 303.5, "y0": 11.2, "y1": 23.8}]}
+{"t": 49.2, "toks": [{"t": "saan ka bale taga dito Po ako SA Castillcjos", "c": 0.949, "x0": 55.8, "x1": 303.5, "y0": 11.2, "y1": 23.8}]}
+{"t": 49.4, "toks": [{"t": "saan ka bale taga dito Po ako SA Castillcjos", "c": 0.948, "x0": 55.8, "x1": 303.5, "y0": 11.2, "y1": 23.8}]}
+{"t": 49.6, "toks": [{"t": "castillejos eh", "c": 0.979, "x0": 140.5, "x1": 219.8, "y0": 11.2, "y1": 24.5}]}
+{"t": 49.8, "toks": [{"t": "castillejos eh", "c": 0.979, "x0": 140.5, "x1": 219.8, "y0": 11.2, "y1": 24.5}]}
+{"t": 50.0, "toks": [{"t": "castillejos eh", "c": 0.945, "x0": 140.8, "x1": 219.5, "y0": 11.2, "y1": 24.2}]}
+{"t": 50.2, "toks": [{"t": "castillejos eh", "c": 0.986, "x0": 140.8, "x1": 219.2, "y0": 11.5, "y1": 24.0}]}
+{"t": 50.4, "toks": [{"t": "castillejos eh", "c": 0.979, "x0": 140.5, "x1": 219.2, "y0": 11.5, "y1": 24.0}]}
+{"t": 50.6, "toks": [{"t": "Zambalos Po", "c": 0.895, "x0": 143.0, "x1": 217.2, "y0": 11.8, "y1": 23.0}]}
+{"t": 50.8, "toks": [{"t": "Zambales Po", "c": 0.965, "x0": 142.8, "x1": 217.5, "y0": 11.2, "y1": 23.2}]}
+{"t": 51.0, "toks": [{"t": "Zambales Po", "c": 0.883, "x0": 143.0, "x1": 217.5, "y0": 11.2, "y1": 23.2}]}
+{"t": 51.2, "toks": [{"t": "Zambales Po", "c": 0.912, "x0": 143.0, "x1": 217.5, "y0": 11.2, "y1": 23.2}]}
+{"t": 51.4, "toks": [{"t": "Zambales Po", "c": 0.916, "x0": 143.0, "x1": 217.5, "y0": 11.2, "y1": 23.2}]}
+{"t": 51.6, "toks": [{"t": "Zambales Po", "c": 0.938, "x0": 142.8, "x1": 217.2, "y0": 11.2, "y1": 23.5}]}
+{"t": 51.8, "toks": [{"t": "Zambales Po", "c": 0.947, "x0": 142.8, "x1": 217.5, "y0": 11.2, "y1": 23.5}]}
+{"t": 52.0, "toks": [{"t": "okay so", "c": 0.988, "x0": 157.0, "x1": 203.8, "y0": 10.8, "y1": 25.0}]}
+{"t": 52.2, "toks": [{"t": "okay so", "c": 0.989, "x0": 157.0, "x1": 203.8, "y0": 10.8, "y1": 25.0}]}
+{"t": 52.4, "toks": [{"t": "okay so", "c": 0.996, "x0": 157.2, "x1": 203.8, "y0": 10.8, "y1": 25.0}]}
+{"t": 52.6, "toks": [{"t": "okay so", "c": 0.995, "x0": 157.0, "x1": 203.8, "y0": 10.5, "y1": 25.0}]}
+{"t": 52.8, "toks": [{"t": "okay so", "c": 0.99, "x0": 156.8, "x1": 203.8, "y0": 10.5, "y1": 25.2}]}
+{"t": 53.0, "toks": [{"t": "okay so", "c": 0.993, "x0": 157.0, "x1": 203.8, "y0": 10.5, "y1": 25.0}]}
+{"t": 53.2, "toks": [{"t": "okay so", "c": 0.993, "x0": 157.0, "x1": 203.8, "y0": 10.5, "y1": 25.0}]}
+{"t": 53.4, "toks": [{"t": "okay so", "c": 0.993, "x0": 157.0, "x1": 203.8, "y0": 10.5, "y1": 25.0}]}
+{"t": 53.6, "toks": [{"t": "eh bale ilang beses kang nag da", "c": 0.953, "x0": 89.8, "x1": 270.8, "y0": 11.2, "y1": 24.8}]}
+{"t": 53.8, "toks": [{"t": "eh bale ilang beses kang nag da", "c": 0.939, "x0": 89.5, "x1": 270.8, "y0": 11.2, "y1": 24.5}]}
+{"t": 54.0, "toks": [{"t": "eh bale ilang beses kang nag da", "c": 0.957, "x0": 89.5, "x1": 270.8, "y0": 11.2, "y1": 24.8}]}
+{"t": 54.2, "toks": [{"t": "ch bale ilang beses kang nag da", "c": 0.936, "x0": 89.8, "x1": 270.8, "y0": 11.5, "y1": 24.5}]}
+{"t": 54.4, "toks": [{"t": "ch bale ilang beses kang nag da", "c": 0.933, "x0": 89.8, "x1": 270.8, "y0": 11.5, "y1": 24.5}]}
+{"t": 54.6, "toks": [{"t": "eh bale ilang beses kang nag da", "c": 0.959, "x0": 89.5, "x1": 271.0, "y0": 11.0, "y1": 24.8}]}
+{"t": 54.8, "toks": [{"t": "eh bale ilang beses kang nag da", "c": 0.967, "x0": 89.2, "x1": 271.2, "y0": 10.8, "y1": 25.2}]}
+{"t": 55.0, "toks": [{"t": "dialysis simula nung three years", "c": 0.974, "x0": 87.2, "x1": 274.0, "y0": 11.2, "y1": 24.2}]}
+{"t": 55.2, "toks": [{"t": "dialysis simula nung three years", "c": 0.976, "x0": 87.2, "x1": 274.0, "y0": 11.2, "y1": 24.2}]}
+{"t": 55.4, "toks": [{"t": "dialysis simula nung three years", "c": 0.976, "x0": 87.2, "x1": 274.0, "y0": 11.2, "y1": 24.2}]}
+{"t": 55.6, "toks": [{"t": "dialysis simula nung three years", "c": 0.977, "x0": 87.2, "x1": 273.8, "y0": 11.5, "y1": 24.2}]}
+{"t": 55.8, "toks": [{"t": "dialysis simula nung three years", "c": 0.977, "x0": 87.2, "x1": 273.8, "y0": 11.5, "y1": 24.2}]}
+{"t": 56.0, "toks": [{"t": "dialysis simula nung three years", "c": 0.991, "x0": 87.0, "x1": 274.0, "y0": 11.2, "y1": 24.5}]}
+{"t": 56.2, "toks": [{"t": "dialysis simula nung three years", "c": 0.991, "x0": 87.0, "x1": 274.0, "y0": 11.2, "y1": 24.5}]}
+{"t": 56.4, "toks": [{"t": "dialysis simula nung three years", "c": 0.992, "x0": 87.0, "x1": 274.0, "y0": 11.2, "y1": 24.2}]}
+{"t": 56.6, "toks": [{"t": "dialysis simula nung three years", "c": 0.992, "x0": 87.0, "x1": 274.0, "y0": 11.2, "y1": 24.2}]}
+{"t": 56.8, "toks": [{"t": "dialysis simula nung three years", "c": 0.991, "x0": 87.0, "x1": 274.0, "y0": 11.2, "y1": 24.2}]}
+{"t": 57.0, "toks": [{"t": "tationg besas Po daw three timesa week opo oo", "c": 0.934, "x0": 41.8, "x1": 318.5, "y0": 11.5, "y1": 24.2}]}
+{"t": 57.2, "toks": [{"t": "tationg besos Po daw three timesa week opo oo", "c": 0.937, "x0": 41.8, "x1": 318.8, "y0": 11.5, "y1": 24.2}]}
+{"t": 57.4, "toks": [{"t": "tatlong beses Po daw three times a week opo oo", "c": 0.939, "x0": 41.8, "x1": 318.5, "y0": 11.5, "y1": 24.0}]}
+{"t": 57.6, "toks": [{"t": "tatlong beses Po daw three times a week opo oo", "c": 0.95, "x0": 41.8, "x1": 318.5, "y0": 11.2, "y1": 24.0}]}
+{"t": 57.8, "toks": [{"t": "tatlong beses Po daw three times a week opo oo", "c": 0.94, "x0": 41.8, "x1": 318.5, "y0": 11.2, "y1": 24.0}]}
+{"t": 58.0, "toks": [{"t": "tatlong besos Po daw three times a week opo oo", "c": 0.938, "x0": 41.5, "x1": 318.5, "y0": 11.2, "y1": 24.0}]}
+{"t": 58.2, "toks": [{"t": "tatlong besos Po daw three times a week opooo", "c": 0.947, "x0": 41.5, "x1": 318.5, "y0": 11.2, "y1": 24.0}]}
+{"t": 58.4, "toks": [{"t": "tatlong besos Po daw three times a week opo oo", "c": 0.941, "x0": 41.5, "x1": 318.5, "y0": 11.2, "y1": 24.0}]}
+{"t": 58.6, "toks": [{"t": "tatlong beses Po daw three times a week opo oo", "c": 0.939, "x0": 41.8, "x1": 318.5, "y0": 11.2, "y1": 24.0}]}
+{"t": 58.8, "toks": [{"t": "tatlong besos Po daw three times a week opo oo", "c": 0.943, "x0": 41.5, "x1": 319.0, "y0": 11.2, "y1": 24.2}]}
+{"t": 59.0, "toks": [{"t": "tatlong beses Po daw three times a week opo oo", "c": 0.942, "x0": 41.5, "x1": 319.0, "y0": 11.0, "y1": 24.2}]}
+{"t": 59.2, "toks": [{"t": "tatlong beses Po daw three times a week opo oo", "c": 0.937, "x0": 41.5, "x1": 319.0, "y0": 11.0, "y1": 24.2}]}
+{"t": 59.4, "toks": [{"t": "W", "c": 0.526, "x0": 85.5, "x1": 112.5, "y0": 0.0, "y1": 19.5}]}
+{"t": 59.6, "toks": [{"t": "tapos nagtuturo ka Rin ng pampataas ng pula ng", "c": 0.957, "x0": 39.5, "x1": 318.0, "y0": 1.2, "y1": 15.5}, {"t": "o6np", "c": 0.945, "x0": 164.8, "x1": 195.0, "y0": 21.0, "y1": 34.2}]}
+{"t": 59.8, "toks": [{"t": "tapos nagtuturo ka Rin ng pampataas ng pula ng", "c": 0.953, "x0": 39.2, "x1": 318.0, "y0": 1.2, "y1": 15.5}, {"t": "o6np", "c": 0.952, "x0": 164.8, "x1": 195.0, "y0": 21.0, "y1": 34.2}]}
+{"t": 60.0, "f": 1500, "toks": [{"t": "tapos nagtuturo ka Rin ng pampataas ng pula ng", "c": 0.973, "x0": 39.0, "x1": 318.2, "y0": 0.5, "y1": 15.8}, {"t": "dugo", "c": 0.999, "x0": 165.0, "x1": 195.0, "y0": 21.2, "y1": 34.2}]}
+{"t": 60.4, "f": 1510, "toks": [{"t": "tapos nagtuturo ka Rin ng pampataas ng pula ng", "c": 0.974, "x0": 39.0, "x1": 318.2, "y0": 0.5, "y1": 15.8}, {"t": "dugo", "c": 0.999, "x0": 164.8, "x1": 195.0, "y0": 21.0, "y1": 34.2}]}
+{"t": 60.8, "f": 1520, "toks": [{"t": "tapos nagtuturo ka Rin ng pampataas ng pula ng", "c": 0.97, "x0": 39.0, "x1": 318.2, "y0": 0.2, "y1": 16.0}, {"t": "dugo", "c": 0.999, "x0": 164.8, "x1": 195.0, "y0": 21.0, "y1": 34.2}]}
+{"t": 61.2, "f": 1530, "toks": [{"t": "tapos nagtuturo ka Rinng pampataas ng pula ng", "c": 0.978, "x0": 39.2, "x1": 318.0, "y0": 0.8, "y1": 15.8}, {"t": "dugo", "c": 0.999, "x0": 164.8, "x1": 195.0, "y0": 21.0, "y1": 34.2}]}
+{"t": 61.6, "f": 1540, "toks": [{"t": "tapos nagtuturo ka Rin ng pampataas ng pula ng", "c": 0.959, "x0": 38.8, "x1": 319.2, "y0": 0.0, "y1": 16.5}, {"t": "dugo", "c": 0.999, "x0": 164.8, "x1": 195.0, "y0": 21.0, "y1": 34.2}]}
+{"t": 62.0, "f": 1550, "toks": [{"t": "ano opo ahhh", "c": 0.99, "x0": 140.5, "x1": 219.0, "y0": 11.2, "y1": 24.8}]}
+{"t": 62.4, "f": 1560, "toks": [{"t": "ano opo ahhh", "c": 0.991, "x0": 140.5, "x1": 219.0, "y0": 11.2, "y1": 24.8}]}
+{"t": 62.8, "f": 1570, "toks": [{"t": "ano opo ahhh", "c": 0.994, "x0": 140.2, "x1": 219.2, "y0": 11.2, "y1": 24.5}]}
+{"t": 63.2, "f": 1580, "toks": [{"t": "ano opo ahhh", "c": 0.979, "x0": 140.5, "x1": 219.0, "y0": 11.5, "y1": 24.2}]}
+{"t": 63.6, "f": 1590, "toks": [{"t": "pang hemoglobin nasalinan ka na BA ng dugo", "c": 0.965, "x0": 50.8, "x1": 309.2, "y0": 11.2, "y1": 24.8}]}
+{"t": 64.0, "f": 1600, "toks": [{"t": "pang homoglobin nasalinan ka na BA ng dugo", "c": 0.957, "x0": 50.5, "x1": 309.2, "y0": 11.2, "y1": 24.8}]}
+{"t": 64.4, "f": 1610, "toks": [{"t": "pang hemoglobin nasalinan ka na BA ng dugo", "c": 0.963, "x0": 50.5, "x1": 309.2, "y0": 11.2, "y1": 24.8}]}
+{"t": 64.8, "f": 1620, "toks": [{"t": "pang hemoglobin nasalinan ka na BA ng dugo", "c": 0.958, "x0": 50.8, "x1": 309.2, "y0": 11.2, "y1": 24.5}]}
+{"t": 65.2, "f": 1630, "toks": [{"t": "pang hemoglobin nasalinan ka na BA ng dugo", "c": 0.972, "x0": 50.5, "x1": 309.5, "y0": 11.2, "y1": 24.8}]}
+{"t": 65.6, "f": 1640, "toks": [{"t": "pang hemoglobin nasalinan ka na BA ng dugo", "c": 0.974, "x0": 50.5, "x1": 309.2, "y0": 10.8, "y1": 25.0}]}
+{"t": 66.0, "f": 1650, "toks": [{"t": "opo nung first time first time Po", "c": 0.954, "x0": 86.0, "x1": 274.0, "y0": 7.5, "y1": 25.8}]}
+{"t": 66.4, "f": 1660, "toks": [{"t": "opo nung first time first time Po", "c": 0.949, "x0": 85.8, "x1": 274.2, "y0": 7.2, "y1": 25.8}]}
+{"t": 66.8, "f": 1670, "toks": [{"t": "opo nung first time first time Po", "c": 0.984, "x0": 86.0, "x1": 274.0, "y0": 7.5, "y1": 25.5}]}
+{"t": 67.2, "f": 1680, "toks": [{"t": "opo nung first time first time Po", "c": 0.986, "x0": 86.0, "x1": 274.2, "y0": 7.5, "y1": 25.5}]}
+{"t": 67.6, "f": 1690, "toks": [{"t": "okay okay", "c": 0.992, "x0": 149.8, "x1": 210.8, "y0": 10.2, "y1": 25.2}]}
+{"t": 68.0, "f": 1700, "toks": [{"t": "okay okay", "c": 0.955, "x0": 149.8, "x1": 210.8, "y0": 10.2, "y1": 25.2}]}
+{"t": 68.4, "f": 1710, "toks": [{"t": "okay okay", "c": 0.958, "x0": 149.5, "x1": 210.5, "y0": 9.5, "y1": 26.0}]}
+{"t": 68.8, "f": 1720, "toks": [{"t": "okay okay", "c": 0.989, "x0": 149.8, "x1": 210.5, "y0": 10.0, "y1": 25.5}]}
+{"t": 69.2, "f": 1730, "toks": [{"t": "so ah", "c": 0.959, "x0": 164.0, "x1": 196.0, "y0": 11.8, "y1": 23.2}]}
+{"t": 69.6, "f": 1740, "toks": [{"t": "so ah", "c": 0.951, "x0": 164.0, "x1": 196.0, "y0": 11.8, "y1": 23.2}]}
+{"t": 70.0, "f": 1750, "toks": [{"t": "kailan ka napunta Kay dito SA Amin eh", "c": 0.944, "x0": 69.8, "x1": 289.8, "y0": 11.5, "y1": 23.8}]}
+{"t": 70.4, "f": 1760, "toks": [{"t": "kailan ka napunta Kay dito SA Amin eh", "c": 0.974, "x0": 70.0, "x1": 290.0, "y0": 11.5, "y1": 23.8}]}
+{"t": 70.8, "f": 1770, "toks": [{"t": "kailan ka napunta Kay dito SA Amin eh", "c": 0.952, "x0": 70.0, "x1": 289.8, "y0": 11.8, "y1": 23.5}]}
+{"t": 71.2, "f": 1780, "toks": [{"t": "kailan ka napunta Kay dito SA Amin eh", "c": 0.965, "x0": 69.8, "x1": 289.8, "y0": 11.5, "y1": 23.8}]}
+{"t": 71.6, "f": 1790, "toks": [{"t": "kailan ka napunta Kay dito SA Amin eh", "c": 0.968, "x0": 70.2, "x1": 289.8, "y0": 11.8, "y1": 23.5}]}
+{"t": 72.0, "f": 1800, "toks": [{"t": "SA aming clinic September Po", "c": 0.978, "x0": 93.0, "x1": 267.0, "y0": 10.8, "y1": 24.5}]}
+{"t": 72.4, "f": 1810, "toks": [{"t": "SA aming clinic September Po", "c": 0.983, "x0": 93.2, "x1": 266.8, "y0": 11.0, "y1": 24.2}]}
+{"t": 72.8, "f": 1820, "toks": [{"t": "SA aming clinic September Po", "c": 0.98, "x0": 93.0, "x1": 267.0, "y0": 10.8, "y1": 24.5}]}
+{"t": 73.2, "f": 1830, "toks": [{"t": "SA aming clinic September Po", "c": 0.959, "x0": 93.2, "x1": 266.8, "y0": 11.2, "y1": 24.0}]}
+{"t": 73.6, "f": 1840, "toks": [{"t": "SA aming clinic September Po", "c": 0.967, "x0": 93.2, "x1": 266.8, "y0": 11.2, "y1": 24.0}]}
+{"t": 74.0, "f": 1850, "toks": [{"t": "SA aming clinic September Po", "c": 0.97, "x0": 93.2, "x1": 266.8, "y0": 11.2, "y1": 24.0}]}
+{"t": 74.4, "f": 1860, "toks": [{"t": "ata Yun September opo", "c": 0.961, "x0": 111.8, "x1": 248.0, "y0": 11.0, "y1": 24.2}]}
+{"t": 74.8, "f": 1870, "toks": [{"t": "ata Yun September opo", "c": 0.95, "x0": 111.5, "x1": 248.0, "y0": 11.2, "y1": 24.2}]}
+{"t": 75.2, "f": 1880, "toks": [{"t": "ata Yun September opo", "c": 0.964, "x0": 111.8, "x1": 248.0, "y0": 11.0, "y1": 24.2}]}
+{"t": 75.6, "f": 1890, "toks": [{"t": "oo anong", "c": 0.947, "x0": 152.5, "x1": 207.5, "y0": 11.0, "y1": 25.0}]}
+{"t": 76.0, "f": 1900, "toks": [{"t": "oo anong", "c": 0.965, "x0": 152.8, "x1": 207.5, "y0": 10.2, "y1": 25.2}]}
+{"t": 76.4, "f": 1910, "toks": [{"t": "sabi KO sA iyo ah", "c": 0.911, "x0": 130.2, "x1": 229.2, "y0": 11.2, "y1": 24.2}]}
+{"t": 76.8, "f": 1920, "toks": [{"t": "sabi KO sA iyo ah", "c": 0.876, "x0": 130.2, "x1": 229.5, "y0": 10.8, "y1": 24.2}]}
+{"t": 77.2, "f": 1930, "toks": [{"t": "sabi KO sA iyo ah", "c": 0.911, "x0": 130.2, "x1": 229.5, "y0": 10.8, "y1": 24.2}]}
+{"t": 77.6, "f": 1940, "toks": [{"t": "sabi KO sA iyo ah", "c": 0.891, "x0": 130.2, "x1": 229.5, "y0": 10.5, "y1": 24.5}]}
+{"t": 78.0, "f": 1950, "toks": [{"t": "sabimo Po DoC ah", "c": 0.947, "x0": 127.0, "x1": 232.8, "y0": 11.5, "y1": 22.5}]}
+{"t": 78.4, "f": 1960, "toks": [{"t": "sabi mo Po DoC ah", "c": 0.902, "x0": 127.0, "x1": 233.0, "y0": 11.2, "y1": 22.8}]}
+{"t": 78.8, "f": 1970, "toks": [{"t": "sabi mo Po DoC ah", "c": 0.934, "x0": 127.0, "x1": 233.0, "y0": 11.2, "y1": 22.8}]}
+{"t": 79.2, "f": 1980, "toks": []}
+{"t": 79.6, "f": 1990, "toks": []}
+{"t": 80.0, "f": 2000, "toks": []}
+{"t": 80.4, "f": 2010, "toks": []}
+{"t": 80.8, "f": 2020, "toks": [{"t": "detox ah", "c": 0.944, "x0": 154.2, "x1": 206.0, "y0": 11.0, "y1": 23.5}]}
+{"t": 81.2, "f": 2030, "toks": [{"t": "M", "c": 0.629, "x0": 81.8, "x1": 110.0, "y0": 0.0, "y1": 19.2}, {"t": "detox ah", "c": 0.945, "x0": 154.2, "x1": 206.0, "y0": 11.0, "y1": 23.5}]}
+{"t": 81.6, "f": 2040, "toks": [{"t": "detox ah", "c": 0.99, "x0": 154.2, "x1": 206.0, "y0": 11.2, "y1": 23.2}]}
+{"t": 82.0, "f": 2050, "toks": [{"t": "pagpapawis pagpapawis", "c": 0.992, "x0": 109.0, "x1": 251.5, "y0": 11.2, "y1": 25.2}]}
+{"t": 82.4, "f": 2060, "toks": [{"t": "pagpapawis pagpapawis", "c": 0.997, "x0": 109.2, "x1": 251.5, "y0": 11.5, "y1": 25.0}]}
+{"t": 82.8, "f": 2070, "toks": [{"t": "pagpapawis pagpapawis", "c": 0.998, "x0": 109.0, "x1": 251.5, "y0": 11.2, "y1": 25.2}]}
+{"t": 83.2, "f": 2080, "toks": [{"t": "pagpapawis pagpapawis", "c": 0.987, "x0": 109.0, "x1": 251.5, "y0": 11.5, "y1": 25.0}]}
+{"t": 83.6, "f": 2090, "toks": [{"t": "hyperbaric chamber opo", "c": 0.967, "x0": 108.5, "x1": 251.8, "y0": 11.0, "y1": 24.5}]}
+{"t": 84.0, "f": 2100, "toks": [{"t": "hyperbaric chamber opo", "c": 0.977, "x0": 108.2, "x1": 252.0, "y0": 10.8, "y1": 24.8}]}
+{"t": 84.4, "f": 2110, "toks": [{"t": "hyperbaric chamber opo", "c": 0.978, "x0": 108.2, "x1": 251.8, "y0": 10.8, "y1": 24.8}]}
+{"t": 84.8, "f": 2120, "toks": [{"t": "hyperbaric chamber opo", "c": 0.988, "x0": 108.5, "x1": 251.8, "y0": 11.0, "y1": 24.5}]}
+{"t": 85.2, "f": 2130, "toks": [{"t": "nag papa acupuncture BA before opo ah", "c": 0.98, "x0": 64.2, "x1": 296.0, "y0": 10.8, "y1": 25.0}]}
+{"t": 85.6, "f": 2140, "toks": [{"t": "nag papa acupuncture BA before opo ah", "c": 0.975, "x0": 64.2, "x1": 296.0, "y0": 10.8, "y1": 25.0}]}
+{"t": 86.0, "f": 2150, "toks": [{"t": "nag papa acupuncture BA before opo ah", "c": 0.964, "x0": 64.2, "x1": 296.0, "y0": 11.0, "y1": 24.8}]}
+{"t": 86.4, "f": 2160, "toks": [{"t": "nag papa acupuncture BA before opo ah", "c": 0.961, "x0": 64.2, "x1": 296.0, "y0": 11.0, "y1": 24.8}]}
+{"t": 86.8, "f": 2170, "toks": [{"t": "nag papa acupuncture BA before opo ah", "c": 0.981, "x0": 64.2, "x1": 295.2, "y0": 11.0, "y1": 24.5}]}
+{"t": 87.2, "f": 2180, "toks": [{"t": "okay SA inyo Po", "c": 0.957, "x0": 133.8, "x1": 226.2, "y0": 11.0, "y1": 24.5}]}
+{"t": 87.6, "f": 2190, "toks": [{"t": "okay SA inyo Po", "c": 0.96, "x0": 133.8, "x1": 226.5, "y0": 11.2, "y1": 24.5}]}
+{"t": 88.0, "f": 2200, "toks": [{"t": "okay SA inyo Po", "c": 0.983, "x0": 133.8, "x1": 226.5, "y0": 11.0, "y1": 24.5}]}
+{"t": 88.4, "f": 2210, "toks": [{"t": "okay kasi Yung programa natin dito", "c": 0.982, "x0": 77.5, "x1": 282.8, "y0": 11.0, "y1": 24.8}]}
+{"t": 88.8, "f": 2220, "toks": [{"t": "okay kasi Yung programa natin dito", "c": 0.977, "x0": 77.8, "x1": 282.8, "y0": 11.0, "y1": 25.0}]}
+{"t": 89.2, "f": 2230, "toks": [{"t": "okay kasi Yung programa natin dito", "c": 0.962, "x0": 77.8, "x1": 282.8, "y0": 11.2, "y1": 24.8}]}
+{"t": 89.6, "f": 2240, "toks": [{"t": "okay kasi Yung programa natin dito", "c": 0.96, "x0": 77.8, "x1": 283.0, "y0": 11.2, "y1": 24.8}]}
+{"t": 90.0, "f": 2250, "toks": [{"t": "tinutulungan natin Yung kidney", "c": 0.977, "x0": 88.2, "x1": 271.5, "y0": 11.2, "y1": 24.5}]}
+{"t": 90.4, "f": 2260, "toks": [{"t": "tinutulungan natin Yung kidney", "c": 0.979, "x0": 88.2, "x1": 271.5, "y0": 11.2, "y1": 24.5}]}
+{"t": 90.8, "f": 2270, "toks": [{"t": "tinutulungan natin Yung kidney", "c": 0.978, "x0": 88.2, "x1": 271.5, "y0": 11.0, "y1": 24.5}]}
+{"t": 91.2, "f": 2280, "toks": [{"t": "mong pwede pang mabuhayo magising", "c": 0.964, "x0": 67.2, "x1": 292.5, "y0": 12.0, "y1": 24.5}]}
+{"t": 91.6, "f": 2290, "toks": [{"t": "mong pwede pang mabuhayo magising", "c": 0.963, "x0": 67.2, "x1": 292.5, "y0": 12.0, "y1": 24.5}]}
+{"t": 92.0, "f": 2300, "toks": [{"t": "mong pwede pang mabuhayo magising", "c": 0.963, "x0": 67.2, "x1": 292.5, "y0": 12.0, "y1": 24.5}]}
+{"t": 92.4, "f": 2310, "toks": [{"t": "mong pwede pang mabuhayo magising", "c": 0.973, "x0": 66.8, "x1": 292.8, "y0": 11.8, "y1": 24.5}]}
+{"t": 92.8, "f": 2320, "toks": [{"t": "mong pwede pang mabuhayo magising", "c": 0.98, "x0": 66.5, "x1": 292.5, "y0": 11.8, "y1": 24.5}]}
+{"t": 93.2, "f": 2330, "toks": [{"t": "mong pwede pang mabuhayo magising", "c": 0.965, "x0": 66.8, "x1": 292.5, "y0": 12.0, "y1": 24.2}]}
+{"t": 93.6, "f": 2340, "toks": [{"t": "mong pwede pang mabuhay o magising", "c": 0.955, "x0": 66.8, "x1": 292.5, "y0": 12.0, "y1": 24.5}]}
+{"t": 94.0, "f": 2350, "toks": [{"t": "mong pwede pang mabuhay o magising", "c": 0.956, "x0": 66.8, "x1": 292.5, "y0": 12.0, "y1": 24.5}]}
+{"t": 94.4, "f": 2360, "toks": [{"t": "mong pwede pang mabuhay o magising", "c": 0.953, "x0": 66.8, "x1": 292.5, "y0": 12.0, "y1": 24.5}]}
+{"t": 94.8, "f": 2370, "toks": [{"t": "no opo at tsaka", "c": 0.984, "x0": 135.8, "x1": 224.5, "y0": 11.0, "y1": 24.5}]}
+{"t": 95.2, "f": 2380, "toks": [{"t": "no opo at tsaka", "c": 0.982, "x0": 135.5, "x1": 224.5, "y0": 11.2, "y1": 24.2}]}
+{"t": 95.6, "f": 2390, "toks": [{"t": "no opo at tsaka", "c": 0.989, "x0": 135.5, "x1": 224.8, "y0": 11.0, "y1": 24.2}]}
+{"t": 96.0, "f": 2400, "toks": [{"t": "dahil cleansing Ang natural healing", "c": 0.955, "x0": 78.2, "x1": 281.5, "y0": 9.8, "y1": 25.2}]}
+{"t": 96.4, "f": 2410, "toks": [{"t": "dahil cleansing Ang natural healing", "c": 0.964, "x0": 78.2, "x1": 281.2, "y0": 11.0, "y1": 24.5}]}
+{"t": 96.8, "f": 2420, "toks": [{"t": "dahil cleansing Ang natural healing", "c": 0.966, "x0": 78.2, "x1": 281.2, "y0": 11.0, "y1": 24.5}]}
+{"t": 97.2, "f": 2430, "toks": [{"t": "dahil cleansing Ang natural healing", "c": 0.981, "x0": 78.2, "x1": 281.2, "y0": 10.8, "y1": 24.5}]}
+{"t": 97.6, "f": 2440, "toks": [{"t": "dahil cleansing Ang natural healing", "c": 0.979, "x0": 78.2, "x1": 281.2, "y0": 10.8, "y1": 24.8}]}
+{"t": 98.0, "f": 2450, "toks": [{"t": "pinalalabas natin SA ibang paraan", "c": 0.967, "x0": 82.8, "x1": 278.2, "y0": 10.5, "y1": 24.8}]}
+{"t": 98.4, "f": 2460, "toks": [{"t": "pinalalabas natin sA ibang paraan", "c": 0.964, "x0": 82.8, "x1": 278.2, "y0": 10.5, "y1": 24.8}]}
+{"t": 98.8, "f": 2470, "toks": [{"t": "pinalalabas natin SA ibang paraan", "c": 0.969, "x0": 82.8, "x1": 278.0, "y0": 10.5, "y1": 24.8}]}
+{"t": 99.2, "f": 2480, "toks": [{"t": "pinalalabas natin sA ibang paraan", "c": 0.959, "x0": 82.8, "x1": 278.0, "y0": 10.5, "y1": 24.8}]}
+{"t": 99.6, "f": 2490, "toks": [{"t": "pinalalabas natin SA ibang paraan", "c": 0.957, "x0": 82.8, "x1": 278.0, "y0": 10.5, "y1": 24.8}]}
+{"t": 100.0, "f": 2500, "toks": [{"t": "soanong", "c": 0.993, "x0": 50.0, "x1": 103.8, "y0": 13.2, "y1": 23.5}, {"t": "gnararamdamanmo during thattime", "c": 0.962, "x0": 98.5, "x1": 310.0, "y0": 12.0, "y1": 23.8}]}
+{"t": 100.4, "f": 2510, "toks": [{"t": "so anong nararamdaman mo during that time", "c": 0.984, "x0": 49.2, "x1": 310.2, "y0": 11.8, "y1": 24.2}]}
+{"t": 100.8, "f": 2520, "toks": [{"t": "so anong nararamdaman mo during that time", "c": 0.973, "x0": 49.5, "x1": 310.0, "y0": 11.8, "y1": 24.0}]}
+{"t": 101.2, "f": 2530, "toks": [{"t": "so anong nararamdaman mo during that time", "c": 0.989, "x0": 49.2, "x1": 310.0, "y0": 11.5, "y1": 24.2}]}
+{"t": 101.6, "f": 2540, "toks": [{"t": "so anong nararamdaman mo during that time", "c": 0.978, "x0": 49.2, "x1": 309.8, "y0": 11.8, "y1": 24.2}]}
+{"t": 102.0, "f": 2550, "toks": []}
+{"t": 102.4, "f": 2560, "toks": [{"t": "ah maganda naman Po no", "c": 0.977, "x0": 106.5, "x1": 253.5, "y0": 11.2, "y1": 24.5}]}
+{"t": 102.8, "f": 2570, "toks": [{"t": "ah maganda naman Po no", "c": 0.991, "x0": 106.2, "x1": 253.5, "y0": 11.2, "y1": 24.5}]}
+{"t": 103.2, "f": 2580, "toks": [{"t": "ah maganda naman Po no", "c": 0.982, "x0": 106.0, "x1": 253.8, "y0": 11.0, "y1": 24.8}]}
+{"t": 103.6, "f": 2590, "toks": [{"t": "ah maganda naman Po no", "c": 0.972, "x0": 106.2, "x1": 253.5, "y0": 11.2, "y1": 24.5}]}
+{"t": 104.0, "f": 2600, "toks": [{"t": "okay", "c": 0.999, "x0": 164.5, "x1": 195.5, "y0": 10.2, "y1": 25.2}]}
+{"t": 104.4, "f": 2610, "toks": [{"t": "M", "c": 0.8, "x0": 85.8, "x1": 114.0, "y0": 0.0, "y1": 18.5}, {"t": "okay", "c": 0.999, "x0": 164.5, "x1": 195.5, "y0": 10.2, "y1": 25.2}]}
+{"t": 104.8, "f": 2620, "toks": [{"t": "ano Yung pinakamalaking improvement na nakita", "c": 0.951, "x0": 35.8, "x1": 325.5, "y0": 1.2, "y1": 15.5}, {"t": "mo SA ginagawa natineh", "c": 0.947, "x0": 107.2, "x1": 252.5, "y0": 21.0, "y1": 33.5}]}
+{"t": 105.2, "f": 2630, "toks": [{"t": "ano Yung pinakamalaking improvement na nakita", "c": 0.968, "x0": 36.2, "x1": 321.2, "y0": 2.0, "y1": 14.5}, {"t": "moSAginagawa natineh", "c": 0.973, "x0": 107.2, "x1": 252.2, "y0": 21.0, "y1": 33.5}]}
+{"t": 105.6, "f": 2640, "toks": [{"t": "ano Yung pinakamalaking improvement na nakita", "c": 0.964, "x0": 36.2, "x1": 321.2, "y0": 2.0, "y1": 14.5}, {"t": "moSAginagawa natineh", "c": 0.973, "x0": 107.2, "x1": 252.2, "y0": 21.0, "y1": 33.5}]}
+{"t": 106.0, "f": 2650, "toks": [{"t": "ano Yung pinakamalaking improvement na nakita", "c": 0.966, "x0": 36.2, "x1": 321.2, "y0": 2.0, "y1": 14.5}, {"t": "moSAginagawa natineh", "c": 0.973, "x0": 107.2, "x1": 252.2, "y0": 21.0, "y1": 33.5}]}
+{"t": 106.4, "f": 2660, "toks": [{"t": "ano Yung pinakamalaking improvement na nakita", "c": 0.963, "x0": 36.0, "x1": 321.2, "y0": 2.0, "y1": 14.8}, {"t": "moSAginagawa natineh", "c": 0.974, "x0": 107.2, "x1": 252.2, "y0": 21.0, "y1": 33.5}]}
+{"t": 106.8, "f": 2670, "toks": [{"t": "ano Yung pinakamalaking improvement na nakita", "c": 0.967, "x0": 36.2, "x1": 321.2, "y0": 2.0, "y1": 14.5}, {"t": "moSAginagawa natineh", "c": 0.973, "x0": 107.2, "x1": 252.2, "y0": 21.0, "y1": 33.5}]}
+{"t": 107.2, "f": 2680, "toks": [{"t": "ano. Yung pinakamalaking improvement nanakita", "c": 0.96, "x0": 36.2, "x1": 321.2, "y0": 2.0, "y1": 14.5}, {"t": "moSAginagawa natineh", "c": 0.972, "x0": 107.2, "x1": 252.2, "y0": 21.0, "y1": 33.5}]}
+{"t": 107.6, "f": 2690, "toks": [{"t": "ano. Yung pinakamalaking improvement na nakita", "c": 0.962, "x0": 35.8, "x1": 321.2, "y0": 0.2, "y1": 15.8}, {"t": "moSAginagawa natineh", "c": 0.976, "x0": 107.2, "x1": 252.2, "y0": 21.0, "y1": 33.5}]}
+{"t": 108.0, "f": 2700, "toks": [{"t": "ano Yung pinakamalaking improvement na nakita", "c": 0.967, "x0": 35.8, "x1": 321.5, "y0": 0.0, "y1": 15.8}, {"t": "mo SA ginagawa natin eh", "c": 0.93, "x0": 107.2, "x1": 252.2, "y0": 21.0, "y1": 33.5}]}
+{"t": 108.4, "f": 2710, "toks": [{"t": "ano Yung pinakamalaking improvement na nakita", "c": 0.963, "x0": 36.0, "x1": 321.5, "y0": 1.2, "y1": 15.0}, {"t": "mo SA ginagawa natin eh", "c": 0.934, "x0": 107.0, "x1": 252.5, "y0": 21.0, "y1": 33.8}]}
+{"t": 108.8, "f": 2720, "toks": [{"t": "ano Yung pinakamalaking improvement na nakita", "c": 0.963, "x0": 36.0, "x1": 321.5, "y0": 1.2, "y1": 15.0}, {"t": "mo SA ginagawa natin eh", "c": 0.934, "x0": 107.0, "x1": 252.5, "y0": 21.0, "y1": 33.8}]}
+{"t": 109.2, "f": 2730, "toks": [{"t": "ano. Yung pinakamalaking improvement na nakita", "c": 0.953, "x0": 36.2, "x1": 321.2, "y0": 2.0, "y1": 14.5}, {"t": "mo SA ginagawanatin eh", "c": 0.973, "x0": 107.5, "x1": 252.2, "y0": 21.2, "y1": 33.2}]}
+{"t": 109.6, "f": 2740, "toks": [{"t": "ano.Yung pinakamalaking improvement na nakita", "c": 0.963, "x0": 36.2, "x1": 321.2, "y0": 2.0, "y1": 14.5}, {"t": "mo SA ginagawa natin eh", "c": 0.945, "x0": 107.2, "x1": 252.5, "y0": 21.0, "y1": 33.5}]}
+{"t": 110.0, "f": 2750, "toks": [{"t": "ano Yung pinakamalaking improvement nanakita", "c": 0.979, "x0": 36.0, "x1": 321.0, "y0": 1.8, "y1": 14.8}, {"t": "mo SA ginagawa natineh", "c": 0.936, "x0": 107.2, "x1": 252.5, "y0": 20.8, "y1": 33.8}]}
+{"t": 110.4, "f": 2760, "toks": [{"t": "ano Yung pinakamalaking improvement nanakita", "c": 0.979, "x0": 36.0, "x1": 321.2, "y0": 1.8, "y1": 14.8}, {"t": "moSA ginagawa natineh", "c": 0.956, "x0": 107.2, "x1": 252.5, "y0": 20.8, "y1": 33.8}]}
+{"t": 110.8, "f": 2770, "toks": [{"t": "ano Yung pinakamalaking improvement nanakita", "c": 0.979, "x0": 36.0, "x1": 321.2, "y0": 1.8, "y1": 14.8}, {"t": "mo SA ginagawa natin eh", "c": 0.939, "x0": 107.2, "x1": 252.8, "y0": 21.0, "y1": 33.8}]}
+{"t": 111.2, "f": 2780, "toks": []}
+{"t": 111.6, "f": 2790, "toks": [{"t": "dati Po to Kung di Po ako pinapawisan", "c": 0.951, "x0": 71.2, "x1": 288.5, "y0": 11.2, "y1": 24.0}]}
+{"t": 112.0, "f": 2800, "toks": [{"t": "dati Po to Kung di Po ako pinapawisan", "c": 0.942, "x0": 71.2, "x1": 288.5, "y0": 11.2, "y1": 24.0}]}
+{"t": 112.4, "f": 2810, "toks": [{"t": "dati Po to Kung di Po ako pinapawisan", "c": 0.982, "x0": 71.5, "x1": 288.8, "y0": 11.5, "y1": 23.8}]}
+{"t": 112.8, "f": 2820, "toks": [{"t": "dati Po to Kung di Po ako pinapawisan", "c": 0.981, "x0": 71.5, "x1": 288.8, "y0": 11.2, "y1": 24.0}]}
+{"t": 113.2, "f": 2830, "toks": []}
+{"t": 113.6, "f": 2840, "toks": [{"t": "mmmm", "c": 0.998, "x0": 157.0, "x1": 203.0, "y0": 13.0, "y1": 22.8}]}
+{"t": 114.0, "f": 2850, "toks": [{"t": "mmmm", "c": 0.999, "x0": 157.0, "x1": 203.0, "y0": 13.2, "y1": 22.8}]}
+{"t": 114.4, "f": 2860, "toks": [{"t": "nung Po Yung sabi niyong mga herbal ninyong", "c": 0.975, "x0": 45.8, "x1": 311.2, "y0": 0.5, "y1": 15.8}, {"t": "binigay SA akin", "c": 0.933, "x0": 135.8, "x1": 224.5, "y0": 21.0, "y1": 33.5}]}
+{"t": 114.8, "f": 2870, "toks": [{"t": "nung Po Yung sabi niyong mga herbal ninyong", "c": 0.976, "x0": 45.8, "x1": 311.5, "y0": 0.2, "y1": 16.0}, {"t": "binigay SA akin", "c": 0.934, "x0": 135.8, "x1": 224.5, "y0": 21.0, "y1": 33.5}]}
+{"t": 115.2, "f": 2880, "toks": [{"t": "nung Po Yung sabi niyong mga herbal ninyong", "c": 0.965, "x0": 45.8, "x1": 311.5, "y0": 0.5, "y1": 15.8}, {"t": "binigaySAakin", "c": 0.991, "x0": 135.8, "x1": 224.2, "y0": 21.2, "y1": 33.2}]}
+{"t": 115.6, "f": 2890, "toks": [{"t": "nung Po Yung sabi niyong mga herbal ninyong", "c": 0.971, "x0": 45.8, "x1": 311.5, "y0": 0.5, "y1": 15.8}, {"t": "binigaySAakin", "c": 0.991, "x0": 135.8, "x1": 224.2, "y0": 21.2, "y1": 33.2}]}
+{"t": 116.0, "f": 2900, "toks": [{"t": "nung Po Yung sabi niyong mga herbal ninyong", "c": 0.979, "x0": 45.8, "x1": 311.8, "y0": 0.8, "y1": 16.0}, {"t": "binigaySA akin", "c": 0.958, "x0": 135.8, "x1": 224.2, "y0": 21.2, "y1": 33.2}]}
+{"t": 116.4, "f": 2910, "toks": [{"t": "nung Po Yung sabi niyong mga herbal ninyong", "c": 0.977, "x0": 46.0, "x1": 311.5, "y0": 0.5, "y1": 15.8}, {"t": "binigaySA akin", "c": 0.937, "x0": 135.8, "x1": 224.2, "y0": 21.2, "y1": 33.2}]}
+{"t": 116.8, "f": 2920, "toks": [{"t": "nung Po Yung sabi niyong mga herbal ninyong", "c": 0.986, "x0": 45.8, "x1": 311.8, "y0": 0.5, "y1": 16.0}, {"t": "binigaySA akin", "c": 0.954, "x0": 135.8, "x1": 224.2, "y0": 21.2, "y1": 33.2}]}
+{"t": 117.2, "f": 2930, "toks": [{"t": "nung Po Yung sabi niyong mga herbal ninyong", "c": 0.983, "x0": 46.0, "x1": 311.8, "y0": 1.0, "y1": 15.8}, {"t": "binigay SA akin", "c": 0.98, "x0": 135.8, "x1": 224.5, "y0": 21.2, "y1": 33.2}]}
+{"t": 117.6, "f": 2940, "toks": [{"t": "nung Po Yung sabi niyong mga herbal ninyong", "c": 0.984, "x0": 46.0, "x1": 311.5, "y0": 1.0, "y1": 15.8}, {"t": "binigay SA akin", "c": 0.991, "x0": 135.8, "x1": 224.5, "y0": 21.0, "y1": 33.5}]}
+{"t": 118.0, "f": 2950, "toks": [{"t": "nung Po Yung sabi niyong mga herbal ninyong", "c": 0.982, "x0": 46.0, "x1": 311.8, "y0": 1.0, "y1": 15.8}, {"t": "binigay SA akin", "c": 0.985, "x0": 135.8, "x1": 224.8, "y0": 21.0, "y1": 33.2}]}
+{"t": 118.4, "f": 2960, "toks": []}
+{"t": 118.8, "f": 2970, "toks": [{"t": "papawis magpunas ng balat", "c": 0.995, "x0": 99.8, "x1": 261.0, "y0": 10.8, "y1": 25.2}]}
+{"t": 119.2, "f": 2980, "toks": [{"t": "papawis magpunas ng balat", "c": 0.995, "x0": 99.8, "x1": 261.0, "y0": 10.5, "y1": 25.2}]}
+{"t": 119.6, "f": 2990, "toks": [{"t": "papawis magpunas ng balat", "c": 0.993, "x0": 99.8, "x1": 260.8, "y0": 11.0, "y1": 25.0}]}
+{"t": 120.0, "f": 3000, "toks": [{"t": "papawis magpunas ng balat", "c": 0.993, "x0": 99.5, "x1": 261.0, "y0": 11.0, "y1": 25.0}]}
+{"t": 120.4, "f": 3010, "toks": [{"t": "papawis magpunas ng balat", "c": 0.985, "x0": 99.5, "x1": 261.0, "y0": 10.8, "y1": 25.0}]}
+{"t": 120.8, "f": 3020, "toks": []}
+{"t": 121.2, "f": 3030, "toks": [{"t": "tungkol SA creatinine mo ma'am kumusta ah", "c": 0.966, "x0": 51.8, "x1": 309.2, "y0": 10.5, "y1": 24.0}]}
+{"t": 121.6, "f": 3040, "toks": [{"t": "tungkol SA creatinine mo ma'am kumusta ah", "c": 0.965, "x0": 51.8, "x1": 309.0, "y0": 11.2, "y1": 23.8}]}
+{"t": 122.0, "f": 3050, "toks": [{"t": "tungkol SA creatinine mo ma'am kumusta ah", "c": 0.959, "x0": 51.8, "x1": 309.0, "y0": 11.2, "y1": 23.8}]}
+{"t": 122.4, "f": 3060, "toks": [{"t": "tungkol SA creatinine mo ma'am kumusta ah", "c": 0.973, "x0": 51.5, "x1": 309.0, "y0": 10.8, "y1": 24.0}]}
+{"t": 122.8, "f": 3070, "toks": [{"t": "tungkol SA crcatinine mo ma'am kumusta ah", "c": 0.973, "x0": 51.8, "x1": 309.0, "y0": 11.0, "y1": 23.5}]}
+{"t": 123.2, "f": 3080, "toks": [{"t": "tungkol SA crcatinine mo ma'am kumusta ah", "c": 0.971, "x0": 51.8, "x1": 309.0, "y0": 11.0, "y1": 23.5}]}
+{"t": 123.6, "f": 3090, "toks": [{"t": "SA creatinine KO Po DoC", "c": 0.919, "x0": 109.5, "x1": 250.8, "y0": 11.8, "y1": 22.2}]}
+{"t": 124.0, "f": 3100, "toks": [{"t": "SA creatinine KO Po DoC", "c": 0.937, "x0": 109.5, "x1": 250.8, "y0": 11.8, "y1": 22.0}]}
+{"t": 124.4, "f": 3110, "toks": [{"t": "SA creatinine KO Po DoC", "c": 0.915, "x0": 109.5, "x1": 250.8, "y0": 11.8, "y1": 22.0}]}
+{"t": 124.8, "f": 3120, "toks": [{"t": "Yung foot detox Yung dating 9 900", "c": 0.958, "x0": 79.2, "x1": 281.2, "y0": 11.2, "y1": 24.2}]}
+{"t": 125.2, "f": 3130, "toks": [{"t": "Yung foot detox Yung dating 9 900", "c": 0.953, "x0": 79.2, "x1": 281.0, "y0": 11.5, "y1": 24.2}]}
+{"t": 125.6, "f": 3140, "toks": [{"t": "Yung foot detox Yung dating 9 900", "c": 0.956, "x0": 79.5, "x1": 281.0, "y0": 11.5, "y1": 24.0}]}
+{"t": 126.0, "f": 3150, "toks": [{"t": "Yung foot detox Yung dating 9 900", "c": 0.977, "x0": 79.5, "x1": 281.0, "y0": 11.5, "y1": 24.0}]}
+{"t": 126.4, "f": 3160, "toks": [{"t": "Yung foot detox Yung dating 9 900", "c": 0.974, "x0": 79.5, "x1": 281.0, "y0": 11.5, "y1": 24.0}]}
+{"t": 126.8, "f": 3170, "toks": [{"t": "Yung foot detox Yung dating 9 900", "c": 0.97, "x0": 79.5, "x1": 281.0, "y0": 11.5, "y1": 24.0}]}
+{"t": 127.2, "f": 3180, "toks": [{"t": "Yung foot detox Yung dating 9 900", "c": 0.977, "x0": 79.5, "x1": 281.0, "y0": 11.5, "y1": 24.0}]}
+{"t": 127.6, "f": 3190, "toks": [{"t": "Yung foot detox Yung dating 9 900", "c": 0.98, "x0": 79.2, "x1": 281.2, "y0": 11.0, "y1": 24.5}]}
+{"t": 128.0, "f": 3200, "toks": [{"t": "Yung foot detox Yung dating 9 900", "c": 0.979, "x0": 79.8, "x1": 281.0, "y0": 11.8, "y1": 23.8}]}
+{"t": 128.4, "f": 3210, "toks": [{"t": "Yung foot detox Yung dating 9 900", "c": 0.979, "x0": 79.8, "x1": 281.0, "y0": 11.8, "y1": 23.8}]}
+{"t": 128.8, "f": 3220, "toks": [{"t": "Yung foot detox Yung dating 9 900", "c": 0.979, "x0": 79.8, "x1": 281.0, "y0": 11.8, "y1": 23.8}]}
+{"t": 129.2, "f": 3230, "toks": [{"t": "Yung foot detox Yung dating 9 900", "c": 0.981, "x0": 79.8, "x1": 281.0, "y0": 11.8, "y1": 23.8}]}
+{"t": 129.6, "f": 3240, "toks": [{"t": "900 naging 6 na lang Po eh", "c": 0.942, "x0": 102.8, "x1": 257.2, "y0": 11.0, "y1": 24.5}]}
+{"t": 130.0, "f": 3250, "toks": [{"t": "900 naging 6 na lang Po eh", "c": 0.931, "x0": 102.5, "x1": 257.5, "y0": 10.0, "y1": 25.2}]}
+{"t": 130.4, "f": 3260, "toks": [{"t": "900 naging 6 na lang Po eh", "c": 0.965, "x0": 102.8, "x1": 257.5, "y0": 10.8, "y1": 25.0}]}
+{"t": 130.8, "f": 3270, "toks": [{"t": "900 naging 6 na lang Po eh", "c": 0.94, "x0": 102.8, "x1": 257.5, "y0": 10.2, "y1": 24.5}]}
+{"t": 131.2, "f": 3280, "toks": [{"t": "900 naging 6 na lang Po eh", "c": 0.954, "x0": 102.5, "x1": 257.8, "y0": 10.0, "y1": 25.0}]}
+{"t": 131.6, "f": 3290, "toks": [{"t": "900 naging 6 na lang Po eh", "c": 0.946, "x0": 102.5, "x1": 257.5, "y0": 9.8, "y1": 25.5}]}
+{"t": 132.0, "f": 3300, "toks": [{"t": "naging 600 0P0", "c": 0.92, "x0": 132.8, "x1": 227.5, "y0": 10.0, "y1": 25.2}]}
+{"t": 132.4, "f": 3310, "toks": [{"t": "naging 600 0P0", "c": 0.927, "x0": 132.8, "x1": 227.5, "y0": 10.0, "y1": 25.2}]}
+{"t": 132.8, "f": 3320, "toks": [{"t": "naging 600 0P0", "c": 0.924, "x0": 132.8, "x1": 227.2, "y0": 10.0, "y1": 25.2}]}
+{"t": 133.2, "f": 3330, "toks": [{"t": "600 Yung una ah", "c": 0.984, "x0": 131.0, "x1": 229.5, "y0": 11.0, "y1": 24.8}]}
+{"t": 133.6, "f": 3340, "toks": [{"t": "600 Yung una ah", "c": 0.992, "x0": 130.8, "x1": 229.8, "y0": 10.2, "y1": 25.5}]}
+{"t": 134.0, "f": 3350, "toks": [{"t": "600 Yung una ah", "c": 0.989, "x0": 131.0, "x1": 229.8, "y0": 10.5, "y1": 25.0}]}
+{"t": 134.4, "f": 3360, "toks": []}
+{"t": 134.8, "f": 3370, "toks": [{"t": "Yung unang treatment oh", "c": 0.991, "x0": 105.8, "x1": 255.2, "y0": 11.2, "y1": 24.5}]}
+{"t": 135.2, "f": 3380, "toks": [{"t": "Yung unang treatment oh", "c": 0.967, "x0": 105.5, "x1": 255.0, "y0": 11.2, "y1": 24.8}]}
+{"t": 135.6, "f": 3390, "toks": [{"t": "Yung unang treatment oh", "c": 0.979, "x0": 105.8, "x1": 255.0, "y0": 11.2, "y1": 24.5}]}
+{"t": 136.0, "f": 3400, "toks": [{"t": "Yung unang treatment oh", "c": 0.98, "x0": 105.8, "x1": 255.0, "y0": 11.2, "y1": 24.5}]}
+{"t": 136.4, "f": 3410, "toks": [{"t": "Yung unang treatment oh", "c": 0.98, "x0": 105.8, "x1": 255.0, "y0": 11.2, "y1": 24.5}]}
+{"t": 136.8, "f": 3420, "toks": [{"t": "oh Yung pinagawa niyo pong labor SA akin ah", "c": 0.964, "x0": 50.2, "x1": 310.5, "y0": 11.0, "y1": 24.5}]}
+{"t": 137.2, "f": 3430, "toks": [{"t": "oh Yung pinagawa niyo pong labor SA akin ah", "c": 0.96, "x0": 50.2, "x1": 310.2, "y0": 11.0, "y1": 24.5}]}
+{"t": 137.6, "f": 3440, "toks": [{"t": "oh Yung pinagawa niyo pong labor SA akin ah", "c": 0.959, "x0": 50.2, "x1": 310.2, "y0": 11.0, "y1": 24.5}]}
+{"t": 138.0, "f": 3450, "toks": [{"t": "oh Yung pinagawa niyo pong labor SA akin ah", "c": 0.965, "x0": 50.2, "x1": 310.2, "y0": 11.0, "y1": 24.5}]}
+{"t": 138.4, "f": 3460, "toks": [{"t": "oh Yung pinagawa niyo pong labor SA akin ah", "c": 0.978, "x0": 50.2, "x1": 310.2, "y0": 11.0, "y1": 24.5}]}
+{"t": 138.8, "f": 3470, "toks": [{"t": "oh Yung pinagawa niyo pong labor SA akin ah", "c": 0.963, "x0": 50.2, "x1": 310.0, "y0": 11.0, "y1": 24.5}]}
+{"t": 139.2, "f": 3480, "toks": [{"t": "oh oh", "c": 0.957, "x0": 163.0, "x1": 197.0, "y0": 10.5, "y1": 24.0}]}
+{"t": 139.6, "f": 3490, "toks": [{"t": "so Hindi na siguro", "c": 0.977, "x0": 128.2, "x1": 231.8, "y0": 10.2, "y1": 24.5}]}
+{"t": 140.0, "f": 3500, "toks": [{"t": "so Hindi na siguro", "c": 0.986, "x0": 128.0, "x1": 231.5, "y0": 10.8, "y1": 24.5}]}
+{"t": 140.4, "f": 3510, "toks": [{"t": "so Hindi na siguro", "c": 0.988, "x0": 128.0, "x1": 231.8, "y0": 10.5, "y1": 24.5}]}
+{"t": 140.8, "f": 3520, "toks": [{"t": "masama Yun ah", "c": 0.945, "x0": 134.5, "x1": 225.2, "y0": 11.8, "y1": 22.8}]}
+{"t": 141.2, "f": 3530, "toks": [{"t": "masama Yun ah", "c": 0.95, "x0": 134.5, "x1": 225.2, "y0": 11.8, "y1": 22.8}]}
+{"t": 141.6, "f": 3540, "toks": [{"t": "from 900 to 600 no", "c": 0.988, "x0": 124.0, "x1": 236.2, "y0": 11.2, "y1": 22.8}]}
+{"t": 142.0, "f": 3550, "toks": [{"t": "from 900 to 600 no", "c": 0.971, "x0": 124.0, "x1": 236.2, "y0": 11.2, "y1": 22.8}]}
+{"t": 142.4, "f": 3560, "toks": [{"t": "from 900 to 600 no", "c": 0.948, "x0": 124.0, "x1": 236.5, "y0": 11.2, "y1": 23.0}]}
+{"t": 142.8, "f": 3570, "toks": [{"t": "from 900 to 600 no", "c": 0.934, "x0": 124.0, "x1": 236.5, "y0": 11.2, "y1": 23.0}]}
+{"t": 143.2, "f": 3580, "toks": [{"t": "from 900 to 600 no", "c": 0.915, "x0": 124.0, "x1": 236.5, "y0": 11.2, "y1": 23.0}]}
+{"t": 143.6, "f": 3590, "toks": []}
+{"t": 144.0, "f": 3600, "toks": [{"t": "ah naulit na BA Yung mga test mo nitong mga araw", "c": 0.96, "x0": 33.8, "x1": 326.2, "y0": 10.8, "y1": 24.8}]}
+{"t": 144.4, "f": 3610, "toks": [{"t": "ah naulit na BA Yung mga test mo nitong mga araw", "c": 0.965, "x0": 33.8, "x1": 326.5, "y0": 11.0, "y1": 24.8}]}
+{"t": 144.8, "f": 3620, "toks": [{"t": "ah naulit na BA Yung mga test mo nitong mga araw", "c": 0.979, "x0": 34.0, "x1": 326.2, "y0": 11.0, "y1": 24.8}]}
+{"t": 145.2, "f": 3630, "toks": [{"t": "ah naulit na BA Yung mga test mo nitong mga araw", "c": 0.966, "x0": 33.8, "x1": 326.5, "y0": 11.0, "y1": 25.0}]}
+{"t": 145.6, "f": 3640, "toks": [{"t": "HindilPA Po DOCah", "c": 0.918, "x0": 126.0, "x1": 234.8, "y0": 12.0, "y1": 22.0}]}
+{"t": 146.0, "f": 3650, "toks": [{"t": "HindiPA Po DOC ah", "c": 0.932, "x0": 125.8, "x1": 235.0, "y0": 12.0, "y1": 22.0}]}
+{"t": 146.4, "f": 3660, "toks": [{"t": "Hindi PA siguro ulitin natin no", "c": 0.985, "x0": 94.8, "x1": 265.8, "y0": 10.8, "y1": 24.5}]}
+{"t": 146.8, "f": 3670, "toks": [{"t": "Hindi PA siguro ulitin natin no", "c": 0.973, "x0": 95.0, "x1": 265.8, "y0": 11.2, "y1": 24.2}]}
+{"t": 147.2, "f": 3680, "toks": [{"t": "Hindi PA siguro ulitin natin no", "c": 0.987, "x0": 94.8, "x1": 265.8, "y0": 11.0, "y1": 24.0}]}
+{"t": 147.6, "f": 3690, "toks": [{"t": "Hindi PA siguro ulitin natin no", "c": 0.964, "x0": 95.0, "x1": 265.8, "y0": 11.2, "y1": 24.0}]}
+{"t": 148.0, "f": 3700, "toks": [{"t": "Hindi PA siguro ulitin natin no", "c": 0.961, "x0": 95.0, "x1": 265.8, "y0": 11.2, "y1": 24.0}]}
+{"t": 148.4, "f": 3710, "toks": []}
+{"t": 148.8, "f": 3720, "toks": [{"t": "Kasinung", "c": 0.936, "x0": 63.8, "x1": 122.5, "y0": 1.0, "y1": 14.2}, {"t": "time na Yun mas marami kang", "c": 0.962, "x0": 120.5, "x1": 294.8, "y0": 1.5, "y1": 15.5}, {"t": "treatment na ginagawa opo ah", "c": 0.971, "x0": 91.2, "x1": 268.5, "y0": 20.5, "y1": 34.2}]}
+{"t": 149.2, "f": 3730, "toks": [{"t": "Kasi nung time na Yun mas marami kang", "c": 0.967, "x0": 63.5, "x1": 294.2, "y0": 1.5, "y1": 15.0}, {"t": "treatmentna ginagawa opo ah", "c": 0.972, "x0": 91.5, "x1": 268.5, "y0": 20.8, "y1": 34.0}]}
+{"t": 149.6, "f": 3740, "toks": [{"t": "Kasi nung time na Yun mas marami kang", "c": 0.965, "x0": 63.5, "x1": 294.5, "y0": 1.5, "y1": 15.0}, {"t": "treatment na ginagawa opo ah", "c": 0.951, "x0": 91.2, "x1": 268.5, "y0": 20.5, "y1": 34.2}]}
+{"t": 150.0, "f": 3750, "toks": [{"t": "Kasi nung time na Yun mas marami kang", "c": 0.964, "x0": 63.2, "x1": 294.2, "y0": 1.5, "y1": 15.5}, {"t": "treatment na ginagawa opo ah", "c": 0.957, "x0": 91.2, "x1": 268.5, "y0": 20.5, "y1": 34.2}]}
+{"t": 150.4, "f": 3760, "toks": [{"t": "Kasi nung time na Yun mas marami kang", "c": 0.96, "x0": 63.2, "x1": 294.2, "y0": 1.5, "y1": 15.5}, {"t": "treatment na ginagawa opo ah", "c": 0.984, "x0": 91.5, "x1": 268.5, "y0": 20.5, "y1": 34.2}]}
+{"t": 150.8, "f": 3770, "toks": [{"t": "Kasi nung time na Yun mas marami kang", "c": 0.959, "x0": 63.2, "x1": 294.2, "y0": 1.5, "y1": 15.5}, {"t": "treatment na ginagawa opo ah", "c": 0.974, "x0": 91.2, "x1": 268.5, "y0": 20.5, "y1": 34.2}]}
+{"t": 151.2, "f": 3780, "toks": [{"t": "Kasi nung time na Yun mas marami kang", "c": 0.959, "x0": 63.2, "x1": 294.2, "y0": 1.5, "y1": 15.5}, {"t": "treatment na ginagawa opo ah", "c": 0.994, "x0": 91.5, "x1": 268.5, "y0": 20.5, "y1": 34.0}]}
+{"t": 151.6, "f": 3790, "toks": [{"t": "Kasi nung time na Yun mas marami kang", "c": 0.959, "x0": 63.2, "x1": 294.2, "y0": 1.5, "y1": 15.5}, {"t": "treatment na ginagawa opo ah", "c": 0.984, "x0": 91.2, "x1": 268.8, "y0": 20.5, "y1": 34.2}]}
+{"t": 152.0, "f": 3800, "toks": [{"t": "Kasi nung time na Yun mas marami kang", "c": 0.968, "x0": 63.2, "x1": 294.2, "y0": 1.5, "y1": 15.2}, {"t": "treatment na ginagawa opo ah", "c": 0.98, "x0": 91.2, "x1": 268.5, "y0": 20.5, "y1": 34.2}]}
+{"t": 152.4, "f": 3810, "toks": []}
+{"t": 152.8, "f": 3820, "toks": [{"t": "Yung sabi Ko sayo na iscrub mo Yung balat mo", "c": 0.936, "x0": 45.5, "x1": 312.2, "y0": 1.2, "y1": 15.5}, {"t": "paramag open", "c": 0.961, "x0": 138.0, "x1": 222.2, "y0": 23.2, "y1": 33.2}]}
+{"t": 153.2, "f": 3830, "toks": [{"t": "Yung sabi Ko sayo na iscrub mo Yung balat mo", "c": 0.931, "x0": 45.2, "x1": 313.0, "y0": 0.8, "y1": 16.5}, {"t": "paramag open", "c": 0.964, "x0": 138.0, "x1": 222.2, "y0": 23.2, "y1": 33.2}]}
+{"t": 153.6, "f": 3840, "toks": [{"t": "Yung sabi Ko sayo na iscrub mo Yung balat mo", "c": 0.924, "x0": 46.0, "x1": 312.2, "y0": 1.5, "y1": 15.0}, {"t": "paramag open", "c": 0.958, "x0": 138.0, "x1": 222.2, "y0": 23.2, "y1": 33.2}]}
+{"t": 154.0, "f": 3850, "toks": [{"t": "Yung sabi Ko sayo na iscrub mo Yung balat mo", "c": 0.944, "x0": 45.5, "x1": 312.8, "y0": 1.2, "y1": 16.2}, {"t": "paramag open", "c": 0.962, "x0": 138.0, "x1": 222.2, "y0": 23.2, "y1": 33.2}]}
+{"t": 154.4, "f": 3860, "toks": [{"t": "Yung sabi Ko sayo na iscrub mo Yung balat mo", "c": 0.925, "x0": 45.2, "x1": 313.2, "y0": 1.0, "y1": 16.2}, {"t": "paramag open", "c": 0.963, "x0": 138.0, "x1": 222.2, "y0": 23.2, "y1": 33.2}]}
+{"t": 154.8, "f": 3870, "toks": [{"t": "Yung sabi Ko sayo na iscrub mo Yung balat mo", "c": 0.916, "x0": 45.5, "x1": 312.8, "y0": 1.2, "y1": 16.0}, {"t": "para mag open", "c": 0.957, "x0": 137.8, "x1": 222.5, "y0": 23.0, "y1": 33.5}]}
+{"t": 155.2, "f": 3880, "toks": [{"t": "Yung sabi Ko sayo na iscrub mo Yung balat mo", "c": 0.935, "x0": 46.0, "x1": 312.5, "y0": 1.5, "y1": 15.2}, {"t": "para mag open", "c": 0.95, "x0": 137.8, "x1": 222.5, "y0": 23.0, "y1": 33.5}]}
+{"t": 155.6, "f": 3890, "toks": [{"t": "Yung sabi niyo pong ah", "c": 0.972, "x0": 113.5, "x1": 247.0, "y0": 11.0, "y1": 25.0}]}
+{"t": 156.0, "f": 3900, "toks": [{"t": "Yung sabi niyo pong ah", "c": 0.968, "x0": 113.8, "x1": 247.0, "y0": 11.0, "y1": 24.8}]}
+{"t": 156.4, "f": 3910, "toks": [{"t": "Yung sabi niyo pong ah", "c": 0.982, "x0": 113.8, "x1": 246.8, "y0": 11.2, "y1": 24.5}]}
+{"t": 156.8, "f": 3920, "toks": [{"t": "Yung sabi niyo pong ah", "c": 0.975, "x0": 113.8, "x1": 247.0, "y0": 11.0, "y1": 24.8}]}
+{"t": 157.2, "f": 3930, "toks": [{"t": "Yung sabi niyo pong ah", "c": 0.976, "x0": 113.8, "x1": 247.0, "y0": 11.0, "y1": 24.8}]}
+{"t": 157.6, "f": 3940, "toks": [{"t": "Yung sabi niyo pong ah", "c": 0.967, "x0": 113.8, "x1": 247.2, "y0": 11.0, "y1": 24.8}]}
+{"t": 158.0, "f": 3950, "toks": []}
+{"t": 158.4, "f": 3960, "toks": []}
+{"t": 158.8, "f": 3970, "toks": [{"t": "Soob", "c": 0.995, "x0": 164.5, "x1": 195.8, "y0": 10.5, "y1": 23.8}]}
+{"t": 159.2, "f": 3980, "toks": [{"t": "Soob", "c": 0.996, "x0": 164.8, "x1": 195.5, "y0": 10.5, "y1": 23.8}]}
+{"t": 159.6, "f": 3990, "toks": []}
+{"t": 160.0, "f": 4000, "toks": [{"t": "oh soob", "c": 0.976, "x0": 157.2, "x1": 203.2, "y0": 11.5, "y1": 23.2}]}
+{"t": 160.4, "f": 4010, "toks": [{"t": "oh soob", "c": 0.93, "x0": 157.0, "x1": 203.5, "y0": 11.0, "y1": 23.5}]}
+{"t": 160.8, "f": 4020, "toks": [{"t": "Ang soob Po ay", "c": 0.988, "x0": 135.2, "x1": 224.8, "y0": 10.5, "y1": 25.5}]}
+{"t": 161.2, "f": 4030, "toks": [{"t": "Ang soob Po ay", "c": 0.99, "x0": 135.2, "x1": 224.8, "y0": 10.5, "y1": 25.0}]}
+{"t": 161.6, "f": 4040, "toks": [{"t": "steam bath opo Yun Po Yungah", "c": 0.977, "x0": 89.0, "x1": 271.5, "y0": 10.8, "y1": 24.5}]}
+{"t": 162.0, "f": 4050, "toks": [{"t": "steam bath opo Yun Po Yungah", "c": 0.969, "x0": 88.8, "x1": 271.5, "y0": 10.8, "y1": 24.5}]}
+{"t": 162.4, "f": 4060, "toks": [{"t": "steam bath opo Yun Po Yungah", "c": 0.971, "x0": 88.8, "x1": 271.5, "y0": 10.8, "y1": 24.5}]}
+{"t": 162.8, "f": 4070, "toks": [{"t": "steam bath opo Yun Po Yung ah", "c": 0.964, "x0": 88.8, "x1": 271.5, "y0": 10.2, "y1": 24.8}]}
+{"t": 163.2, "f": 4080, "toks": [{"t": "steam bath opo Yun Po Yung ah", "c": 0.964, "x0": 88.5, "x1": 271.8, "y0": 9.5, "y1": 25.0}]}
+{"t": 163.6, "f": 4090, "toks": [{"t": "steam bath opo Yun Po Yung ah", "c": 0.962, "x0": 88.5, "x1": 271.8, "y0": 9.5, "y1": 25.0}]}
+{"t": 164.0, "f": 4100, "toks": [{"t": "syempre kailangan mong papawisin", "c": 0.977, "x0": 75.8, "x1": 284.5, "y0": 8.8, "y1": 25.8}]}
+{"t": 164.4, "f": 4110, "toks": [{"t": "syempre kailangan mong papawisin", "c": 0.981, "x0": 75.8, "x1": 284.5, "y0": 8.8, "y1": 25.8}]}
+{"t": 164.8, "f": 4120, "toks": [{"t": "syempre kailangan mong papawisin", "c": 0.977, "x0": 75.5, "x1": 284.2, "y0": 9.2, "y1": 25.5}]}
+{"t": 165.2, "f": 4130, "toks": [{"t": "syempre kailangan mong papawisin", "c": 0.986, "x0": 76.2, "x1": 283.2, "y0": 11.2, "y1": 25.0}]}
+{"t": 165.6, "f": 4140, "toks": [{"t": "Kung kailangan mong mag two timesa day na", "c": 0.963, "x0": 47.5, "x1": 310.5, "y0": 0.8, "y1": 16.2}, {"t": "magpapawiseh", "c": 0.995, "x0": 135.0, "x1": 225.0, "y0": 21.0, "y1": 34.0}]}
+{"t": 166.0, "f": 4150, "toks": [{"t": "Kung kailangan mong mag two timesa day na", "c": 0.963, "x0": 47.8, "x1": 310.2, "y0": 0.8, "y1": 15.8}, {"t": "magpapawiseh", "c": 0.995, "x0": 135.0, "x1": 225.0, "y0": 21.0, "y1": 34.0}]}
+{"t": 166.4, "f": 4160, "toks": [{"t": "Kung kailangan mong mag two timesa day na", "c": 0.977, "x0": 47.8, "x1": 310.2, "y0": 0.8, "y1": 15.8}, {"t": "magpapawiseh", "c": 0.995, "x0": 135.0, "x1": 225.0, "y0": 21.0, "y1": 34.0}]}
+{"t": 166.8, "f": 4170, "toks": [{"t": "Kung kailangan mong mag two times a day na", "c": 0.944, "x0": 47.5, "x1": 310.2, "y0": 0.8, "y1": 16.0}, {"t": "magpapawiseh", "c": 0.995, "x0": 135.0, "x1": 225.0, "y0": 21.0, "y1": 34.0}]}
+{"t": 167.2, "f": 4180, "toks": [{"t": "Kung kailangan mong mag two times a day", "c": 0.968, "x0": 47.8, "x1": 293.5, "y0": 1.2, "y1": 15.8}, {"t": "na", "c": 0.707, "x0": 292.8, "x1": 310.2, "y0": 1.2, "y1": 14.2}, {"t": "magpapawiseh", "c": 0.995, "x0": 135.0, "x1": 225.0, "y0": 21.0, "y1": 34.0}]}
+{"t": 167.6, "f": 4190, "toks": [{"t": "Kung kailangan mong mag two timesa day na", "c": 0.966, "x0": 47.8, "x1": 310.2, "y0": 1.0, "y1": 15.8}, {"t": "magpapawis eh", "c": 0.965, "x0": 135.0, "x1": 225.2, "y0": 21.0, "y1": 33.8}]}
+{"t": 168.0, "f": 4200, "toks": [{"t": "Kung kailangan mong mag two timesa day na", "c": 0.966, "x0": 47.8, "x1": 310.2, "y0": 1.0, "y1": 15.8}, {"t": "magpapawis eh", "c": 0.966, "x0": 135.0, "x1": 225.2, "y0": 21.0, "y1": 33.8}]}
+{"t": 168.4, "f": 4210, "toks": [{"t": "di mas maganda no", "c": 0.956, "x0": 124.5, "x1": 236.0, "y0": 11.0, "y1": 24.5}]}
+{"t": 168.8, "f": 4220, "toks": [{"t": "di mas maganda no", "c": 0.971, "x0": 124.5, "x1": 236.0, "y0": 10.8, "y1": 25.0}]}
+{"t": 169.2, "f": 4230, "toks": [{"t": "di mas maganda no", "c": 0.959, "x0": 124.8, "x1": 236.0, "y0": 11.0, "y1": 24.5}]}
+{"t": 169.6, "f": 4240, "toks": [{"t": "at tsaka Po Yung gamot na binigay niyo Po SA akin", "c": 0.967, "x0": 34.5, "x1": 325.2, "y0": 11.0, "y1": 24.8}]}
+{"t": 170.0, "f": 4250, "toks": [{"t": "at tsaka Po Yung gamot na binigay niyo Po SA akin", "c": 0.949, "x0": 34.5, "x1": 325.0, "y0": 11.0, "y1": 24.8}]}
+{"t": 170.4, "f": 4260, "toks": [{"t": "at tsaka Po Yung gamot na binigay niyo Po SA akin", "c": 0.978, "x0": 34.8, "x1": 324.8, "y0": 11.0, "y1": 24.5}]}
+{"t": 170.8, "f": 4270, "toks": [{"t": "at tsaka Po Yung gamot na binigay niyo Po SA akin", "c": 0.972, "x0": 34.8, "x1": 324.8, "y0": 11.0, "y1": 24.5}]}
+{"t": 171.2, "f": 4280, "toks": [{"t": "at tsaka Po Yung gamot na binigay niyo Po SA akin", "c": 0.978, "x0": 34.8, "x1": 324.5, "y0": 11.0, "y1": 24.5}]}
+{"t": 171.6, "f": 4290, "toks": [{"t": "mga gamot", "c": 0.993, "x0": 146.2, "x1": 214.0, "y0": 11.0, "y1": 25.2}]}
+{"t": 172.0, "f": 4300, "toks": [{"t": "mga gamot", "c": 0.992, "x0": 146.5, "x1": 214.2, "y0": 10.8, "y1": 25.0}]}
+{"t": 172.4, "f": 4310, "toks": []}
+{"t": 172.8, "f": 4320, "toks": []}
+{"t": 173.2, "f": 4330, "toks": [{"t": "Yung mga Hindi Po", "c": 0.997, "x0": 126.0, "x1": 234.8, "y0": 10.8, "y1": 25.2}]}
+{"t": 173.6, "f": 4340, "toks": [{"t": "Yung mga Hindi Po", "c": 0.995, "x0": 126.0, "x1": 234.8, "y0": 10.5, "y1": 25.2}]}
+{"t": 174.0, "f": 4350, "toks": [{"t": "Yung mga Hindi Po", "c": 0.995, "x0": 126.2, "x1": 234.8, "y0": 10.8, "y1": 25.0}]}
+{"t": 174.4, "f": 4360, "toks": [{"t": "horbal Yung tabletas", "c": 0.957, "x0": 119.0, "x1": 241.2, "y0": 11.5, "y1": 24.2}]}
+{"t": 174.8, "f": 4370, "toks": [{"t": "herbal Yung tabletas", "c": 0.987, "x0": 119.0, "x1": 241.2, "y0": 11.2, "y1": 24.5}]}
+{"t": 175.2, "f": 4380, "toks": [{"t": "herbal Yung tabletas", "c": 0.979, "x0": 119.0, "x1": 241.2, "y0": 11.2, "y1": 24.5}]}
+{"t": 175.6, "f": 4390, "toks": [{"t": "Ang energy mo naman kumusta", "c": 0.972, "x0": 88.2, "x1": 272.0, "y0": 11.0, "y1": 25.2}]}
+{"t": 176.0, "f": 4400, "toks": [{"t": "Ang energy mo naman kumusta", "c": 0.991, "x0": 88.8, "x1": 271.8, "y0": 11.0, "y1": 25.0}]}
+{"t": 176.4, "f": 4410, "toks": [{"t": "Ang energy mo naman kumusta", "c": 0.985, "x0": 89.0, "x1": 271.5, "y0": 11.5, "y1": 24.8}]}
+{"t": 176.8, "f": 4420, "toks": [{"t": "lantang guiayeh", "c": 0.948, "x0": 131.5, "x1": 228.8, "y0": 20.8, "y1": 34.0}]}
+{"t": 177.2, "f": 4430, "toks": [{"t": "kasi di BA pag nag dialysis ka naman parakang", "c": 0.939, "x0": 44.2, "x1": 312.8, "y0": 1.0, "y1": 16.0}, {"t": "lantang guiayeh", "c": 0.95, "x0": 131.5, "x1": 228.8, "y0": 20.8, "y1": 34.0}]}
+{"t": 177.6, "f": 4440, "toks": [{"t": "lantang guiay eh", "c": 0.921, "x0": 131.5, "x1": 228.8, "y0": 20.8, "y1": 34.0}]}
+{"t": 178.0, "f": 4450, "toks": [{"t": "kasi di BA pag nag dialysis ka naman parakang", "c": 0.943, "x0": 44.2, "x1": 312.8, "y0": 1.2, "y1": 15.8}, {"t": "lantang guiay eh", "c": 0.922, "x0": 131.5, "x1": 228.8, "y0": 20.8, "y1": 34.0}]}
+{"t": 178.4, "f": 4460, "toks": [{"t": "lantang guiayeh", "c": 0.95, "x0": 131.5, "x1": 228.8, "y0": 20.8, "y1": 34.0}]}
+{"t": 178.8, "f": 4470, "toks": [{"t": "lantang guiay eh", "c": 0.951, "x0": 131.5, "x1": 228.8, "y0": 21.0, "y1": 34.0}]}
+{"t": 179.2, "f": 4480, "toks": [{"t": "lantang guiay eh", "c": 0.974, "x0": 131.2, "x1": 228.8, "y0": 20.8, "y1": 34.0}]}
+{"t": 179.6, "f": 4490, "toks": [{"t": "kasi di BA pag nag dialysis ka naman para kang", "c": 0.926, "x0": 44.5, "x1": 312.5, "y0": 1.5, "y1": 15.5}, {"t": "lantang guiay eh", "c": 0.963, "x0": 131.5, "x1": 228.8, "y0": 21.0, "y1": 34.0}]}
+{"t": 180.0, "f": 4500, "toks": [{"t": "kumusta na ngayon Hindi naman Po", "c": 0.987, "x0": 76.8, "x1": 283.5, "y0": 11.0, "y1": 24.8}]}
+{"t": 180.4, "f": 4510, "toks": [{"t": "kumusta na ngayon Hindi naman Po", "c": 0.989, "x0": 77.0, "x1": 283.5, "y0": 11.0, "y1": 24.8}]}
+{"t": 180.8, "f": 4520, "toks": [{"t": "kumusta na ngayon Hindi naman Po", "c": 0.991, "x0": 77.0, "x1": 283.5, "y0": 11.2, "y1": 24.8}]}
+{"t": 181.2, "f": 4530, "toks": [{"t": "ako ganun ah", "c": 0.981, "x0": 140.8, "x1": 219.5, "y0": 11.0, "y1": 25.0}]}
+{"t": 181.6, "f": 4540, "toks": [{"t": "Hindi kainaman ganun opo", "c": 0.98, "x0": 105.2, "x1": 255.5, "y0": 11.5, "y1": 24.8}]}
+{"t": 182.0, "f": 4550, "toks": [{"t": "Hindi kainaman ganun opo", "c": 0.974, "x0": 105.0, "x1": 255.5, "y0": 11.5, "y1": 24.8}]}
+{"t": 182.4, "f": 4560, "toks": [{"t": "Hindi ka naman ganun opo", "c": 0.957, "x0": 105.0, "x1": 255.2, "y0": 11.5, "y1": 24.8}]}
+{"t": 182.8, "f": 4570, "toks": [{"t": "Hindi kainaman ganun opo", "c": 0.955, "x0": 105.2, "x1": 255.2, "y0": 11.5, "y1": 24.5}]}
+{"t": 183.2, "f": 4580, "toks": []}
+{"t": 183.6, "f": 4590, "toks": [{"t": "so lumakas", "c": 0.935, "x0": 147.0, "x1": 213.2, "y0": 12.2, "y1": 22.8}]}
+{"t": 184.0, "f": 4600, "toks": [{"t": "so lumakas", "c": 0.935, "x0": 147.0, "x1": 213.2, "y0": 12.2, "y1": 22.8}]}
+{"t": 184.4, "f": 4610, "toks": [{"t": "so lumakas", "c": 0.938, "x0": 147.0, "x1": 213.5, "y0": 11.2, "y1": 23.2}]}
+{"t": 184.8, "f": 4620, "toks": [{"t": "lakas ka BA kahit paano", "c": 0.954, "x0": 111.8, "x1": 248.5, "y0": 11.0, "y1": 23.8}]}
+{"t": 185.2, "f": 4630, "toks": [{"t": "lakas ka BA kahit paano", "c": 0.972, "x0": 111.5, "x1": 248.8, "y0": 10.5, "y1": 24.2}]}
+{"t": 185.6, "f": 4640, "toks": [{"t": "lakas ka BA kahit paano", "c": 0.981, "x0": 111.5, "x1": 248.8, "y0": 10.5, "y1": 24.2}]}
+{"t": 186.0, "f": 4650, "toks": [{"t": "lumakas PA ako DoC ah", "c": 0.943, "x0": 113.5, "x1": 247.2, "y0": 11.8, "y1": 22.2}]}
+{"t": 186.4, "f": 4660, "toks": [{"t": "lumakas PA ako DoC ah", "c": 0.946, "x0": 113.2, "x1": 247.2, "y0": 11.8, "y1": 22.2}]}
+{"t": 186.8, "f": 4670, "toks": [{"t": "lumakas PA ako DoC ah", "c": 0.93, "x0": 113.2, "x1": 247.2, "y0": 11.5, "y1": 22.2}]}
+{"t": 187.2, "f": 4680, "toks": []}
+{"t": 187.6, "f": 4690, "toks": [{"t": "magana akong kumain ah", "c": 0.992, "x0": 106.8, "x1": 253.0, "y0": 11.2, "y1": 24.5}]}
+{"t": 188.0, "f": 4700, "toks": [{"t": "magana akong kumain ah", "c": 0.996, "x0": 106.8, "x1": 253.2, "y0": 11.2, "y1": 24.8}]}
+{"t": 188.4, "f": 4710, "toks": [{"t": "magana akong kumain ah", "c": 0.995, "x0": 106.5, "x1": 253.2, "y0": 11.0, "y1": 25.0}]}
+{"t": 188.8, "f": 4720, "toks": [{"t": "kumpara SA dati so", "c": 0.967, "x0": 124.2, "x1": 236.2, "y0": 11.5, "y1": 24.0}]}
+{"t": 189.2, "f": 4730, "toks": [{"t": "kumpara SA dati so", "c": 0.968, "x0": 124.2, "x1": 236.2, "y0": 11.5, "y1": 24.0}]}
+{"t": 189.6, "f": 4740, "toks": [{"t": "kumpara SA dati so", "c": 0.975, "x0": 124.2, "x1": 236.2, "y0": 11.5, "y1": 24.0}]}
+{"t": 190.0, "f": 4750, "toks": [{"t": "dati eh minsan walang gana", "c": 0.945, "x0": 100.5, "x1": 260.2, "y0": 10.5, "y1": 24.8}]}
+{"t": 190.4, "f": 4760, "toks": [{"t": "dati eh minsan walang gana", "c": 0.967, "x0": 100.2, "x1": 260.2, "y0": 10.5, "y1": 24.8}]}
+{"t": 190.8, "f": 4770, "toks": [{"t": "dati eh minsan walang gana", "c": 0.971, "x0": 100.2, "x1": 260.2, "y0": 10.5, "y1": 24.8}]}
+{"t": 191.2, "f": 4780, "toks": [{"t": "dati eh minsan walang gana", "c": 0.96, "x0": 100.2, "x1": 260.0, "y0": 10.8, "y1": 24.8}]}
+{"t": 191.6, "f": 4790, "toks": [{"t": "so Hindi PA naman tayo totally magaling", "c": 0.945, "x0": 55.2, "x1": 288.5, "y0": 11.0, "y1": 24.2}, {"t": "no", "c": 0.959, "x0": 284.8, "x1": 303.8, "y0": 14.5, "y1": 22.2}]}
+{"t": 192.0, "f": 4800, "toks": [{"t": "so Hindi PA naman tayo totally magaling", "c": 0.961, "x0": 54.8, "x1": 288.5, "y0": 11.0, "y1": 24.2}, {"t": "no", "c": 0.939, "x0": 285.2, "x1": 303.8, "y0": 14.5, "y1": 22.2}]}
+{"t": 192.4, "f": 4810, "toks": [{"t": "so Hindi PA naman tayo totally magaling", "c": 0.951, "x0": 55.0, "x1": 288.5, "y0": 10.8, "y1": 24.2}, {"t": "no", "c": 0.959, "x0": 285.5, "x1": 303.8, "y0": 14.0, "y1": 22.5}]}
+{"t": 192.8, "f": 4820, "toks": [{"t": "so Hindi PA naman tayo totally magaling", "c": 0.959, "x0": 55.0, "x1": 288.5, "y0": 10.8, "y1": 24.2}, {"t": "no", "c": 0.947, "x0": 285.5, "x1": 303.8, "y0": 14.2, "y1": 22.5}]}
+{"t": 193.2, "f": 4830, "toks": [{"t": "so Hindi PA naman tayo totally magaling", "c": 0.961, "x0": 55.0, "x1": 288.5, "y0": 10.8, "y1": 24.2}, {"t": "no", "c": 0.947, "x0": 285.5, "x1": 303.8, "y0": 14.2, "y1": 22.5}]}
+{"t": 193.6, "f": 4840, "toks": [{"t": "so Hindi PA naman tayo totally magaling", "c": 0.961, "x0": 55.0, "x1": 287.8, "y0": 10.8, "y1": 24.5}, {"t": "no", "c": 0.97, "x0": 288.0, "x1": 303.8, "y0": 14.2, "y1": 22.2}]}
+{"t": 194.0, "f": 4850, "toks": [{"t": "so Hindi PA naman tayo totally magaling no", "c": 0.965, "x0": 55.0, "x1": 304.8, "y0": 11.5, "y1": 24.2}]}
+{"t": 194.4, "f": 4860, "toks": [{"t": "so ako Doc", "c": 0.915, "x0": 147.0, "x1": 213.2, "y0": 10.2, "y1": 23.8}]}
+{"t": 194.8, "f": 4870, "toks": [{"t": "kasi talagang ah", "c": 0.992, "x0": 132.0, "x1": 228.2, "y0": 10.8, "y1": 25.0}]}
+{"t": 195.2, "f": 4880, "toks": [{"t": "kasi talagang ah", "c": 0.977, "x0": 131.8, "x1": 228.5, "y0": 10.0, "y1": 25.5}]}
+{"t": 195.6, "f": 4890, "toks": [{"t": "kasi talagang ah", "c": 0.974, "x0": 131.8, "x1": 228.5, "y0": 10.2, "y1": 25.2}]}
+{"t": 196.0, "f": 4900, "toks": [{"t": "SA atin ginagawa natin", "c": 0.968, "x0": 112.8, "x1": 247.2, "y0": 10.8, "y1": 24.5}]}
+{"t": 196.4, "f": 4910, "toks": [{"t": "SA atin ginagawa natin", "c": 0.989, "x0": 112.5, "x1": 247.5, "y0": 10.5, "y1": 25.0}]}
+{"t": 196.8, "f": 4920, "toks": [{"t": "SA atin ginagawa natin", "c": 0.987, "x0": 112.8, "x1": 247.5, "y0": 10.5, "y1": 24.8}]}
+{"t": 197.2, "f": 4930, "toks": [{"t": "SA atin ginagawa natin", "c": 0.988, "x0": 112.8, "x1": 247.5, "y0": 10.5, "y1": 24.8}]}
+{"t": 197.6, "f": 4940, "toks": [{"t": "ginagawa natin Yung paraan", "c": 0.991, "x0": 98.0, "x1": 263.0, "y0": 11.2, "y1": 24.8}]}
+{"t": 198.0, "f": 4950, "toks": [{"t": "ginagawa natin Yung paraan", "c": 0.986, "x0": 97.8, "x1": 263.0, "y0": 11.2, "y1": 24.8}]}
+{"t": 198.4, "f": 4960, "toks": [{"t": "ginagawa natin Yung paraan", "c": 0.986, "x0": 97.8, "x1": 263.0, "y0": 11.2, "y1": 24.8}]}
+{"t": 198.8, "f": 4970, "toks": [{"t": "para umakyat Yung percentage man langnung", "c": 0.973, "x0": 44.0, "x1": 313.8, "y0": 1.5, "y1": 15.2}, {"t": "trabahongkidney", "c": 0.992, "x0": 127.2, "x1": 232.2, "y0": 21.2, "y1": 33.2}]}
+{"t": 199.2, "f": 4980, "toks": [{"t": "para umakyat Yung percentage man langnung", "c": 0.979, "x0": 44.2, "x1": 313.8, "y0": 1.2, "y1": 15.2}, {"t": "trabahongkidney", "c": 0.993, "x0": 127.2, "x1": 232.2, "y0": 21.2, "y1": 33.2}]}
+{"t": 199.6, "f": 4990, "toks": [{"t": "para umakyat Yung percentage man lang nung", "c": 0.968, "x0": 44.2, "x1": 313.8, "y0": 1.2, "y1": 15.2}, {"t": "trabahongkidney", "c": 0.993, "x0": 127.2, "x1": 232.2, "y0": 21.2, "y1": 33.2}]}
+{"t": 200.0, "f": 5000, "toks": [{"t": "para umakyat Yung percentage man lang nung", "c": 0.965, "x0": 44.5, "x1": 313.2, "y0": 1.8, "y1": 15.0}, {"t": "trabahongkidney", "c": 0.992, "x0": 127.2, "x1": 232.2, "y0": 21.2, "y1": 33.5}]}
+{"t": 200.4, "f": 5010, "toks": [{"t": "para umakyat Yung percentage man lang nung", "c": 0.964, "x0": 44.5, "x1": 313.2, "y0": 1.8, "y1": 15.0}, {"t": "trabahongkidney", "c": 0.992, "x0": 127.2, "x1": 232.2, "y0": 21.2, "y1": 33.5}]}
+{"t": 200.8, "f": 5020, "toks": [{"t": "para umakyat Yung percentage man lang nung", "c": 0.964, "x0": 44.5, "x1": 313.2, "y0": 1.8, "y1": 15.0}, {"t": "trabahongkidney", "c": 0.992, "x0": 127.2, "x1": 232.2, "y0": 21.2, "y1": 33.5}]}
+{"t": 201.2, "f": 5030, "toks": [{"t": "para umakyat Yung percentage man lang", "c": 0.973, "x0": 44.8, "x1": 281.8, "y0": 2.5, "y1": 14.5}, {"t": "nung", "c": 0.961, "x0": 282.8, "x1": 312.2, "y0": 3.5, "y1": 14.0}, {"t": "trabahongkidney", "c": 0.993, "x0": 127.2, "x1": 232.5, "y0": 21.2, "y1": 33.5}]}
+{"t": 201.6, "f": 5040, "toks": [{"t": "para umakyat Yung percentage man lang Rung", "c": 0.961, "x0": 44.5, "x1": 313.0, "y0": 2.0, "y1": 14.8}, {"t": "trabaho ng kidney", "c": 0.962, "x0": 127.2, "x1": 232.5, "y0": 21.0, "y1": 33.8}]}
+{"t": 202.0, "f": 5050, "toks": [{"t": "para umakyat Yung percentage man lang Rung", "c": 0.953, "x0": 44.5, "x1": 313.0, "y0": 2.0, "y1": 14.8}, {"t": "trabaho ng kidney", "c": 0.972, "x0": 127.0, "x1": 232.5, "y0": 21.0, "y1": 33.8}]}
+{"t": 202.4, "f": 5060, "toks": [{"t": "o Kung Hindi man mailis", "c": 0.975, "x0": 112.0, "x1": 248.5, "y0": 11.5, "y1": 24.0}]}
+{"t": 202.8, "f": 5070, "toks": [{"t": "o Kung Hindi man mailis", "c": 0.984, "x0": 111.8, "x1": 248.8, "y0": 11.2, "y1": 24.2}]}
+{"t": 203.2, "f": 5080, "toks": [{"t": "o Kung Hindi man mailis", "c": 0.988, "x0": 111.8, "x1": 248.5, "y0": 11.2, "y1": 24.0}]}
+{"t": 203.6, "f": 5090, "toks": [{"t": "o Kung Hindi man mailis", "c": 0.979, "x0": 111.8, "x1": 248.5, "y0": 11.2, "y1": 24.0}]}
+{"t": 204.0, "f": 5100, "toks": [{"t": "malinis natin SAibang paraan", "c": 0.946, "x0": 94.8, "x1": 266.0, "y0": 10.2, "y1": 24.8}]}
+{"t": 204.4, "f": 5110, "toks": [{"t": "malinis natin SAibang paraan", "c": 0.945, "x0": 94.8, "x1": 266.0, "y0": 10.5, "y1": 24.5}]}
+{"t": 204.8, "f": 5120, "toks": [{"t": "malinis natin sA ibang paraan", "c": 0.969, "x0": 94.8, "x1": 266.0, "y0": 10.2, "y1": 25.0}]}
+{"t": 205.2, "f": 5130, "toks": [{"t": "malinis natin sA ibang paraan", "c": 0.971, "x0": 94.5, "x1": 266.0, "y0": 10.2, "y1": 25.0}]}
+{"t": 205.6, "f": 5140, "toks": [{"t": "opo di naman", "c": 0.991, "x0": 141.2, "x1": 219.5, "y0": 10.2, "y1": 25.0}]}
+{"t": 206.0, "f": 5150, "toks": [{"t": "opo di naman", "c": 0.991, "x0": 141.2, "x1": 219.5, "y0": 10.2, "y1": 25.0}]}
+{"t": 206.4, "f": 5160, "toks": [{"t": "kita sinabi Yung tigil mo Yung dialysis", "c": 0.976, "x0": 70.8, "x1": 288.5, "y0": 10.8, "y1": 24.8}]}
+{"t": 206.8, "f": 5170, "toks": [{"t": "kita sinabi Yung tigil mo Yung dialysis", "c": 0.979, "x0": 70.8, "x1": 288.5, "y0": 10.8, "y1": 24.8}]}
+{"t": 207.2, "f": 5180, "toks": [{"t": "kita sinabi Yung tigil mo Yung dialysis", "c": 0.971, "x0": 71.0, "x1": 288.2, "y0": 10.8, "y1": 24.8}]}
+{"t": 207.6, "f": 5190, "toks": [{"t": "kita sinabi Yung tigil mo Yung dialysis", "c": 0.975, "x0": 71.0, "x1": 288.5, "y0": 11.0, "y1": 24.5}]}
+{"t": 208.0, "f": 5200, "toks": [{"t": "di BA Hindi Po no", "c": 0.941, "x0": 132.0, "x1": 228.5, "y0": 11.8, "y1": 22.5}]}
+{"t": 208.4, "f": 5210, "toks": [{"t": "di BA Hindi Po no", "c": 0.946, "x0": 132.0, "x1": 228.5, "y0": 11.5, "y1": 22.8}]}
+{"t": 208.8, "f": 5220, "toks": [{"t": "Hindi pero sabi ano", "c": 0.989, "x0": 125.0, "x1": 235.8, "y0": 11.0, "y1": 24.2}]}
+{"t": 209.2, "f": 5230, "toks": [{"t": "Hindi pero sabi ano", "c": 0.991, "x0": 125.0, "x1": 235.8, "y0": 11.2, "y1": 24.2}]}
+{"t": 209.6, "f": 5240, "toks": [{"t": "Hindi pero sabi ano", "c": 0.986, "x0": 125.0, "x1": 235.8, "y0": 11.0, "y1": 24.2}]}
+{"t": 210.0, "f": 5250, "toks": [{"t": "Hindi pero sabi ano", "c": 0.986, "x0": 125.2, "x1": 235.8, "y0": 11.0, "y1": 24.0}]}
+{"t": 210.4, "f": 5260, "toks": [{"t": "tinigil mo Yung isang dialysis mo", "c": 0.986, "x0": 85.2, "x1": 275.5, "y0": 8.5, "y1": 25.2}]}
+{"t": 210.8, "f": 5270, "toks": [{"t": "tinigil mo Yung isang dialysis mo", "c": 0.984, "x0": 85.2, "x1": 275.5, "y0": 8.8, "y1": 25.2}]}
+{"t": 211.2, "f": 5280, "toks": [{"t": "tinigil mo Yung isang dialysis mo", "c": 0.973, "x0": 85.2, "x1": 275.8, "y0": 8.8, "y1": 25.2}]}
+{"t": 211.6, "f": 5290, "toks": [{"t": "tinigil mo Yung isang dialysis mo", "c": 0.984, "x0": 85.2, "x1": 275.5, "y0": 8.8, "y1": 25.2}]}
+{"t": 212.0, "f": 5300, "toks": [{"t": "minsan Po ah", "c": 0.992, "x0": 141.8, "x1": 218.5, "y0": 11.5, "y1": 23.0}]}
+{"t": 212.4, "f": 5310, "toks": [{"t": "minsan Po ah", "c": 0.926, "x0": 141.5, "x1": 218.5, "y0": 11.5, "y1": 22.8}]}
+{"t": 212.8, "f": 5320, "toks": [{"t": "minsan he", "c": 0.998, "x0": 150.2, "x1": 210.5, "y0": 11.2, "y1": 23.2}]}
+{"t": 213.2, "f": 5330, "toks": [{"t": "minsan he", "c": 0.998, "x0": 150.2, "x1": 210.5, "y0": 11.2, "y1": 23.5}]}
+{"t": 213.6, "f": 5340, "toks": [{"t": "he nakaya naman", "c": 0.97, "x0": 128.8, "x1": 231.2, "y0": 10.8, "y1": 25.0}]}
+{"t": 214.0, "f": 5350, "toks": [{"t": "he nakaya naman", "c": 0.995, "x0": 129.0, "x1": 231.2, "y0": 11.2, "y1": 24.8}]}
+{"t": 214.4, "f": 5360, "toks": [{"t": "he nakaya naman", "c": 0.997, "x0": 129.0, "x1": 231.2, "y0": 11.0, "y1": 25.0}]}
+{"t": 214.8, "f": 5370, "toks": [{"t": "nakaya Po ah okay", "c": 0.966, "x0": 126.2, "x1": 234.0, "y0": 10.8, "y1": 24.8}]}
+{"t": 215.2, "f": 5380, "toks": [{"t": "nakaya Po ah okay", "c": 0.962, "x0": 126.0, "x1": 233.8, "y0": 10.5, "y1": 24.8}]}
+{"t": 215.6, "f": 5390, "toks": [{"t": "nakaya Po ah okay", "c": 0.989, "x0": 126.0, "x1": 233.5, "y0": 10.5, "y1": 24.8}]}
+{"t": 216.0, "f": 5400, "toks": [{"t": "nakaya Po ah okay", "c": 0.987, "x0": 126.0, "x1": 233.5, "y0": 10.5, "y1": 24.8}]}
+{"t": 216.4, "f": 5410, "toks": [{"t": "so anong masasabi mo sA mga viewers", "c": 0.951, "x0": 67.0, "x1": 292.8, "y0": 11.0, "y1": 24.5}]}
+{"t": 216.8, "f": 5420, "toks": [{"t": "so anong masasabi mo sA mga viewers", "c": 0.954, "x0": 67.0, "x1": 292.8, "y0": 11.0, "y1": 24.5}]}
+{"t": 217.2, "f": 5430, "toks": [{"t": "so anong masasabi mo sA mga viewers", "c": 0.961, "x0": 67.0, "x1": 292.8, "y0": 11.0, "y1": 24.5}]}
+{"t": 217.6, "f": 5440, "toks": [{"t": "so anong masasabi mo sA mga viewers", "c": 0.96, "x0": 67.0, "x1": 292.8, "y0": 11.0, "y1": 24.5}]}
+{"t": 218.0, "f": 5450, "toks": [{"t": "so anong masasabi mo SA mga viewers", "c": 0.969, "x0": 67.0, "x1": 293.0, "y0": 11.0, "y1": 24.8}]}
+{"t": 218.4, "f": 5460, "toks": [{"t": "so anong masasabi mo sA mga viewers", "c": 0.969, "x0": 67.0, "x1": 293.0, "y0": 11.0, "y1": 24.8}]}
+{"t": 218.8, "f": 5470, "toks": [{"t": "so anong masasabi mo sA mga viewers", "c": 0.969, "x0": 67.0, "x1": 293.0, "y0": 11.0, "y1": 24.8}]}
+{"t": 219.2, "f": 5480, "toks": []}
+{"t": 219.6, "f": 5490, "toks": [{"t": "Kung", "c": 0.984, "x0": 60.8, "x1": 91.5, "y0": 2.5, "y1": 14.2}, {"t": "meron silang katulad ng kaso mona", "c": 0.94, "x0": 90.0, "x1": 298.0, "y0": 1.5, "y1": 15.0}, {"t": "problema", "c": 0.996, "x0": 152.5, "x1": 208.2, "y0": 21.0, "y1": 33.5}]}
+{"t": 220.0, "f": 5500, "toks": [{"t": "Kung meron silang katulad ng kaso mo na", "c": 0.95, "x0": 60.0, "x1": 298.2, "y0": 1.5, "y1": 15.0}, {"t": "problema", "c": 0.994, "x0": 152.8, "x1": 208.0, "y0": 21.2, "y1": 33.2}]}
+{"t": 220.4, "f": 5510, "toks": [{"t": "Kung meron silang katulad ng kaso mo na", "c": 0.953, "x0": 60.0, "x1": 298.2, "y0": 1.5, "y1": 15.0}, {"t": "problema", "c": 0.994, "x0": 152.8, "x1": 208.0, "y0": 21.2, "y1": 33.2}]}
+{"t": 220.8, "f": 5520, "toks": [{"t": "Kung meron silang katulad ng kaso mo na", "c": 0.948, "x0": 60.0, "x1": 298.2, "y0": 1.5, "y1": 15.2}, {"t": "problema", "c": 0.994, "x0": 152.8, "x1": 208.0, "y0": 21.2, "y1": 33.2}]}
+{"t": 221.2, "f": 5530, "toks": [{"t": "Kung meron silang katulad ng kaso mo na", "c": 0.955, "x0": 60.0, "x1": 298.8, "y0": 1.5, "y1": 15.2}, {"t": "problema", "c": 0.994, "x0": 152.8, "x1": 208.0, "y0": 21.2, "y1": 33.2}]}
+{"t": 221.6, "f": 5540, "toks": [{"t": "Kung meron silang katulad ng kaso mo na", "c": 0.943, "x0": 60.0, "x1": 298.2, "y0": 1.5, "y1": 15.2}, {"t": "problema", "c": 0.995, "x0": 152.8, "x1": 208.0, "y0": 21.2, "y1": 33.2}]}
+{"t": 222.0, "f": 5550, "toks": [{"t": "Kung may katulad Po kayo SA kaso Ko", "c": 0.94, "x0": 70.5, "x1": 289.8, "y0": 9.2, "y1": 25.2}]}
+{"t": 222.4, "f": 5560, "toks": [{"t": "Kung may katulad Po kayo SA kaso Ko", "c": 0.942, "x0": 70.5, "x1": 289.8, "y0": 9.2, "y1": 25.2}]}
+{"t": 222.8, "f": 5570, "toks": [{"t": "Kung may katulad Po kayo SA kaso KO", "c": 0.953, "x0": 71.0, "x1": 289.2, "y0": 10.8, "y1": 24.8}]}
+{"t": 223.2, "f": 5580, "toks": [{"t": "Kung may katulad Po kayo SA kaso Ko", "c": 0.957, "x0": 70.8, "x1": 289.2, "y0": 10.0, "y1": 24.8}]}
+{"t": 223.6, "f": 5590, "toks": [{"t": "Kung may katulad Po kayo SA kaso Ko", "c": 0.931, "x0": 70.8, "x1": 289.5, "y0": 10.2, "y1": 24.8}]}
+{"t": 224.0, "f": 5600, "toks": [{"t": "Kung may katulad Po kayo SA kaso KO", "c": 0.923, "x0": 70.8, "x1": 290.0, "y0": 10.2, "y1": 24.8}]}
+{"t": 224.4, "f": 5610, "toks": []}
+{"t": 224.8, "f": 5620, "toks": []}
+{"t": 225.2, "f": 5630, "toks": [{"t": "punta lang Po kayo Kay Doc", "c": 0.944, "x0": 99.5, "x1": 260.8, "y0": 11.2, "y1": 24.2}]}
+{"t": 225.6, "f": 5640, "toks": [{"t": "punta lang Po kayo Kay Doc", "c": 0.945, "x0": 99.5, "x1": 260.8, "y0": 11.2, "y1": 24.5}]}
+{"t": 226.0, "f": 5650, "toks": [{"t": "punta lang Po kayo Kay DoC", "c": 0.937, "x0": 99.5, "x1": 261.0, "y0": 11.2, "y1": 24.2}]}
+{"t": 226.4, "f": 5660, "toks": [{"t": "Dizon dito SA olongapo ah", "c": 0.969, "x0": 105.2, "x1": 255.5, "y0": 11.0, "y1": 24.5}]}
+{"t": 226.8, "f": 5670, "toks": [{"t": "Dizon dito SA olongapo ah", "c": 0.97, "x0": 105.0, "x1": 255.5, "y0": 11.0, "y1": 24.5}]}
+{"t": 227.2, "f": 5680, "toks": [{"t": "Dizon dito SA olongapo ah", "c": 0.979, "x0": 105.2, "x1": 255.5, "y0": 11.0, "y1": 24.5}]}
+{"t": 227.6, "f": 5690, "toks": [{"t": "Dizon dito SA olongapo ah", "c": 0.966, "x0": 105.2, "x1": 255.5, "y0": 10.8, "y1": 24.8}]}
+{"t": 228.0, "f": 5700, "toks": [{"t": "Dizon dito SA olongapo ah", "c": 0.951, "x0": 105.2, "x1": 255.2, "y0": 10.8, "y1": 24.8}]}
+{"t": 228.4, "f": 5710, "toks": [{"t": "si Lord naman Ang tumutulong", "c": 0.99, "x0": 90.2, "x1": 269.8, "y0": 8.5, "y1": 26.0}]}
+{"t": 228.8, "f": 5720, "toks": [{"t": "si Lord naman Ang tumutulong", "c": 0.983, "x0": 90.8, "x1": 269.2, "y0": 10.8, "y1": 24.8}]}
+{"t": 229.2, "f": 5730, "toks": [{"t": "si Lord naman Ang tumutulong", "c": 0.987, "x0": 90.2, "x1": 269.2, "y0": 9.0, "y1": 26.0}]}
+{"t": 229.6, "f": 5740, "toks": [{"t": "Hindi naman tayo tinuturuan lang natin no", "c": 0.975, "x0": 58.8, "x1": 302.2, "y0": 11.2, "y1": 24.0}]}
+{"t": 230.0, "f": 5750, "toks": [{"t": "Hindi naman tayo tinuturuan lang natin no", "c": 0.975, "x0": 58.8, "x1": 302.2, "y0": 11.2, "y1": 24.0}]}
+{"t": 230.4, "f": 5760, "toks": [{"t": "Hindi naman tayo tinuturuan lang natin no", "c": 0.973, "x0": 59.0, "x1": 302.2, "y0": 11.5, "y1": 24.0}]}
+{"t": 230.8, "f": 5770, "toks": [{"t": "Hindi naman tayo tinuturuan lang natin no", "c": 0.981, "x0": 59.0, "x1": 302.2, "y0": 11.5, "y1": 24.0}]}
+{"t": 231.2, "f": 5780, "toks": [{"t": "Hindi naman tayo tinuturuan lang natin no", "c": 0.967, "x0": 59.0, "x1": 302.2, "y0": 11.5, "y1": 24.0}]}
+{"t": 231.6, "f": 5790, "toks": [{"t": "kasi ikaw nga SA bahay mo na ginagawa eh", "c": 0.942, "x0": 56.5, "x1": 304.2, "y0": 11.0, "y1": 25.0}]}
+{"t": 232.0, "f": 5800, "toks": [{"t": "kasi ikaw nga SA bahay mo na ginagawa eh", "c": 0.943, "x0": 56.8, "x1": 304.2, "y0": 11.0, "y1": 25.0}]}
+{"t": 232.4, "f": 5810, "toks": [{"t": "kasi ikaw nga SA bahay mo na ginagawa eh", "c": 0.949, "x0": 56.8, "x1": 304.0, "y0": 11.0, "y1": 25.0}]}
+{"t": 232.8, "f": 5820, "toks": [{"t": "kasi ikaw nga SA bahay mo na ginagawa eh", "c": 0.951, "x0": 56.8, "x1": 304.0, "y0": 11.0, "y1": 25.0}]}
+{"t": 233.2, "f": 5830, "toks": [{"t": "kasi ikaw nga SA bahay mo na ginagawa eh", "c": 0.949, "x0": 56.8, "x1": 304.0, "y0": 11.0, "y1": 24.8}]}
+{"t": 233.6, "f": 5840, "toks": [{"t": "kasiikaw nga SA bahay mo na ginagawa eh", "c": 0.959, "x0": 56.8, "x1": 304.0, "y0": 11.2, "y1": 24.8}]}
+{"t": 234.0, "f": 5850, "toks": [{"t": "di BA opo 00", "c": 0.88, "x0": 144.5, "x1": 216.5, "y0": 10.2, "y1": 25.2}]}
+{"t": 234.4, "f": 5860, "toks": [{"t": "di BA opo 00", "c": 0.863, "x0": 144.0, "x1": 216.5, "y0": 10.0, "y1": 25.5}]}
+{"t": 234.8, "f": 5870, "toks": [{"t": "di BA opo 00", "c": 0.897, "x0": 144.0, "x1": 216.5, "y0": 10.2, "y1": 25.5}]}
+{"t": 235.2, "f": 5880, "toks": [{"t": "diBA opo00", "c": 0.906, "x0": 144.2, "x1": 216.5, "y0": 10.2, "y1": 25.2}]}
+{"t": 235.6, "f": 5890, "toks": []}
+{"t": 236.0, "f": 5900, "toks": [{"t": "so Yung iba Po", "c": 0.943, "x0": 137.2, "x1": 222.8, "y0": 11.0, "y1": 24.5}]}
+{"t": 236.4, "f": 5910, "toks": [{"t": "so Yung iba Po", "c": 0.94, "x0": 137.0, "x1": 223.0, "y0": 11.0, "y1": 24.8}]}
+{"t": 236.8, "f": 5920, "toks": [{"t": "so Yung iba Po", "c": 0.971, "x0": 137.2, "x1": 222.8, "y0": 11.0, "y1": 24.5}]}
+{"t": 237.2, "f": 5930, "toks": [{"t": "Yung iba tinuro namin para magawa mo SA bahay", "c": 0.958, "x0": 36.8, "x1": 320.5, "y0": 0.0, "y1": 16.0}, {"t": "opono", "c": 0.963, "x0": 160.8, "x1": 199.5, "y0": 23.0, "y1": 33.2}]}
+{"t": 237.6, "f": 5940, "toks": [{"t": "Yung iba tinuro namin para magawa mo SA bahay", "c": 0.956, "x0": 36.8, "x1": 320.5, "y0": 0.0, "y1": 16.0}, {"t": "opono", "c": 0.963, "x0": 160.8, "x1": 199.5, "y0": 23.0, "y1": 33.2}]}
+{"t": 238.0, "f": 5950, "toks": [{"t": "Yung iba tinuro namin para magawa mo SA bahay", "c": 0.968, "x0": 37.2, "x1": 320.5, "y0": 0.0, "y1": 15.2}, {"t": "opono", "c": 0.96, "x0": 160.8, "x1": 199.5, "y0": 23.0, "y1": 33.2}]}
+{"t": 238.4, "f": 5960, "toks": [{"t": "Yung iba tinuro namin para magawa mo sA bahay", "c": 0.962, "x0": 37.2, "x1": 320.5, "y0": 0.0, "y1": 15.2}, {"t": "opono", "c": 0.96, "x0": 160.8, "x1": 199.5, "y0": 23.0, "y1": 33.2}]}
+{"t": 238.8, "f": 5970, "toks": [{"t": "Yung iba tinuro namin para magawa mo SA bahay", "c": 0.948, "x0": 38.0, "x1": 319.8, "y0": 1.8, "y1": 14.8}, {"t": "opono", "c": 0.952, "x0": 160.8, "x1": 199.5, "y0": 23.0, "y1": 33.2}]}
+{"t": 239.2, "f": 5980, "toks": [{"t": "Yung iba tinuro namin para magawa mo sA bahay", "c": 0.938, "x0": 37.0, "x1": 321.0, "y0": 0.0, "y1": 15.5}, {"t": "opono", "c": 0.973, "x0": 161.0, "x1": 199.5, "y0": 23.0, "y1": 33.0}]}
+{"t": 239.6, "f": 5990, "toks": [{"t": "Yung iba tinuro namin para magawa mo SA bahay", "c": 0.949, "x0": 37.0, "x1": 320.5, "y0": 0.0, "y1": 15.5}, {"t": "opono", "c": 0.962, "x0": 160.8, "x1": 199.5, "y0": 23.0, "y1": 33.2}]}
+{"t": 240.0, "f": 6000, "toks": []}
+{"t": 240.4, "f": 6010, "toks": [{"t": "so l hope ituloy mo opo", "c": 0.939, "x0": 113.2, "x1": 246.8, "y0": 10.0, "y1": 25.0}]}
+{"t": 240.8, "f": 6020, "toks": [{"t": "so l hope ituloy mo opo", "c": 0.931, "x0": 113.2, "x1": 246.8, "y0": 10.0, "y1": 24.8}]}
+{"t": 241.2, "f": 6030, "toks": [{"t": "so l hope ituloy mo opo", "c": 0.943, "x0": 113.8, "x1": 246.2, "y0": 11.2, "y1": 24.2}]}
+{"t": 241.6, "f": 6040, "toks": [{"t": "so l hope ituloy mo opo", "c": 0.937, "x0": 113.8, "x1": 246.2, "y0": 11.2, "y1": 24.5}]}
+{"t": 242.0, "f": 6050, "toks": [{"t": "so l hope ituloy mo opo", "c": 0.947, "x0": 113.8, "x1": 246.2, "y0": 11.2, "y1": 24.5}]}
+{"t": 242.4, "f": 6060, "toks": [{"t": "kasi Hindi PA totally malinis Ang lahat", "c": 0.977, "x0": 71.0, "x1": 289.2, "y0": 11.2, "y1": 24.0}]}
+{"t": 242.8, "f": 6070, "toks": [{"t": "kasi Hindi PA totally malinis Ang lahat", "c": 0.968, "x0": 71.0, "x1": 289.2, "y0": 11.2, "y1": 24.0}]}
+{"t": 243.2, "f": 6080, "toks": [{"t": "kasi Hindi PA totally malinis Ang lahat", "c": 0.969, "x0": 71.0, "x1": 289.2, "y0": 11.2, "y1": 24.0}]}
+{"t": 243.6, "f": 6090, "toks": [{"t": "kasi Hindi PA totally malinis Ang lahat", "c": 0.969, "x0": 71.0, "x1": 289.2, "y0": 11.2, "y1": 24.0}]}
+{"t": 244.0, "f": 6100, "toks": [{"t": "kasi Hindi PA totally malinis Ang lahat", "c": 0.977, "x0": 70.8, "x1": 289.5, "y0": 11.2, "y1": 24.2}]}
+{"t": 244.4, "f": 6110, "toks": [{"t": "Hindi PA no opo", "c": 0.959, "x0": 134.8, "x1": 225.5, "y0": 10.8, "y1": 24.2}]}
+{"t": 244.8, "f": 6120, "toks": [{"t": "Hindi PA no opo", "c": 0.971, "x0": 135.0, "x1": 225.5, "y0": 10.8, "y1": 24.2}]}
+{"t": 245.2, "f": 6130, "toks": [{"t": "Hindi PA no opo", "c": 0.973, "x0": 135.0, "x1": 225.2, "y0": 11.0, "y1": 24.2}]}
+{"t": 245.6, "f": 6140, "toks": [{"t": "Kung sira Ang kidney gawan ng paraan", "c": 0.987, "x0": 68.8, "x1": 292.0, "y0": 11.0, "y1": 25.0}]}
+{"t": 246.0, "f": 6150, "toks": [{"t": "Kung sira Ang kidney gawan ng paraan", "c": 0.989, "x0": 68.8, "x1": 292.0, "y0": 11.0, "y1": 25.0}]}
+{"t": 246.4, "f": 6160, "toks": [{"t": "Kung sira Ang kidney gawan ng paraan", "c": 0.983, "x0": 68.8, "x1": 292.0, "y0": 11.0, "y1": 25.0}]}
+{"t": 246.8, "f": 6170, "toks": [{"t": "Kung sira Ang kidney gawan ng paraan", "c": 0.972, "x0": 68.8, "x1": 292.0, "y0": 11.0, "y1": 25.0}]}
+{"t": 247.2, "f": 6180, "toks": [{"t": "Kung sira Ang kidney gawan ng paraan", "c": 0.994, "x0": 68.8, "x1": 292.0, "y0": 11.0, "y1": 25.0}]}
+{"t": 247.6, "f": 6190, "toks": [{"t": "no:opo", "c": 0.897, "x0": 159.2, "x1": 200.8, "y0": 10.8, "y1": 24.8}]}
+{"t": 248.0, "f": 6200, "toks": [{"t": "no opo", "c": 0.975, "x0": 159.0, "x1": 201.0, "y0": 9.8, "y1": 25.8}]}
+{"t": 248.4, "f": 6210, "toks": [{"t": "kumbaga Kung sira Ang Pinto", "c": 0.995, "x0": 95.2, "x1": 265.0, "y0": 11.0, "y1": 24.2}]}
+{"t": 248.8, "f": 6220, "toks": [{"t": "kumbaga Kung sira Ang Pinto", "c": 0.996, "x0": 95.0, "x1": 265.0, "y0": 10.8, "y1": 24.8}]}
+{"t": 249.2, "f": 6230, "toks": [{"t": "kumbaga Kung sira Ang Pinto", "c": 0.995, "x0": 95.0, "x1": 265.0, "y0": 11.0, "y1": 24.5}]}
+{"t": 249.6, "f": 6240, "toks": [{"t": "buksan Ang bintana Yun Yung ginagawa natin opo", "c": 0.975, "x0": 36.5, "x1": 323.8, "y0": 11.0, "y1": 24.5}]}
+{"t": 250.0, "f": 6250, "toks": [{"t": "buksan Ang bintana Yun Yung ginagawa natin opo", "c": 0.975, "x0": 36.2, "x1": 324.0, "y0": 10.5, "y1": 25.0}]}
+{"t": 250.4, "f": 6260, "toks": [{"t": "buksan Ang bintana Yun Yung ginagawa natin opo", "c": 0.974, "x0": 36.2, "x1": 324.0, "y0": 10.5, "y1": 25.0}]}
+{"t": 250.8, "f": 6270, "toks": [{"t": "buksan Ang bintana Yun Yung ginagawa natin opo", "c": 0.98, "x0": 36.0, "x1": 324.2, "y0": 10.0, "y1": 25.2}]}
+{"t": 251.2, "f": 6280, "toks": [{"t": "buksan Ang bintana Yun Yung ginagawa natin opo", "c": 0.986, "x0": 36.0, "x1": 324.2, "y0": 10.0, "y1": 25.2}]}
+{"t": 251.6, "f": 6290, "toks": [{"t": "buksan Ang bintana Yun Yung ginagawa natin opo", "c": 0.985, "x0": 36.0, "x1": 324.0, "y0": 10.2, "y1": 24.8}]}
+{"t": 252.0, "f": 6300, "toks": [{"t": "doking kaya dapat palabasin mo SA mga blntana", "c": 0.969, "x0": 40.2, "x1": 318.0, "y0": 1.5, "y1": 15.2}, {"t": "no", "c": 0.998, "x0": 172.2, "x1": 188.0, "y0": 23.2, "y1": 32.2}]}
+{"t": 252.4, "f": 6310, "toks": [{"t": "doking kaya dapat palabasin mo SA mga bintana", "c": 0.972, "x0": 40.0, "x1": 318.0, "y0": 1.5, "y1": 15.2}, {"t": "no", "c": 0.998, "x0": 172.2, "x1": 188.0, "y0": 23.2, "y1": 32.2}]}
+{"t": 252.8, "f": 6320, "toks": [{"t": "doking kaya dapat palabasin mo SA mga bintana", "c": 0.973, "x0": 40.2, "x1": 318.0, "y0": 1.8, "y1": 14.8}, {"t": "no", "c": 0.998, "x0": 172.2, "x1": 188.0, "y0": 23.2, "y1": 32.2}]}
+{"t": 253.2, "f": 6330, "toks": [{"t": "doking kaya dapat palabasin mo SA mga bintana", "c": 0.974, "x0": 40.2, "x1": 318.0, "y0": 1.8, "y1": 14.8}, {"t": "no", "c": 0.998, "x0": 172.2, "x1": 188.0, "y0": 23.2, "y1": 32.2}]}
+{"t": 253.6, "f": 6340, "toks": [{"t": "doking kaya dapat palabasin mo SA mga bintana", "c": 0.967, "x0": 40.5, "x1": 317.2, "y0": 2.0, "y1": 14.5}, {"t": "no", "c": 0.998, "x0": 172.2, "x1": 188.0, "y0": 23.2, "y1": 32.2}]}
+{"t": 254.0, "f": 6350, "toks": [{"t": "doking kaya dapat palabasin mo SA mga bintana", "c": 0.967, "x0": 40.5, "x1": 317.5, "y0": 2.0, "y1": 14.5}, {"t": "no", "c": 0.987, "x0": 172.2, "x1": 188.0, "y0": 23.2, "y1": 32.2}]}
+{"t": 254.4, "f": 6360, "toks": []}
+{"t": 254.8, "f": 6370, "toks": [{"t": "and sana pagpalain ka ng panginoon no", "c": 0.951, "x0": 67.0, "x1": 293.0, "y0": 11.2, "y1": 24.8}]}
+{"t": 255.2, "f": 6380, "toks": [{"t": "and sana pagpalain ka ng panginoon no", "c": 0.972, "x0": 67.2, "x1": 293.0, "y0": 11.5, "y1": 24.8}]}
+{"t": 255.6, "f": 6390, "toks": [{"t": "and sana pagpalain ka ng panginoon no", "c": 0.986, "x0": 67.2, "x1": 293.0, "y0": 11.2, "y1": 24.8}]}
+{"t": 256.0, "f": 6400, "toks": [{"t": "and sana pagpalain ka ng panginoon no", "c": 0.97, "x0": 67.5, "x1": 293.0, "y0": 11.8, "y1": 24.5}]}
+{"t": 256.4, "f": 6410, "toks": [{"t": "salamat Po oh sige", "c": 0.97, "x0": 125.8, "x1": 234.2, "y0": 10.5, "y1": 24.2}]}
+{"t": 256.8, "f": 6420, "toks": [{"t": "salamat Po oh sige", "c": 0.969, "x0": 125.8, "x1": 234.0, "y0": 10.5, "y1": 24.2}]}
+{"t": 257.2, "f": 6430, "toks": [{"t": "god bless salamat Po", "c": 0.987, "x0": 118.8, "x1": 241.5, "y0": 9.5, "y1": 25.2}]}
+{"t": 257.6, "f": 6440, "toks": [{"t": "god bless salamat Po", "c": 0.985, "x0": 119.0, "x1": 241.5, "y0": 9.8, "y1": 25.0}]}
+{"t": 258.0, "f": 6450, "toks": [{"t": "god bless salamat Po", "c": 0.967, "x0": 119.0, "x1": 241.5, "y0": 10.0, "y1": 24.8}]}
+{"t": 258.4, "f": 6460, "toks": [{"t": "god bless salamat Po", "c": 0.954, "x0": 119.0, "x1": 241.5, "y0": 9.8, "y1": 25.0}]}
+{"t": 258.8, "f": 6470, "toks": [{"t": "LOOATEOAT:", "c": 0.848, "x0": 154.2, "x1": 208.8, "y0": 2.2, "y1": 9.5}, {"t": "2FRMCENTRE POINT BLDG.LOT 2SO5 RIZAL AVE", "c": 0.898, "x0": 79.8, "x1": 281.2, "y0": 12.8, "y1": 23.2}, {"t": "COR MAGSAYSAY DRIVE EAST TAPINAC", "c": 0.894, "x0": 96.5, "x1": 264.2, "y0": 26.0, "y1": 34.0}]}
+{"t": 259.2, "f": 6480, "toks": [{"t": "LOCATEDTAT:", "c": 0.837, "x0": 154.0, "x1": 208.5, "y0": 2.5, "y1": 10.0}, {"t": "2FRMICENTREPOINT BLDG.LOT2995 RIZAL AVE", "c": 0.932, "x0": 79.5, "x1": 281.8, "y0": 13.5, "y1": 23.5}, {"t": "COR.MAGSAYSAY DRIVE,EAST TAPINAC", "c": 0.907, "x0": 96.0, "x1": 264.5, "y0": 26.5, "y1": 34.8}]}
+{"t": 259.6, "f": 6490, "toks": [{"t": "LOCATEDTAT:", "c": 0.837, "x0": 154.0, "x1": 208.5, "y0": 2.5, "y1": 10.0}, {"t": "2FRMICENTREPOINT BLDG.LOT2995 RIZAL AVE", "c": 0.927, "x0": 79.2, "x1": 281.8, "y0": 13.5, "y1": 23.5}, {"t": "COR.MAGSAYSAY DRIVE,EAST TAPINAC", "c": 0.915, "x0": 96.0, "x1": 264.5, "y0": 26.5, "y1": 34.8}]}
+{"t": 260.0, "f": 6500, "toks": [{"t": "LOCATEDIAT:", "c": 0.92, "x0": 153.8, "x1": 209.0, "y0": 2.2, "y1": 10.0}, {"t": "2FRM CENTRE POINT BLDG.LOT2995 RIZALAVE", "c": 0.936, "x0": 79.2, "x1": 282.0, "y0": 13.8, "y1": 23.5}, {"t": "GOR.MAGSAYSAYDRIVE.EAST TAPINAG", "c": 0.902, "x0": 96.0, "x1": 265.0, "y0": 26.8, "y1": 34.8}]}
+{"t": 260.4, "f": 6510, "toks": [{"t": "LOCATEDIAT:", "c": 0.92, "x0": 153.8, "x1": 209.0, "y0": 2.2, "y1": 10.0}, {"t": "2FRM CENTRE POINT BLDG.LOT2995 RIZALAVE", "c": 0.936, "x0": 79.2, "x1": 282.0, "y0": 13.8, "y1": 23.5}, {"t": "COR.MAGSAYSAYDRIVE.EAST TAPINAG", "c": 0.902, "x0": 96.0, "x1": 265.0, "y0": 26.8, "y1": 34.8}]}
+{"t": 260.8, "f": 6520, "toks": [{"t": "LOCATEDIAT:", "c": 0.92, "x0": 153.8, "x1": 209.0, "y0": 2.2, "y1": 10.0}, {"t": "2FRM CENTRE POINT BLDG.LOT2995 RIZALAVE", "c": 0.936, "x0": 79.2, "x1": 282.0, "y0": 13.8, "y1": 23.5}, {"t": "COR.MAGSAYSAYDRIVE.EAST TAPINAG", "c": 0.902, "x0": 96.0, "x1": 265.0, "y0": 26.8, "y1": 34.8}]}
+{"t": 261.2, "f": 6530, "toks": [{"t": "LOCATEDIAT:", "c": 0.92, "x0": 153.8, "x1": 209.0, "y0": 2.2, "y1": 10.0}, {"t": "2FRM CENTRE POINT BLDG.LOT2995 RIZALAVE", "c": 0.936, "x0": 79.2, "x1": 282.0, "y0": 13.8, "y1": 23.5}, {"t": "COR.MAGSAYSAYDRIVE.EAST TAPINAG", "c": 0.902, "x0": 96.0, "x1": 265.0, "y0": 26.8, "y1": 34.8}]}
+{"t": 261.6, "f": 6540, "toks": [{"t": "LOCATEDIAT:", "c": 0.92, "x0": 153.8, "x1": 209.0, "y0": 2.2, "y1": 10.0}, {"t": "2FRM CENTRE POINT BLDG.LOT2995 RIZALAVE", "c": 0.936, "x0": 79.2, "x1": 282.0, "y0": 13.8, "y1": 23.5}, {"t": "COR.MAGSAYSAYDRIVE.EAST TAPINAG", "c": 0.902, "x0": 96.0, "x1": 265.0, "y0": 26.8, "y1": 34.8}]}

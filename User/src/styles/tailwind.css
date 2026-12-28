@@ -1,6 +1,5 @@
 @import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap");
 @import "tailwindcss";
-@import "./site.css";
 
 @theme {
   --font-sans: "DM Sans", sans-serif;
@@ -8,3 +7,224 @@
   --color-spdmc-green: #22a12e;
   --color-spdmc-dark: #1b7a2e;
 }
+
+*::-webkit-scrollbar {
+  width: 3px;
+  height: 3px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  border: 0;
+  border-radius: 0;
+  background: #1b7a2e;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background: #22a12e;
+}
+
+*::-webkit-scrollbar-button {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  -webkit-appearance: none !important;
+}
+
+*::-webkit-scrollbar-button:vertical:decrement,
+*::-webkit-scrollbar-button:vertical:increment,
+*::-webkit-scrollbar-button:horizontal:decrement,
+*::-webkit-scrollbar-button:horizontal:increment {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  -webkit-appearance: none;
+}
+
+html::-webkit-scrollbar-button,
+body::-webkit-scrollbar-button,
+html::-webkit-scrollbar-button:single-button:vertical:decrement,
+html::-webkit-scrollbar-button:single-button:vertical:increment,
+html::-webkit-scrollbar-button:single-button:horizontal:decrement,
+html::-webkit-scrollbar-button:single-button:horizontal:increment {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  -webkit-appearance: none;
+}
+
+*::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  width: 3px;
+  height: 3px;
+}
+
+html::-webkit-scrollbar-thumb,
+body::-webkit-scrollbar-thumb {
+  border-radius: 0 !important;
+}
+
+html::-webkit-scrollbar-button:vertical:decrement,
+html::-webkit-scrollbar-button:vertical:increment,
+html::-webkit-scrollbar-button:horizontal:decrement,
+html::-webkit-scrollbar-button:horizontal:increment,
+body::-webkit-scrollbar-button:vertical:decrement,
+body::-webkit-scrollbar-button:vertical:increment,
+body::-webkit-scrollbar-button:horizontal:decrement,
+body::-webkit-scrollbar-button:horizontal:increment {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+  background: transparent !important;
+  -webkit-appearance: none;
+}
+
+@supports not selector(::-webkit-scrollbar) {
+  html,
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #1b7a2e transparent;
+  }
+}
+
+@keyframes floating-search-enter {
+  from {
+    opacity: 0;
+    transform: translateY(-12px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes service-category-slide-in {
+  from {
+    opacity: 0.72;
+    transform: translateX(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.service-category-slide-in {
+  animation: service-category-slide-in 420ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+.floating-search-enter {
+  animation: floating-search-enter 220ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+@keyframes floating-search-expand {
+  from {
+    opacity: 0;
+    transform: translateY(-6px) scaleX(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scaleX(1);
+  }
+}
+
+.floating-search-expand {
+  transform-origin: center;
+  animation: floating-search-expand 180ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+@keyframes image-disclaimer-drawer-enter {
+  from {
+    opacity: 0.75;
+    transform: translateY(100%);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes image-disclaimer-pop-enter {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.image-disclaimer-enter {
+  animation: image-disclaimer-drawer-enter 300ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+.image-disclaimer-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@keyframes image-disclaimer-drawer-exit {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(100%);
+  }
+}
+
+@keyframes image-disclaimer-pop-exit {
+  from {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(8px) scale(0.96);
+  }
+}
+
+.image-disclaimer-exit {
+  animation: image-disclaimer-drawer-exit 180ms cubic-bezier(0.4, 0, 1, 1) both;
+  pointer-events: none;
+}
+
+@media (min-width: 768px) {
+  .image-disclaimer-enter {
+    animation: image-disclaimer-pop-enter 240ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  }
+
+  .image-disclaimer-exit {
+    animation: image-disclaimer-pop-exit 180ms cubic-bezier(0.4, 0, 1, 1) both;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .floating-search-enter,
+  .floating-search-expand,
+  .service-category-slide-in,
+  .image-disclaimer-enter,
+  .image-disclaimer-exit {
+    animation: none;
+  }
+}
+

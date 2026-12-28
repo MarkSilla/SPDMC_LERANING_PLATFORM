@@ -7,6 +7,7 @@ import VideoLibraryPage from "./pages/videos/VideoLibraryPage";
 import VideoPage from "./pages/videos/VideoPage";
 import VideoPreviewHost from "./components/videos/VideoPreviewHost";
 import AboutPage from "./pages/AboutPage";
+import ServicesPage from "./pages/ServicesPage";
 import ContactPage from "./pages/ContactPage";
 import HealthAwarenessPage from "./pages/HealthAwarenessPage";
 import ClinicHighlightsPage from "./pages/ClinicHighlightsPage";
@@ -29,14 +30,16 @@ function AppRoutes() {
       ".home-page > .visit",
       ".home-page .video-card",
       ".awareness-home-section .awareness-card",
-      ".clinic-highlights-home-section .awareness-card",
       ".video-library-page .video-card",
       ".awareness-page .awareness-card",
-      ".about-page > img",
-      ".about-page > div",
+      ".about-page > section",
+      ".about-page .about-timeline-entry",
       ".clinic-programs .program-heading",
       ".clinic-programs .concerns-panel",
       ".clinic-programs .service-card",
+      ".services-page > .services-hero",
+      ".services-page > .services-catalog",
+      ".services-page > .services-contact",
       ".contact-page > .contact-hero",
       ".contact-page > .contact-map-section",
       ".contact-page > .contact-details-grid",
@@ -44,13 +47,21 @@ function AppRoutes() {
     const reduceMotion = window.matchMedia(
       "(prefers-reduced-motion: reduce)",
     ).matches;
+    const reveal = (element) => {
+      element.classList.remove("opacity-0", "translate-y-2");
+      element.classList.add(
+        "is-scroll-visible",
+        "opacity-100",
+        "translate-y-0",
+      );
+    };
     const observer = reduceMotion
       ? null
       : new IntersectionObserver(
           (entries) => {
             entries.forEach((entry) => {
               if (!entry.isIntersecting) return;
-              entry.target.classList.add("is-scroll-visible");
+              reveal(entry.target);
               observer.unobserve(entry.target);
             });
           },
@@ -67,10 +78,20 @@ function AppRoutes() {
 
       if (!alreadyPrepared) {
         element.dataset.scrollReveal = "true";
-        element.classList.add("scroll-reveal-ready");
+        element.classList.add(
+          "scroll-reveal-ready",
+          "opacity-0",
+          "translate-y-2",
+          "transition-all",
+          "duration-500",
+          "ease-out",
+          "motion-reduce:opacity-100",
+          "motion-reduce:translate-y-0",
+          "motion-reduce:transition-none",
+        );
       }
       if (reduceMotion) {
-        element.classList.add("is-scroll-visible");
+        reveal(element);
       } else if (
         element.getBoundingClientRect().top < window.innerHeight * 0.92
       ) {
@@ -78,7 +99,9 @@ function AppRoutes() {
         // also gets the same gentle rise-in as sections revealed on scroll.
         requestAnimationFrame(() => {
           requestAnimationFrame(() => {
-            if (element.isConnected) element.classList.add("is-scroll-visible");
+            if (element.isConnected) {
+              reveal(element);
+            }
           });
         });
       } else {
@@ -122,6 +145,7 @@ function AppRoutes() {
           <Route path="/clinic-highlights" element={<ClinicHighlightsPage />} />
           <Route path="/video/:id" element={<VideoPage />} />
           <Route path="/about" element={<AboutPage />} />
+          <Route path="/services" element={<ServicesPage />} />
           <Route path="/contact" element={<ContactPage />} />
           <Route path="/admin/login" element={<AdminLoginPage />} />
           <Route path="/admin" element={<AdminDashboardPage />} />

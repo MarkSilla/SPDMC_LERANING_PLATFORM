@@ -1,0 +1,163 @@
+﻿== story-2: 382 samples
+[  0.00-  1.40] n= 1 v= 1 c=0.91 | WT
+[  1.60-  2.60] n= 1 v= 1 c=0.95 | CREATININE NA NAG
+[  2.80-  3.00] n= 1 v= 1 c=0.90 | WINORMAL NA PO
+[  3.20-  4.60] n= 1 v= 1 c=0.83 | J
+[  5.20-  5.80] n= 1 v= 1 c=0.68 | W-TI U
+[  6.00-  6.20] n= 1 v= 1 c=0.95 | WTHELLO PO GOOD
+[  6.40-  7.00] n= 2 v= 1 c=0.95 | AFTERNOON PO
+[  7.20-  8.20] n= 3 v= 2 c=0.93 | KUMUSTA PO SILA
+[  8.40-  8.60] n= 1 v= 1 c=0.82 | WI ANO PO
+[  8.80-  9.80] n= 3 v= 2 c=0.93 | PANGALAN NILA
+[ 10.00- 11.80] n= 4 v= 1 c=0.85 | PO SI NORBY
+[ 12.00- 12.60] n= 1 v= 1 c=0.88 | KALIGID ISANG AH
+[ 12.80- 13.00] n= 1 v= 1 c=0.66 | JD
+[ 13.20- 14.60] n= 4 v= 1 c=0.94 | RETIRED NA
+[ 14.80- 16.20] n= 1 v= 1 c=0.84 | ZHMM
+[ 16.40- 18.20] n= 2 v= 1 c=0.97 | DOCTOR
+[ 18.40- 19.00] n= 1 v= 1 c=0.79 | 7
+[ 19.20- 19.80] n= 2 v= 2 c=0.76 | mom AH LAST YEAR
+[ 20.00- 20.60] n= 2 v= 2 c=0.93 | PARA SA CONCERN
+[ 20.80- 21.40] n= 2 v= 2 c=0.82 | Dubli KO NG ANO
+[ 21.60- 22.20] n= 1 v= 1 c=0.69 | Duhli
+[ 22.40- 22.60] n= 1 v= 1 c=0.51 | Dlblil
+[ 22.80- 23.40] n= 1 v= 1 c=0.96 | KO YUNG FATTY
+[ 23.60- 24.20] n= 2 v= 1 c=0.92 | AT TSAKA YUNG
+[ 24.40- 24.60] n= 1 v= 1 c=0.95 | CREATININE KO NA
+[ 24.80- 25.00] n= 1 v= 1 c=0.99 | NA
+[ 25.20- 25.80] n= 2 v= 2 c=0.78 | DilnLi NA
+[ 26.00- 26.20] n= 1 v= 1 c=0.94 | NAG1TO
+[ 26.40- 26.60] n= 1 v= 1 c=0.91 | 8 NA SIYA
+[ 26.80- 27.80] n= 2 v= 2 c=0.88 | WMATAAS NA HMM
+[ 28.00- 28.60] n= 1 v= 1 c=0.92 | J
+[ 28.80- 29.00] n= 1 v= 1 c=0.89 | ISO NUNG BINIGAY
+[ 29.20- 29.40] n= 1 v= 1 c=0.97 | NI DOKTOR SA
+[ 29.60- 29.80] n= 1 v= 1 c=0.94 | AKIN
+[ 30.00- 32.20] n= 3 v= 2 c=0.94 | YUNG MGA GAMOT
+[ 32.40- 33.00] n= 1 v= 1 c=0.96 | HERBAL NA ININOM
+[ 33.20- 33.40] n= 1 v= 1 c=0.75 | ZKo
+[ 33.60- 33.80] n= 1 v= 1 c=0.91 | J
+[ 34.00- 34.20] n= 1 v= 1 c=0.98 | MGA
+[ 34.40- 34.60] n= 1 v= 1 c=0.82 | N MA JAN MGA
+[ 34.80- 35.40] n= 1 v= 1 c=0.95 | W FEB
+[ 35.60- 37.40] n= 2 v= 1 c=0.87 | MGA MARCH NAG
+[ 37.60- 38.60] n= 1 v= 1 c=0.95 | NAG
+[ 38.80- 39.00] n= 1 v= 1 c=0.90 | WINORMAL NA PO
+[ 39.20- 39.80] n= 1 v= 1 c=0.58 | WM
+[ 40.00- 41.40] n= 1 v= 1 c=0.94 | YUNG PO SA
+[ 41.60- 43.00] n= 2 v= 1 c=0.95 | NIYO PINA
+[ 43.20- 43.40] n= 1 v= 1 c=0.96 | SABAY PO SILA
+[ 43.60- 43.80] n= 1 v= 1 c=0.50 | BVY
+[ 44.00- 45.40] n= 4 v= 1 c=0.94 | EH NA NA
+[ 45.60- 48.60] n= 6 v= 5 c=0.97 | ANO NUNG
+[ 48.80- 49.00] n= 1 v= 1 c=0.94 | NAGULAT NGA YUNG
+[ 49.20- 50.20] n= 1 v= 1 c=0.98 | DOKTOR EH
+[ 50.40- 51.00] n= 1 v= 1 c=0.91 | NGANO NG
+[ 51.20- 51.80] n= 1 v= 1 c=0.52 | M
+[ 52.00- 52.20] n= 1 v= 1 c=0.97 | DELIVER MO AH
+[ 52.40- 53.40] n= 2 v= 1 c=0.96 | SUMUNOD KA KASI
+[ 53.60- 53.80] n= 1 v= 1 c=0.91 | YUNG MGA J
+[ 54.00- 55.00] n= 2 v= 2 c=0.94 | SUMUSUNOD
+[ 55.20- 55.80] n= 1 v= 1 c=0.91 | MAY NAKUHA NA
+[ 56.00- 56.60] n= 1 v= 1 c=0.97 | TAPOS AH YUNG
+[ 56.80- 57.80] n= 3 v= 1 c=0.94 | DOC NA DIET
+[ 58.00- 58.20] n= 1 v= 1 c=0.77 | WM
+[ 58.40- 58.60] n= 1 v= 1 c=0.91 | WSINUNOD KO TLGA
+[ 58.80- 59.00] n= 1 v= 1 c=1.00 | YUN
+[ 59.20- 59.80] n= 2 v= 2 c=0.58 | WT NAA
+[ 60.00- 61.00] n= 3 v= 1 c=0.92 | TAPOS AH
+[ 61.20- 62.20] n= 1 v= 1 c=0.53 | WT
+[ 62.40- 63.00] n= 2 v= 2 c=0.88 | Y NA WALA YUNG
+[ 63.20- 65.00] n= 4 v= 3 c=0.90 | KO NUNG HA
+[ 65.20- 65.80] n= 2 v= 1 c=0.95 | CREATININE
+[ 66.00- 66.20] n= 1 v= 1 c=0.72 | 3 EVERYTIME NA
+[ 66.40- 67.00] n= 2 v= 2 c=0.97 | MAKAKITA AKO NG
+[ 67.20- 68.60] n= 4 v= 3 c=0.98 | VIDEO NA
+[ 68.80- 70.60] n= 5 v= 4 c=0.90 | UPARA AKONG
+[ 70.80- 71.00] n= 1 v= 1 c=0.68 | UU Σ╕Ç
+[ 71.20- 71.80] n= 1 v= 1 c=0.51 | 3
+[ 72.00- 72.60] n= 2 v= 2 c=0.90 | STALAGA ANG
+[ 72.80- 73.80] n= 3 v= 3 c=0.71 | UCU PKAYA NAGPA
+[ 74.00- 75.00] n= 3 v= 3 c=0.85 | C AKO SA DOKTOR
+[ 75.20- 75.80] n= 1 v= 1 c=0.60 | w
+[ 76.00- 76.60] n= 1 v= 1 c=0.95 | GINAMIT NI LORD
+[ 76.80- 77.80] n= 3 v= 2 c=0.95 | NA NA
+[ 78.00- 78.60] n= 2 v= 2 c=0.90 | 500 MAKATULONG NA NA
+[ 78.80- 79.40] n= 2 v= 1 c=0.89 | SA MGA PASYENTE
+[ 79.60- 79.80] n= 1 v= 1 c=0.85 | 3 NA
+[ 80.00- 81.00] n= 3 v= 3 c=0.82 | 33 KAGAYA KO 00
+[ 81.20- 81.40] n= 1 v= 1 c=0.94 | SA NGAYON ANG
+[ 81.60- 82.20] n= 1 v= 1 c=0.61 | UU
+[ 82.40- 82.60] n= 1 v= 1 c=0.96 | NAMAN
+[ 82.80- 84.60] n= 5 v= 4 c=0.95 | INA PROSTATE
+[ 84.80- 85.80] n= 2 v= 2 c=0.82 | PO SiYA AHL
+[ 86.00- 87.00] n= 1 v= 1 c=0.93 | TOKAY OPO AH
+[ 87.20- 87.40] n= 1 v= 1 c=0.98 | KAMI
+[ 87.60- 87.80] n= 1 v= 1 c=0.94 | WNATUTUWA PO KAMI
+[ 88.00- 88.20] n= 1 v= 1 c=0.97 | ATAH
+[ 88.40- 88.60] n= 1 v= 1 c=0.84 | UUHANG BILIS NG
+[ 88.80- 89.00] n= 1 v= 1 c=0.98 | NINYO
+[ 89.20- 91.40] n= 3 v= 2 c=0.95 | XNAGING RESPONSE
+[ 92.00- 92.20] n= 1 v= 1 c=0.86 | T
+[ 92.40- 93.40] n= 3 v= 2 c=0.97 | NAKIKITA NAMIN
+[ 93.60- 95.00] n= 4 v= 1 c=0.98 | MA SUMUSUNOD
+[ 95.20- 95.80] n= 2 v= 2 c=0.93 | UUYUNG PASYENTE SA
+[ 96.00- 97.00] n= 3 v= 2 c=0.98 | DIETNILA
+[ 97.20- 97.80] n= 2 v= 2 c=0.77 | Hepe SA MGAININOM
+[ 98.00- 99.40] n= 4 v= 2 c=0.94 | UNILA MAKAKAKUHA
+[ 99.60- 99.80] n= 1 v= 1 c=0.79 | UWH NG MABILIS
+[100.00-100.20] n= 1 v= 1 c=0.77 | UWHISA PO KAYO
+[100.40-101.40] n= 3 v= 3 c=0.91 | UUSAIPINAKAMABILIS
+[101.60-101.80] n= 1 v= 1 c=0.96 | RESULT
+[102.00-103.00] n= 1 v= 1 c=0.55 | JJσ¢¢
+[103.20-103.80] n= 2 v= 2 c=0.89 | DHINDI PA GANUN
+[104.00-104.20] n= 1 v= 1 c=0.79 | Uepu KALALAYUNG
+[104.40-105.80] n= 1 v= 1 c=0.98 | KIDNEY
+[107.60-109.00] n= 1 v= 1 c=0.94 | PO MASASABI
+[109.60-110.20] n= 2 v= 1 c=0.96 | MAGKAKAPROBLEMA- SA LIVER
+[110.40-111.80] n= 1 v= 1 c=0.96 | SA LIVER
+[113.20-114.20] n= 3 v= 2 c=0.99 | UNA
+[114.40-114.60] n= 1 v= 1 c=0.97 | TAYO PO
+[114.80-115.00] n= 1 v= 1 c=0.92 | SA DIYOS
+[115.20-116.60] n= 3 v= 2 c=0.99 | MANALANGIN
+[116.80-117.00] n= 1 v= 1 c=0.68 | JV
+[117.20-118.60] n= 2 v= 1 c=0.97 | ATAH
+[118.80-119.40] n= 2 v= 2 c=0.90 | DUMAGANDA PO
+[119.60-119.80] n= 1 v= 1 c=0.90 | PUYUNG PUMUNTA
+[120.00-120.60] n= 2 v= 1 c=0.99 | TAYO
+[120.80-121.00] n= 1 v= 1 c=0.80 | ODUYUNG PUMUNTA
+[121.20-121.40] n= 1 v= 1 c=0.89 | -KAY
+[121.60-122.20] n= 2 v= 1 c=0.99 | DOKTOR
+[122.40-124.20] n= 2 v= 1 c=0.91 | 'NA NATURAL
+[124.80-125.00] n= 1 v= 1 c=0.92 | J05 ALTERNATE
+[125.20-125.80] n= 2 v= 2 c=0.79 | KY DOON SA HINDI
+[126.00-126.20] n= 1 v= 1 c=0.77 | Kepu LANG YUNG MGA
+[126.40-126.60] n= 1 v= 1 c=0.91 | KSYNT HETICMEDICINE
+[126.80-127.40] n= 2 v= 1 c=0.99 | NA
+[127.60-128.60] n= 1 v= 1 c=0.95 | ININOM NATIN
+[128.80-129.40] n= 2 v= 2 c=0.94 | DAHIL MINSAN MAS
+[129.60-129.80] n= 1 v= 1 c=0.71 | OepLuo MLALOYPA
+[130.00-130.20] n= 1 v= 1 c=0.94 | NAKAKASAMA LALO/PA
+[130.40-130.60] n= 1 v= 1 c=0.99 | TLALOPA
+[130.80-131.80] n= 2 v= 2 c=0.93 | MAY MGA DELATA
+[132.00-132.20] n= 1 v= 1 c=0.98 | MGA
+[132.40-133.80] n= 1 v= 1 c=0.90 | SINTOMAS
+[134.00-135.00] n= 1 v= 1 c=0.91 | MGA GANUN SO
+[135.20-135.40] n= 1 v= 1 c=0.71 | 50
+[135.60-135.80] n= 1 v= 1 c=0.62 | Snr
+[136.00-137.00] n= 3 v= 3 c=0.86 | 50 DUN SA NAKAPUNTA
+[137.20-137.40] n= 1 v= 1 c=0.98 | AKO KAY DOKTOR
+[137.60-139.80] n= 5 v= 1 c=0.98 | DAHIL MALAKING
+[140.00-140.20] n= 1 v= 1 c=0.96 | NA GINAMIT NI
+[140.40-140.60] n= 1 v= 1 c=0.83 | SLORD
+[140.80-141.40] n= 2 v= 1 c=0.96 | PARA MAAYOS
+[141.60-142.20] n= 2 v= 2 c=0.95 | KMGA KONDISYON NG
+[142.40-143.40] n= 3 v= 1 c=0.98 | CONCERN
+[143.60-144.60] n= 1 v= 1 c=0.96 | AKING MGA
+[144.80-145.40] n= 2 v= 1 c=0.96 | PAGPALAIN KA YO
+[145.60-145.80] n= 1 v= 1 c=0.98 | PANGINOON
+[146.00-147.40] n= 1 v= 1 c=0.61 | CH
+[147.60-148.20] n= 2 v= 2 c=0.78 | Yepu GOD BLESS PO
+[148.40-149.40] n= 3 v= 3 c=0.94 | USALAMAT PO DOC
+[149.60-152.60] n= 8 v= 1 c=0.96 | COR. MAGSAYSAY DRIVE, EAST TAPINAC,
+phrases: 161

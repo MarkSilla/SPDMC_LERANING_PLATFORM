@@ -1,0 +1,2265 @@
+[
+ {
+  "i": 0,
+  "start": 0.2,
+  "end": 2.4,
+  "n": 11,
+  "nvar": 1,
+  "text": "Kung sira Ang kidney gawan ng paraan",
+  "conf": 0.98,
+  "variants": [
+   [
+    "kungsiraangkidneygawanngparaan",
+    11
+   ]
+  ]
+ },
+ {
+  "i": 1,
+  "start": 2.4,
+  "end": 3.2,
+  "n": 4,
+  "nvar": 1,
+  "text": "no opo",
+  "conf": 0.96,
+  "variants": [
+   [
+    "noopo",
+    4
+   ]
+  ]
+ },
+ {
+  "i": 2,
+  "start": 3.2,
+  "end": 4.4,
+  "n": 6,
+  "nvar": 1,
+  "text": "kumbaga Kung sira Ang Pinto",
+  "conf": 0.99,
+  "variants": [
+   [
+    "kumbagakungsiraangpinto",
+    6
+   ]
+  ]
+ },
+ {
+  "i": 3,
+  "start": 4.4,
+  "end": 6.2,
+  "n": 6,
+  "nvar": 1,
+  "text": "buksan Ang bintana",
+  "conf": 0.99,
+  "variants": [
+   [
+    "buksanangbintana",
+    6
+   ]
+  ]
+ },
+ {
+  "i": 4,
+  "start": 6.2,
+  "end": 6.8,
+  "n": 3,
+  "nvar": 1,
+  "text": "magandang umaga magandang umaga",
+  "conf": 0.97,
+  "variants": [
+   [
+    "magandangumagamagandangumaga",
+    3
+   ]
+  ]
+ },
+ {
+  "i": 5,
+  "start": 6.8,
+  "end": 7.0,
+  "n": 1,
+  "nvar": 1,
+  "text": "ebewn 6uepue6ew e6ewn 6uepue6e",
+  "conf": 0.76,
+  "variants": [
+   [
+    "ebewn6uepue6ewe6ewn6uepue6e",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 6,
+  "start": 7.0,
+  "end": 7.8,
+  "n": 4,
+  "nvar": 1,
+  "text": "magandang umaga magandang umaga",
+  "conf": 0.98,
+  "variants": [
+   [
+    "magandangumagamagandangumaga",
+    4
+   ]
+  ]
+ },
+ {
+  "i": 7,
+  "start": 7.8,
+  "end": 10.6,
+  "n": 14,
+  "nvar": 5,
+  "text": "dok sabihin mo nga SA audience Kung anong",
+  "conf": 0.96,
+  "variants": [
+   [
+    "doksabihinmongasaaudiencekunganong",
+    9
+   ],
+   [
+    "doksabihinmongasaaudiancekung ganong",
+    2
+   ],
+   [
+    "doksabihinmongasaaudiencekung ganong",
+    1
+   ],
+   [
+    "doksabihinmongasaaudiancekunganong",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 8,
+  "start": 10.6,
+  "end": 14.2,
+  "n": 18,
+  "nvar": 1,
+  "text": "anong sakit mo at gaano katagal na Yung",
+  "conf": 0.96,
+  "variants": [
+   [
+    "anongsakitmoatgaanokatagalnayung",
+    18
+   ]
+  ]
+ },
+ {
+  "i": 9,
+  "start": 14.2,
+  "end": 16.2,
+  "n": 10,
+  "nvar": 1,
+  "text": "pala Po si Donald oligario",
+  "conf": 0.96,
+  "variants": [
+   [
+    "palaposidonaldoligario",
+    10
+   ]
+  ]
+ },
+ {
+  "i": 10,
+  "start": 16.2,
+  "end": 20.2,
+  "n": 19,
+  "nvar": 2,
+  "text": "42 years old problema K0 ahmm",
+  "conf": 0.91,
+  "variants": [
+   [
+    "42yearsoldproblemak0ahmm",
+    17
+   ],
+   [
+    "42yearsoidproblemak0ahmm",
+    2
+   ]
+  ]
+ },
+ {
+  "i": 11,
+  "start": 20.2,
+  "end": 22.2,
+  "n": 7,
+  "nvar": 2,
+  "text": "SA kidnoy mm mm",
+  "conf": 0.98,
+  "variants": [
+   [
+    "sakidnoymmmm",
+    4
+   ],
+   [
+    "sakidneymmmm",
+    3
+   ]
+  ]
+ },
+ {
+  "i": 12,
+  "start": 22.2,
+  "end": 25.2,
+  "n": 15,
+  "nvar": 2,
+  "text": "ah tatlong taon ako nagda dialysis okay",
+  "conf": 0.96,
+  "variants": [
+   [
+    "ahtatlongtaonakonagdadialysisokay",
+    10
+   ],
+   [
+    "ahtationgtaonakonagdadialysisokay",
+    5
+   ]
+  ]
+ },
+ {
+  "i": 13,
+  "start": 25.2,
+  "end": 28.0,
+  "n": 11,
+  "nvar": 2,
+  "text": "so ano daw Ang dahilan ng nasira Yung kidney mo",
+  "conf": 0.96,
+  "variants": [
+   [
+    "soanodawangdahilanngnasirayungkidneymo",
+    9
+   ],
+   [
+    "soanodawangdahilanngnasirayungkidney fmo",
+    2
+   ]
+  ]
+ },
+ {
+  "i": 14,
+  "start": 28.4,
+  "end": 32.0,
+  "n": 18,
+  "nvar": 1,
+  "text": "ah sabi Po nila Doon SA akin",
+  "conf": 0.95,
+  "variants": [
+   [
+    "ahsabiponiladoonsaakin",
+    18
+   ]
+  ]
+ },
+ {
+  "i": 15,
+  "start": 32.0,
+  "end": 34.8,
+  "n": 13,
+  "nvar": 2,
+  "text": "SA ibang bansa SA Germany",
+  "conf": 0.94,
+  "variants": [
+   [
+    "saibangbansasagermany",
+    11
+   ],
+   [
+    "saibangbansasagormany",
+    2
+   ]
+  ]
+ },
+ {
+  "i": 16,
+  "start": 34.8,
+  "end": 39.0,
+  "n": 21,
+  "nvar": 2,
+  "text": "Malit Po Yung kidney KO di Po nagpafunction ng",
+  "conf": 0.91,
+  "variants": [
+   [
+    "malitpoyungkidneykodiponagpafunctionng",
+    13
+   ],
+   [
+    "maliitpoyungkidneykodiponagpafunctionng",
+    8
+   ]
+  ]
+ },
+ {
+  "i": 17,
+  "start": 39.0,
+  "end": 43.0,
+  "n": 17,
+  "nvar": 1,
+  "text": "so parang inborn opo tapos ahin",
+  "conf": 0.98,
+  "variants": [
+   [
+    "soparanginbornopotaposahin",
+    17
+   ]
+  ]
+ },
+ {
+  "i": 18,
+  "start": 43.0,
+  "end": 43.6,
+  "n": 1,
+  "nvar": 1,
+  "text": "UC:",
+  "conf": 0.53,
+  "variants": [
+   [
+    "uc",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 19,
+  "start": 43.6,
+  "end": 46.2,
+  "n": 13,
+  "nvar": 2,
+  "text": "dalawang beses Po nila akong Im biopsy taga",
+  "conf": 0.96,
+  "variants": [
+   [
+    "dalawangbesesponilaakongimbiopsytaga",
+    12
+   ],
+   [
+    "dalawangbesesponilaakonglmbiopsytaga",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 20,
+  "start": 46.2,
+  "end": 49.6,
+  "n": 17,
+  "nvar": 2,
+  "text": "saan ka bale taga dito Poako SA Castillejos",
+  "conf": 0.94,
+  "variants": [
+   [
+    "saankabaletagaditopoakosacastillejos",
+    14
+   ],
+   [
+    "saankabaletagaditopoakosacastillcjos",
+    3
+   ]
+  ]
+ },
+ {
+  "i": 21,
+  "start": 49.6,
+  "end": 50.6,
+  "n": 5,
+  "nvar": 1,
+  "text": "castillejos eh",
+  "conf": 0.98,
+  "variants": [
+   [
+    "castillejoseh",
+    5
+   ]
+  ]
+ },
+ {
+  "i": 22,
+  "start": 50.6,
+  "end": 52.0,
+  "n": 7,
+  "nvar": 2,
+  "text": "Zambales Po",
+  "conf": 0.96,
+  "variants": [
+   [
+    "zambalespo",
+    6
+   ],
+   [
+    "zambalospo",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 23,
+  "start": 52.0,
+  "end": 53.6,
+  "n": 8,
+  "nvar": 1,
+  "text": "okay so",
+  "conf": 0.99,
+  "variants": [
+   [
+    "okayso",
+    8
+   ]
+  ]
+ },
+ {
+  "i": 24,
+  "start": 53.6,
+  "end": 55.0,
+  "n": 7,
+  "nvar": 2,
+  "text": "eh bale ilang beses kang nag da",
+  "conf": 0.95,
+  "variants": [
+   [
+    "ehbaleilangbeseskangnagda",
+    5
+   ],
+   [
+    "chbaleilangbeseskangnagda",
+    2
+   ]
+  ]
+ },
+ {
+  "i": 25,
+  "start": 55.0,
+  "end": 57.0,
+  "n": 10,
+  "nvar": 1,
+  "text": "dialysis simula nung three years",
+  "conf": 0.97,
+  "variants": [
+   [
+    "dialysissimulanungthreeyears",
+    10
+   ]
+  ]
+ },
+ {
+  "i": 26,
+  "start": 57.0,
+  "end": 59.4,
+  "n": 12,
+  "nvar": 4,
+  "text": "tatlong beses Po daw three times a week opo oo",
+  "conf": 0.94,
+  "variants": [
+   [
+    "tatlongbesespodawthreetimesaweekopooo",
+    6
+   ],
+   [
+    "tatlongbesospodawthreetimesaweekopooo",
+    4
+   ],
+   [
+    "tationgbesaspodawthreetimesaweekopooo",
+    1
+   ],
+   [
+    "tationgbesospodawthreetimesaweekopooo",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 27,
+  "start": 59.4,
+  "end": 59.6,
+  "n": 1,
+  "nvar": 1,
+  "text": "W",
+  "conf": 0.53,
+  "variants": [
+   [
+    "w",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 28,
+  "start": 59.6,
+  "end": 61.8,
+  "n": 7,
+  "nvar": 1,
+  "text": "tapos nagtuturo ka Rin ng pampataas ng pula ng",
+  "conf": 0.96,
+  "variants": [
+   [
+    "taposnagtuturokarinngpampataasngpulang",
+    7
+   ]
+  ]
+ },
+ {
+  "i": 29,
+  "start": 62.0,
+  "end": 63.4,
+  "n": 4,
+  "nvar": 1,
+  "text": "ano opo ahhh",
+  "conf": 0.99,
+  "variants": [
+   [
+    "anoopoahhh",
+    4
+   ]
+  ]
+ },
+ {
+  "i": 30,
+  "start": 63.6,
+  "end": 65.8,
+  "n": 6,
+  "nvar": 2,
+  "text": "pang hemoglobin nasalinan ka na BA ng dugo",
+  "conf": 0.96,
+  "variants": [
+   [
+    "panghemoglobinnasalinankanabangdugo",
+    5
+   ],
+   [
+    "panghomoglobinnasalinankanabangdugo",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 31,
+  "start": 66.0,
+  "end": 67.4,
+  "n": 4,
+  "nvar": 1,
+  "text": "opo nung first time first time Po",
+  "conf": 0.95,
+  "variants": [
+   [
+    "oponungfirsttimefirsttimepo",
+    4
+   ]
+  ]
+ },
+ {
+  "i": 32,
+  "start": 67.6,
+  "end": 69.0,
+  "n": 4,
+  "nvar": 1,
+  "text": "okay okay",
+  "conf": 0.99,
+  "variants": [
+   [
+    "okayokay",
+    4
+   ]
+  ]
+ },
+ {
+  "i": 33,
+  "start": 69.2,
+  "end": 69.8,
+  "n": 2,
+  "nvar": 1,
+  "text": "so ah",
+  "conf": 0.96,
+  "variants": [
+   [
+    "soah",
+    2
+   ]
+  ]
+ },
+ {
+  "i": 34,
+  "start": 70.0,
+  "end": 71.8,
+  "n": 5,
+  "nvar": 1,
+  "text": "kailan ka napunta Kay dito SA Amin eh",
+  "conf": 0.94,
+  "variants": [
+   [
+    "kailankanapuntakayditosaamineh",
+    5
+   ]
+  ]
+ },
+ {
+  "i": 35,
+  "start": 72.0,
+  "end": 75.4,
+  "n": 9,
+  "nvar": 2,
+  "text": "SA aming clinic September Po",
+  "conf": 0.98,
+  "variants": [
+   [
+    "saamingclinicseptemberpo",
+    6
+   ],
+   [
+    "atayunseptemberopo",
+    3
+   ]
+  ]
+ },
+ {
+  "i": 36,
+  "start": 75.6,
+  "end": 76.2,
+  "n": 2,
+  "nvar": 1,
+  "text": "oo anong",
+  "conf": 0.95,
+  "variants": [
+   [
+    "ooanong",
+    2
+   ]
+  ]
+ },
+ {
+  "i": 37,
+  "start": 76.4,
+  "end": 77.8,
+  "n": 4,
+  "nvar": 1,
+  "text": "sabi KO sA iyo ah",
+  "conf": 0.91,
+  "variants": [
+   [
+    "sabikosaiyoah",
+    4
+   ]
+  ]
+ },
+ {
+  "i": 38,
+  "start": 78.0,
+  "end": 80.2,
+  "n": 3,
+  "nvar": 1,
+  "text": "sabimo Po DoC ah",
+  "conf": 0.95,
+  "variants": [
+   [
+    "sabimopodocah",
+    3
+   ]
+  ]
+ },
+ {
+  "i": 39,
+  "start": 80.8,
+  "end": 81.8,
+  "n": 3,
+  "nvar": 2,
+  "text": "detox ah",
+  "conf": 0.94,
+  "variants": [
+   [
+    "detoxah",
+    2
+   ],
+   [
+    "m detoxah",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 40,
+  "start": 82.0,
+  "end": 83.4,
+  "n": 4,
+  "nvar": 1,
+  "text": "pagpapawis pagpapawis",
+  "conf": 0.99,
+  "variants": [
+   [
+    "pagpapawispagpapawis",
+    4
+   ]
+  ]
+ },
+ {
+  "i": 41,
+  "start": 83.6,
+  "end": 85.0,
+  "n": 4,
+  "nvar": 1,
+  "text": "hyperbaric chamber opo",
+  "conf": 0.97,
+  "variants": [
+   [
+    "hyperbaricchamberopo",
+    4
+   ]
+  ]
+ },
+ {
+  "i": 42,
+  "start": 85.2,
+  "end": 87.0,
+  "n": 5,
+  "nvar": 1,
+  "text": "nag papa acupuncture BA before opo ah",
+  "conf": 0.98,
+  "variants": [
+   [
+    "nagpapaacupuncturebabeforeopoah",
+    5
+   ]
+  ]
+ },
+ {
+  "i": 43,
+  "start": 87.2,
+  "end": 88.2,
+  "n": 3,
+  "nvar": 1,
+  "text": "okay SA inyo Po",
+  "conf": 0.96,
+  "variants": [
+   [
+    "okaysainyopo",
+    3
+   ]
+  ]
+ },
+ {
+  "i": 44,
+  "start": 88.4,
+  "end": 89.8,
+  "n": 4,
+  "nvar": 1,
+  "text": "okay kasi Yung programa natin dito",
+  "conf": 0.98,
+  "variants": [
+   [
+    "okaykasiyungprogramanatindito",
+    4
+   ]
+  ]
+ },
+ {
+  "i": 45,
+  "start": 90.0,
+  "end": 91.0,
+  "n": 3,
+  "nvar": 1,
+  "text": "tinutulungan natin Yung kidney",
+  "conf": 0.98,
+  "variants": [
+   [
+    "tinutulungannatinyungkidney",
+    3
+   ]
+  ]
+ },
+ {
+  "i": 46,
+  "start": 91.2,
+  "end": 94.6,
+  "n": 9,
+  "nvar": 1,
+  "text": "mong pwede pang mabuhayo magising",
+  "conf": 0.96,
+  "variants": [
+   [
+    "mongpwedepangmabuhayomagising",
+    9
+   ]
+  ]
+ },
+ {
+  "i": 47,
+  "start": 94.8,
+  "end": 95.8,
+  "n": 3,
+  "nvar": 1,
+  "text": "no opo at tsaka",
+  "conf": 0.98,
+  "variants": [
+   [
+    "noopoattsaka",
+    3
+   ]
+  ]
+ },
+ {
+  "i": 48,
+  "start": 96.0,
+  "end": 97.8,
+  "n": 5,
+  "nvar": 1,
+  "text": "dahil cleansing Ang natural healing",
+  "conf": 0.95,
+  "variants": [
+   [
+    "dahilcleansingangnaturalhealing",
+    5
+   ]
+  ]
+ },
+ {
+  "i": 49,
+  "start": 98.0,
+  "end": 99.8,
+  "n": 5,
+  "nvar": 1,
+  "text": "pinalalabas natin SA ibang paraan",
+  "conf": 0.97,
+  "variants": [
+   [
+    "pinalalabasnatinsaibangparaan",
+    5
+   ]
+  ]
+ },
+ {
+  "i": 50,
+  "start": 100.0,
+  "end": 102.2,
+  "n": 5,
+  "nvar": 2,
+  "text": "so anong nararamdaman mo during that time",
+  "conf": 0.98,
+  "variants": [
+   [
+    "soanongnararamdamanmoduringthattime",
+    4
+   ],
+   [
+    "soanong gnararamdamanmoduringthattime",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 51,
+  "start": 102.4,
+  "end": 103.8,
+  "n": 4,
+  "nvar": 1,
+  "text": "ah maganda naman Po no",
+  "conf": 0.98,
+  "variants": [
+   [
+    "ahmagandanamanpono",
+    4
+   ]
+  ]
+ },
+ {
+  "i": 52,
+  "start": 104.0,
+  "end": 104.6,
+  "n": 2,
+  "nvar": 2,
+  "text": "okay",
+  "conf": 1.0,
+  "variants": [
+   [
+    "okay",
+    1
+   ],
+   [
+    "m okay",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 53,
+  "start": 104.8,
+  "end": 111.4,
+  "n": 16,
+  "nvar": 2,
+  "text": "ano Yung pinakamalaking improvement na nakita",
+  "conf": 0.97,
+  "variants": [
+   [
+    "anoyungpinakamalakingimprovementnanakita",
+    15
+   ],
+   [
+    "anoyungpinakamalakingimprovementnanakita mosaginagawanatineh",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 54,
+  "start": 111.6,
+  "end": 113.4,
+  "n": 4,
+  "nvar": 1,
+  "text": "dati Po to Kung di Po ako pinapawisan",
+  "conf": 0.95,
+  "variants": [
+   [
+    "datipotokungdipoakopinapawisan",
+    4
+   ]
+  ]
+ },
+ {
+  "i": 55,
+  "start": 113.6,
+  "end": 114.2,
+  "n": 2,
+  "nvar": 1,
+  "text": "mmmm",
+  "conf": 1.0,
+  "variants": [
+   [
+    "mmmm",
+    2
+   ]
+  ]
+ },
+ {
+  "i": 56,
+  "start": 114.4,
+  "end": 118.6,
+  "n": 10,
+  "nvar": 1,
+  "text": "nung Po Yung sabi niyong mga herbal ninyong",
+  "conf": 0.97,
+  "variants": [
+   [
+    "nungpoyungsabiniyongmgaherbalninyong",
+    10
+   ]
+  ]
+ },
+ {
+  "i": 57,
+  "start": 118.8,
+  "end": 121.0,
+  "n": 5,
+  "nvar": 1,
+  "text": "papawis magpunas ng balat",
+  "conf": 0.99,
+  "variants": [
+   [
+    "papawismagpunasngbalat",
+    5
+   ]
+  ]
+ },
+ {
+  "i": 58,
+  "start": 121.2,
+  "end": 123.4,
+  "n": 6,
+  "nvar": 2,
+  "text": "tungkol SA creatinine mo ma'am kumusta ah",
+  "conf": 0.97,
+  "variants": [
+   [
+    "tungkolsacreatininemomaamkumustaah",
+    4
+   ],
+   [
+    "tungkolsacrcatininemomaamkumustaah",
+    2
+   ]
+  ]
+ },
+ {
+  "i": 59,
+  "start": 123.6,
+  "end": 124.6,
+  "n": 3,
+  "nvar": 1,
+  "text": "SA creatinine KO Po DoC",
+  "conf": 0.92,
+  "variants": [
+   [
+    "sacreatininekopodoc",
+    3
+   ]
+  ]
+ },
+ {
+  "i": 60,
+  "start": 124.8,
+  "end": 129.4,
+  "n": 12,
+  "nvar": 1,
+  "text": "Yung foot detox Yung dating 9 900",
+  "conf": 0.96,
+  "variants": [
+   [
+    "yungfootdetoxyungdating9900",
+    12
+   ]
+  ]
+ },
+ {
+  "i": 61,
+  "start": 129.6,
+  "end": 131.8,
+  "n": 6,
+  "nvar": 1,
+  "text": "900 naging 6 na lang Po eh",
+  "conf": 0.94,
+  "variants": [
+   [
+    "900naging6nalangpoeh",
+    6
+   ]
+  ]
+ },
+ {
+  "i": 62,
+  "start": 132.0,
+  "end": 133.0,
+  "n": 3,
+  "nvar": 1,
+  "text": "naging 600 0P0",
+  "conf": 0.92,
+  "variants": [
+   [
+    "naging6000p0",
+    3
+   ]
+  ]
+ },
+ {
+  "i": 63,
+  "start": 133.2,
+  "end": 134.6,
+  "n": 3,
+  "nvar": 1,
+  "text": "600 Yung una ah",
+  "conf": 0.98,
+  "variants": [
+   [
+    "600yungunaah",
+    3
+   ]
+  ]
+ },
+ {
+  "i": 64,
+  "start": 134.8,
+  "end": 136.6,
+  "n": 5,
+  "nvar": 1,
+  "text": "Yung unang treatment oh",
+  "conf": 0.99,
+  "variants": [
+   [
+    "yungunangtreatmentoh",
+    5
+   ]
+  ]
+ },
+ {
+  "i": 65,
+  "start": 136.8,
+  "end": 139.0,
+  "n": 6,
+  "nvar": 1,
+  "text": "oh Yung pinagawa niyo pong labor SA akin ah",
+  "conf": 0.96,
+  "variants": [
+   [
+    "ohyungpinagawaniyoponglaborsaakinah",
+    6
+   ]
+  ]
+ },
+ {
+  "i": 66,
+  "start": 139.2,
+  "end": 139.4,
+  "n": 1,
+  "nvar": 1,
+  "text": "oh oh",
+  "conf": 0.96,
+  "variants": [
+   [
+    "ohoh",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 67,
+  "start": 139.6,
+  "end": 140.6,
+  "n": 3,
+  "nvar": 1,
+  "text": "so Hindi na siguro",
+  "conf": 0.98,
+  "variants": [
+   [
+    "sohindinasiguro",
+    3
+   ]
+  ]
+ },
+ {
+  "i": 68,
+  "start": 140.8,
+  "end": 141.4,
+  "n": 2,
+  "nvar": 1,
+  "text": "masama Yun ah",
+  "conf": 0.94,
+  "variants": [
+   [
+    "masamayunah",
+    2
+   ]
+  ]
+ },
+ {
+  "i": 69,
+  "start": 141.6,
+  "end": 143.8,
+  "n": 5,
+  "nvar": 1,
+  "text": "from 900 to 600 no",
+  "conf": 0.99,
+  "variants": [
+   [
+    "from900to600no",
+    5
+   ]
+  ]
+ },
+ {
+  "i": 70,
+  "start": 144.0,
+  "end": 145.4,
+  "n": 4,
+  "nvar": 1,
+  "text": "ah naulit na BA Yung mga test mo nitong mga araw",
+  "conf": 0.96,
+  "variants": [
+   [
+    "ahnaulitnabayungmgatestmonitongmgaaraw",
+    4
+   ]
+  ]
+ },
+ {
+  "i": 71,
+  "start": 145.6,
+  "end": 146.2,
+  "n": 2,
+  "nvar": 2,
+  "text": "HindilPA Po DOCah",
+  "conf": 0.92,
+  "variants": [
+   [
+    "hindilpapodocah",
+    1
+   ],
+   [
+    "hindipapodocah",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 72,
+  "start": 146.4,
+  "end": 148.6,
+  "n": 5,
+  "nvar": 1,
+  "text": "Hindi PA siguro ulitin natin no",
+  "conf": 0.98,
+  "variants": [
+   [
+    "hindipasiguroulitinnatinno",
+    5
+   ]
+  ]
+ },
+ {
+  "i": 73,
+  "start": 148.8,
+  "end": 149.0,
+  "n": 1,
+  "nvar": 1,
+  "text": "Kasinung treatment na ginagawa opo ah",
+  "conf": 0.95,
+  "variants": [
+   [
+    "kasinung treatmentnaginagawaopoah",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 74,
+  "start": 149.2,
+  "end": 152.6,
+  "n": 8,
+  "nvar": 1,
+  "text": "Kasi nung time na Yun mas marami kang",
+  "conf": 0.97,
+  "variants": [
+   [
+    "kasinungtimenayunmasmaramikang",
+    8
+   ]
+  ]
+ },
+ {
+  "i": 75,
+  "start": 152.8,
+  "end": 155.4,
+  "n": 7,
+  "nvar": 1,
+  "text": "Yung sabi Ko sayo na iscrub mo Yung balat mo",
+  "conf": 0.94,
+  "variants": [
+   [
+    "yungsabikosayonaiscrubmoyungbalatmo",
+    7
+   ]
+  ]
+ },
+ {
+  "i": 76,
+  "start": 155.6,
+  "end": 158.6,
+  "n": 6,
+  "nvar": 1,
+  "text": "Yung sabi niyo pong ah",
+  "conf": 0.97,
+  "variants": [
+   [
+    "yungsabiniyopongah",
+    6
+   ]
+  ]
+ },
+ {
+  "i": 77,
+  "start": 158.8,
+  "end": 160.6,
+  "n": 4,
+  "nvar": 2,
+  "text": "Soob",
+  "conf": 0.99,
+  "variants": [
+   [
+    "soob",
+    2
+   ],
+   [
+    "ohsoob",
+    2
+   ]
+  ]
+ },
+ {
+  "i": 78,
+  "start": 160.8,
+  "end": 161.4,
+  "n": 2,
+  "nvar": 1,
+  "text": "Ang soob Po ay",
+  "conf": 0.99,
+  "variants": [
+   [
+    "angsoobpoay",
+    2
+   ]
+  ]
+ },
+ {
+  "i": 79,
+  "start": 161.6,
+  "end": 163.8,
+  "n": 6,
+  "nvar": 1,
+  "text": "steam bath opo Yun Po Yungah",
+  "conf": 0.98,
+  "variants": [
+   [
+    "steambathopoyunpoyungah",
+    6
+   ]
+  ]
+ },
+ {
+  "i": 80,
+  "start": 164.0,
+  "end": 165.4,
+  "n": 4,
+  "nvar": 1,
+  "text": "syempre kailangan mong papawisin",
+  "conf": 0.98,
+  "variants": [
+   [
+    "syemprekailanganmongpapawisin",
+    4
+   ]
+  ]
+ },
+ {
+  "i": 81,
+  "start": 165.6,
+  "end": 168.2,
+  "n": 7,
+  "nvar": 2,
+  "text": "Kung kailangan mong mag two timesa day na",
+  "conf": 0.96,
+  "variants": [
+   [
+    "kungkailanganmongmagtwotimesadayna",
+    6
+   ],
+   [
+    "kungkailanganmongmagtwotimesaday na",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 82,
+  "start": 168.4,
+  "end": 169.4,
+  "n": 3,
+  "nvar": 1,
+  "text": "di mas maganda no",
+  "conf": 0.96,
+  "variants": [
+   [
+    "dimasmagandano",
+    3
+   ]
+  ]
+ },
+ {
+  "i": 83,
+  "start": 169.6,
+  "end": 171.4,
+  "n": 5,
+  "nvar": 1,
+  "text": "at tsaka Po Yung gamot na binigay niyo Po SA akin",
+  "conf": 0.97,
+  "variants": [
+   [
+    "attsakapoyunggamotnabinigayniyoposaakin",
+    5
+   ]
+  ]
+ },
+ {
+  "i": 84,
+  "start": 171.6,
+  "end": 173.0,
+  "n": 2,
+  "nvar": 1,
+  "text": "mga gamot",
+  "conf": 0.99,
+  "variants": [
+   [
+    "mgagamot",
+    2
+   ]
+  ]
+ },
+ {
+  "i": 85,
+  "start": 173.2,
+  "end": 174.2,
+  "n": 3,
+  "nvar": 1,
+  "text": "Yung mga Hindi Po",
+  "conf": 1.0,
+  "variants": [
+   [
+    "yungmgahindipo",
+    3
+   ]
+  ]
+ },
+ {
+  "i": 86,
+  "start": 174.4,
+  "end": 175.4,
+  "n": 3,
+  "nvar": 2,
+  "text": "herbal Yung tabletas",
+  "conf": 0.99,
+  "variants": [
+   [
+    "herbalyungtabletas",
+    2
+   ],
+   [
+    "horbalyungtabletas",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 87,
+  "start": 175.6,
+  "end": 176.6,
+  "n": 3,
+  "nvar": 1,
+  "text": "Ang energy mo naman kumusta",
+  "conf": 0.97,
+  "variants": [
+   [
+    "angenergymonamankumusta",
+    3
+   ]
+  ]
+ },
+ {
+  "i": 88,
+  "start": 176.8,
+  "end": 177.0,
+  "n": 1,
+  "nvar": 1,
+  "text": "lantang guiayeh",
+  "conf": 0.95,
+  "variants": [
+   [
+    "lantangguiayeh",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 89,
+  "start": 177.2,
+  "end": 177.4,
+  "n": 1,
+  "nvar": 1,
+  "text": "kasi di BA pag nag dialysis ka naman parakang",
+  "conf": 0.94,
+  "variants": [
+   [
+    "kasidibapagnagdialysiskanamanparakang",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 90,
+  "start": 177.6,
+  "end": 177.8,
+  "n": 1,
+  "nvar": 1,
+  "text": "lantang guiay eh",
+  "conf": 0.92,
+  "variants": [
+   [
+    "lantangguiayeh",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 91,
+  "start": 178.0,
+  "end": 178.2,
+  "n": 1,
+  "nvar": 1,
+  "text": "kasi di BA pag nag dialysis ka naman parakang",
+  "conf": 0.94,
+  "variants": [
+   [
+    "kasidibapagnagdialysiskanamanparakang",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 92,
+  "start": 178.4,
+  "end": 179.4,
+  "n": 3,
+  "nvar": 1,
+  "text": "lantang guiayeh",
+  "conf": 0.95,
+  "variants": [
+   [
+    "lantangguiayeh",
+    3
+   ]
+  ]
+ },
+ {
+  "i": 93,
+  "start": 179.6,
+  "end": 179.8,
+  "n": 1,
+  "nvar": 1,
+  "text": "kasi di BA pag nag dialysis ka naman para kang",
+  "conf": 0.93,
+  "variants": [
+   [
+    "kasidibapagnagdialysiskanamanparakang",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 94,
+  "start": 180.0,
+  "end": 181.0,
+  "n": 3,
+  "nvar": 1,
+  "text": "kumusta na ngayon Hindi naman Po",
+  "conf": 0.99,
+  "variants": [
+   [
+    "kumustanangayonhindinamanpo",
+    3
+   ]
+  ]
+ },
+ {
+  "i": 95,
+  "start": 181.2,
+  "end": 181.4,
+  "n": 1,
+  "nvar": 1,
+  "text": "ako ganun ah",
+  "conf": 0.98,
+  "variants": [
+   [
+    "akoganunah",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 96,
+  "start": 181.6,
+  "end": 183.4,
+  "n": 4,
+  "nvar": 2,
+  "text": "Hindi kainaman ganun opo",
+  "conf": 0.98,
+  "variants": [
+   [
+    "hindikainamanganunopo",
+    3
+   ],
+   [
+    "hindikanamanganunopo",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 97,
+  "start": 183.6,
+  "end": 184.6,
+  "n": 3,
+  "nvar": 1,
+  "text": "so lumakas",
+  "conf": 0.94,
+  "variants": [
+   [
+    "solumakas",
+    3
+   ]
+  ]
+ },
+ {
+  "i": 98,
+  "start": 184.8,
+  "end": 185.8,
+  "n": 3,
+  "nvar": 1,
+  "text": "lakas ka BA kahit paano",
+  "conf": 0.95,
+  "variants": [
+   [
+    "lakaskabakahitpaano",
+    3
+   ]
+  ]
+ },
+ {
+  "i": 99,
+  "start": 186.0,
+  "end": 187.4,
+  "n": 3,
+  "nvar": 1,
+  "text": "lumakas PA ako DoC ah",
+  "conf": 0.94,
+  "variants": [
+   [
+    "lumakaspaakodocah",
+    3
+   ]
+  ]
+ },
+ {
+  "i": 100,
+  "start": 187.6,
+  "end": 188.6,
+  "n": 3,
+  "nvar": 1,
+  "text": "magana akong kumain ah",
+  "conf": 0.99,
+  "variants": [
+   [
+    "maganaakongkumainah",
+    3
+   ]
+  ]
+ },
+ {
+  "i": 101,
+  "start": 188.8,
+  "end": 189.8,
+  "n": 3,
+  "nvar": 1,
+  "text": "kumpara SA dati so",
+  "conf": 0.97,
+  "variants": [
+   [
+    "kumparasadatiso",
+    3
+   ]
+  ]
+ },
+ {
+  "i": 102,
+  "start": 190.0,
+  "end": 191.4,
+  "n": 4,
+  "nvar": 1,
+  "text": "dati eh minsan walang gana",
+  "conf": 0.94,
+  "variants": [
+   [
+    "datiehminsanwalanggana",
+    4
+   ]
+  ]
+ },
+ {
+  "i": 103,
+  "start": 191.6,
+  "end": 194.2,
+  "n": 7,
+  "nvar": 2,
+  "text": "so Hindi PA naman tayo totally magaling no",
+  "conf": 0.95,
+  "variants": [
+   [
+    "sohindipanamantayototallymagaling no",
+    6
+   ],
+   [
+    "sohindipanamantayototallymagalingno",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 104,
+  "start": 194.4,
+  "end": 194.6,
+  "n": 1,
+  "nvar": 1,
+  "text": "so ako Doc",
+  "conf": 0.92,
+  "variants": [
+   [
+    "soakodoc",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 105,
+  "start": 194.8,
+  "end": 195.8,
+  "n": 3,
+  "nvar": 1,
+  "text": "kasi talagang ah",
+  "conf": 0.99,
+  "variants": [
+   [
+    "kasitalagangah",
+    3
+   ]
+  ]
+ },
+ {
+  "i": 106,
+  "start": 196.0,
+  "end": 197.4,
+  "n": 4,
+  "nvar": 1,
+  "text": "SA atin ginagawa natin",
+  "conf": 0.97,
+  "variants": [
+   [
+    "saatinginagawanatin",
+    4
+   ]
+  ]
+ },
+ {
+  "i": 107,
+  "start": 197.6,
+  "end": 198.6,
+  "n": 3,
+  "nvar": 1,
+  "text": "ginagawa natin Yung paraan",
+  "conf": 0.99,
+  "variants": [
+   [
+    "ginagawanatinyungparaan",
+    3
+   ]
+  ]
+ },
+ {
+  "i": 108,
+  "start": 198.8,
+  "end": 202.2,
+  "n": 9,
+  "nvar": 3,
+  "text": "para umakyat Yung percentage man langnung",
+  "conf": 0.97,
+  "variants": [
+   [
+    "paraumakyatyungpercentagemanlangnung",
+    6
+   ],
+   [
+    "paraumakyatyungpercentagemanlangrung",
+    2
+   ],
+   [
+    "paraumakyatyungpercentagemanlang nung",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 109,
+  "start": 202.4,
+  "end": 203.8,
+  "n": 4,
+  "nvar": 1,
+  "text": "o Kung Hindi man mailis",
+  "conf": 0.97,
+  "variants": [
+   [
+    "okunghindimanmailis",
+    4
+   ]
+  ]
+ },
+ {
+  "i": 110,
+  "start": 204.0,
+  "end": 205.4,
+  "n": 4,
+  "nvar": 1,
+  "text": "malinis natin SAibang paraan",
+  "conf": 0.95,
+  "variants": [
+   [
+    "malinisnatinsaibangparaan",
+    4
+   ]
+  ]
+ },
+ {
+  "i": 111,
+  "start": 205.6,
+  "end": 206.2,
+  "n": 2,
+  "nvar": 1,
+  "text": "opo di naman",
+  "conf": 0.99,
+  "variants": [
+   [
+    "opodinaman",
+    2
+   ]
+  ]
+ },
+ {
+  "i": 112,
+  "start": 206.4,
+  "end": 207.8,
+  "n": 4,
+  "nvar": 1,
+  "text": "kita sinabi Yung tigil mo Yung dialysis",
+  "conf": 0.98,
+  "variants": [
+   [
+    "kitasinabiyungtigilmoyungdialysis",
+    4
+   ]
+  ]
+ },
+ {
+  "i": 113,
+  "start": 208.0,
+  "end": 210.2,
+  "n": 6,
+  "nvar": 2,
+  "text": "Hindi pero sabi ano",
+  "conf": 0.99,
+  "variants": [
+   [
+    "hindiperosabiano",
+    4
+   ],
+   [
+    "dibahindipono",
+    2
+   ]
+  ]
+ },
+ {
+  "i": 114,
+  "start": 210.4,
+  "end": 211.8,
+  "n": 4,
+  "nvar": 1,
+  "text": "tinigil mo Yung isang dialysis mo",
+  "conf": 0.99,
+  "variants": [
+   [
+    "tinigilmoyungisangdialysismo",
+    4
+   ]
+  ]
+ },
+ {
+  "i": 115,
+  "start": 212.0,
+  "end": 213.4,
+  "n": 4,
+  "nvar": 2,
+  "text": "minsan Po ah",
+  "conf": 0.99,
+  "variants": [
+   [
+    "minsanpoah",
+    2
+   ],
+   [
+    "minsanhe",
+    2
+   ]
+  ]
+ },
+ {
+  "i": 116,
+  "start": 213.6,
+  "end": 214.6,
+  "n": 3,
+  "nvar": 1,
+  "text": "he nakaya naman",
+  "conf": 0.97,
+  "variants": [
+   [
+    "henakayanaman",
+    3
+   ]
+  ]
+ },
+ {
+  "i": 117,
+  "start": 214.8,
+  "end": 216.2,
+  "n": 4,
+  "nvar": 1,
+  "text": "nakaya Po ah okay",
+  "conf": 0.97,
+  "variants": [
+   [
+    "nakayapoahokay",
+    4
+   ]
+  ]
+ },
+ {
+  "i": 118,
+  "start": 216.4,
+  "end": 219.4,
+  "n": 7,
+  "nvar": 1,
+  "text": "so anong masasabi mo sA mga viewers",
+  "conf": 0.95,
+  "variants": [
+   [
+    "soanongmasasabimosamgaviewers",
+    7
+   ]
+  ]
+ },
+ {
+  "i": 119,
+  "start": 219.6,
+  "end": 221.8,
+  "n": 6,
+  "nvar": 2,
+  "text": "Kung meron silang katulad ng kaso mo na",
+  "conf": 0.95,
+  "variants": [
+   [
+    "kungmeronsilangkatuladngkasomona",
+    5
+   ],
+   [
+    "kung meronsilangkatuladngkasomona problema",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 120,
+  "start": 222.0,
+  "end": 225.0,
+  "n": 6,
+  "nvar": 1,
+  "text": "Kung may katulad Po kayo SA kaso Ko",
+  "conf": 0.94,
+  "variants": [
+   [
+    "kungmaykatuladpokayosakasoko",
+    6
+   ]
+  ]
+ },
+ {
+  "i": 121,
+  "start": 225.2,
+  "end": 226.2,
+  "n": 3,
+  "nvar": 1,
+  "text": "punta lang Po kayo Kay Doc",
+  "conf": 0.94,
+  "variants": [
+   [
+    "puntalangpokayokaydoc",
+    3
+   ]
+  ]
+ },
+ {
+  "i": 122,
+  "start": 226.4,
+  "end": 228.2,
+  "n": 5,
+  "nvar": 1,
+  "text": "Dizon dito SA olongapo ah",
+  "conf": 0.97,
+  "variants": [
+   [
+    "dizonditosaolongapoah",
+    5
+   ]
+  ]
+ },
+ {
+  "i": 123,
+  "start": 228.4,
+  "end": 229.4,
+  "n": 3,
+  "nvar": 1,
+  "text": "si Lord naman Ang tumutulong",
+  "conf": 0.99,
+  "variants": [
+   [
+    "silordnamanangtumutulong",
+    3
+   ]
+  ]
+ },
+ {
+  "i": 124,
+  "start": 229.6,
+  "end": 231.4,
+  "n": 5,
+  "nvar": 1,
+  "text": "Hindi naman tayo tinuturuan lang natin no",
+  "conf": 0.97,
+  "variants": [
+   [
+    "hindinamantayotinuturuanlangnatinno",
+    5
+   ]
+  ]
+ },
+ {
+  "i": 125,
+  "start": 231.6,
+  "end": 233.8,
+  "n": 6,
+  "nvar": 1,
+  "text": "kasi ikaw nga SA bahay mo na ginagawa eh",
+  "conf": 0.94,
+  "variants": [
+   [
+    "kasiikawngasabahaymonaginagawaeh",
+    6
+   ]
+  ]
+ },
+ {
+  "i": 126,
+  "start": 234.0,
+  "end": 235.8,
+  "n": 4,
+  "nvar": 1,
+  "text": "di BA opo 00",
+  "conf": 0.88,
+  "variants": [
+   [
+    "dibaopo00",
+    4
+   ]
+  ]
+ },
+ {
+  "i": 127,
+  "start": 236.0,
+  "end": 237.0,
+  "n": 3,
+  "nvar": 1,
+  "text": "so Yung iba Po",
+  "conf": 0.94,
+  "variants": [
+   [
+    "soyungibapo",
+    3
+   ]
+  ]
+ },
+ {
+  "i": 128,
+  "start": 237.2,
+  "end": 240.2,
+  "n": 7,
+  "nvar": 1,
+  "text": "Yung iba tinuro namin para magawa mo SA bahay",
+  "conf": 0.96,
+  "variants": [
+   [
+    "yungibatinuronaminparamagawamosabahay",
+    7
+   ]
+  ]
+ },
+ {
+  "i": 129,
+  "start": 240.4,
+  "end": 242.2,
+  "n": 5,
+  "nvar": 1,
+  "text": "so l hope ituloy mo opo",
+  "conf": 0.94,
+  "variants": [
+   [
+    "solhopeituloymoopo",
+    5
+   ]
+  ]
+ },
+ {
+  "i": 130,
+  "start": 242.4,
+  "end": 244.2,
+  "n": 5,
+  "nvar": 1,
+  "text": "kasi Hindi PA totally malinis Ang lahat",
+  "conf": 0.98,
+  "variants": [
+   [
+    "kasihindipatotallymalinisanglahat",
+    5
+   ]
+  ]
+ },
+ {
+  "i": 131,
+  "start": 244.4,
+  "end": 245.4,
+  "n": 3,
+  "nvar": 1,
+  "text": "Hindi PA no opo",
+  "conf": 0.96,
+  "variants": [
+   [
+    "hindipanoopo",
+    3
+   ]
+  ]
+ },
+ {
+  "i": 132,
+  "start": 245.6,
+  "end": 247.4,
+  "n": 5,
+  "nvar": 1,
+  "text": "Kung sira Ang kidney gawan ng paraan",
+  "conf": 0.99,
+  "variants": [
+   [
+    "kungsiraangkidneygawanngparaan",
+    5
+   ]
+  ]
+ },
+ {
+  "i": 133,
+  "start": 247.6,
+  "end": 248.2,
+  "n": 2,
+  "nvar": 1,
+  "text": "no:opo",
+  "conf": 0.9,
+  "variants": [
+   [
+    "noopo",
+    2
+   ]
+  ]
+ },
+ {
+  "i": 134,
+  "start": 248.4,
+  "end": 249.4,
+  "n": 3,
+  "nvar": 1,
+  "text": "kumbaga Kung sira Ang Pinto",
+  "conf": 0.99,
+  "variants": [
+   [
+    "kumbagakungsiraangpinto",
+    3
+   ]
+  ]
+ },
+ {
+  "i": 135,
+  "start": 249.6,
+  "end": 251.8,
+  "n": 6,
+  "nvar": 1,
+  "text": "buksan Ang bintana Yun Yung ginagawa natin opo",
+  "conf": 0.97,
+  "variants": [
+   [
+    "buksanangbintanayunyungginagawanatinopo",
+    6
+   ]
+  ]
+ },
+ {
+  "i": 136,
+  "start": 252.0,
+  "end": 254.6,
+  "n": 6,
+  "nvar": 2,
+  "text": "doking kaya dapat palabasin mo SA mga bintana",
+  "conf": 0.97,
+  "variants": [
+   [
+    "dokingkayadapatpalabasinmosamgabintana",
+    5
+   ],
+   [
+    "dokingkayadapatpalabasinmosamgablntana",
+    1
+   ]
+  ]
+ },
+ {
+  "i": 137,
+  "start": 254.8,
+  "end": 256.2,
+  "n": 4,
+  "nvar": 1,
+  "text": "and sana pagpalain ka ng panginoon no",
+  "conf": 0.95,
+  "variants": [
+   [
+    "andsanapagpalainkangpanginoonno",
+    4
+   ]
+  ]
+ },
+ {
+  "i": 138,
+  "start": 256.4,
+  "end": 257.0,
+  "n": 2,
+  "nvar": 1,
+  "text": "salamat Po oh sige",
+  "conf": 0.97,
+  "variants": [
+   [
+    "salamatpoohsige",
+    2
+   ]
+  ]
+ },
+ {
+  "i": 139,
+  "start": 257.2,
+  "end": 258.6,
+  "n": 4,
+  "nvar": 1,
+  "text": "god bless salamat Po",
+  "conf": 0.99,
+  "variants": [
+   [
+    "godblesssalamatpo",
+    4
+   ]
+  ]
+ },
+ {
+  "i": 140,
+  "start": 258.8,
+  "end": 261.8,
+  "n": 8,
+  "nvar": 3,
+  "text": "COR.MAGSAYSAYDRIVE.EAST TAPINAG",
+  "conf": 0.9,
+  "variants": [
+   [
+    "cormagsaysaydriveeasttapinag",
+    4
+   ],
+   [
+    "cormagsaysaydriveeasttapinac",
+    3
+   ],
+   [
+    "gormagsaysaydriveeasttapinag",
+    1
+   ]
+  ]
+ }
+]

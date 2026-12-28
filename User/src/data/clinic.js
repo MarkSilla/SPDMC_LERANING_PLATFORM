@@ -15,17 +15,17 @@ export const clinicHours = [
   },
   {
     label: "Thursday",
-    time: "9:00 AM – 4:00 PM",
-    location: "Doctor at Quezon City location",
+    time: "Closed",
+    location: "",
     days: [4],
-    open: [9, 16],
+    open: null,
   },
   {
     label: "Friday",
-    time: "8:00 AM – 12:00 NN",
-    location: "Doctor at Quezon City location",
+    time: "Closed",
+    location: "",
     days: [5],
-    open: [8, 12],
+    open: null,
   },
   {
     label: "Saturday & Sunday",

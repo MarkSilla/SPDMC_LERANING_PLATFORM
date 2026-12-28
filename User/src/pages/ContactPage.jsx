@@ -1,135 +1,121 @@
-﻿import { useState } from "react";
-import { clinic } from "../data/clinic";
-import { api } from "../api/client";
+﻿import { clinic } from "../data/clinic";
 import HoursTable from "../components/clinic/HoursTable";
-import mainBuilding from "../assets/Main_Building.jpg";
+import clinicLocationImage from "../assets/Clinic_Loc.jpg";
+import shortLogo from "../assets/Short_Logo.png";
 
-export default function ContactPage() {
-  const [message, setMessage] = useState("");
-
-  const submit = async (event) => {
-    event.preventDefault();
-    try {
-      await api.post(
-        "/messages",
-        Object.fromEntries(new FormData(event.currentTarget)),
-      );
-      setMessage("Thanks. Your message was sent.");
-      event.currentTarget.reset();
-    } catch {
-      setMessage("We could not send your message. Please call the clinic.");
-    }
+function ContactIcon({ name }) {
+  const icons = {
+    location: <><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z" /><circle cx="12" cy="10" r="2.5" /></>,
+    directions: <><path d="M12 19V5" /><path d="m6 11 6-6 6 6" /></>,
+    clock: <><circle cx="12" cy="12" r="8.5" /><path d="M12 7v5l3 2" /></>,
+    phone: <path d="M7 3.5 4.5 5c-.9.5-.7 2.6.2 4.7 1.8 4.1 5.5 7.8 9.6 9.6 2.1.9 4.2 1.1 4.7.2l1.5-2.5-4.2-2.4-1.7 1.7a15 15 0 0 1-5.7-5.7l1.7-1.7L8.2 4.7Z" />,
+    email: <><rect x="3.5" y="5" width="17" height="14" rx="1.5" /><path d="m4 6 8 7 8-7" /></>,
   };
 
   return (
-    <main className="page contact contact-page">
-      <section className="contact-hero">
-        <div className="contact-intro">
-          <small>CONTACT SPDMC</small>
-          <h1>Get in touch with our clinic.</h1>
-          <p className="contact-lead">
-            Our team is here to help with clinic visits, hours, and general
-            questions. Reach out or find us in Olongapo City.
-          </p>
+    <span className="inline-flex size-10 shrink-0 items-center justify-center rounded-full bg-[#1F5E37] text-white" aria-hidden="true">
+      <svg className="size-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+        {icons[name]}
+      </svg>
+    </span>
+  );
+}
 
-          <div className="contact-info-list">
-            <a href="tel:09914206287">
-              <span>Call the clinic</span>
-              <strong>{clinic.phone}</strong>
+export default function ContactPage() {
+  return (
+    <main className="contact-page min-h-[65vh] w-full bg-[#f8f7f2] text-[#21352a]">
+      <section className="contact-hero relative isolate -mt-[80px] flex min-h-[320px] w-full items-end overflow-hidden bg-[#163c23] md:-mt-[88px] sm:min-h-[340px] md:min-h-[360px]">
+        <img className="absolute inset-0 size-full object-cover object-[center_54%]" src={clinicLocationImage} alt="" aria-hidden="true" fetchPriority="high" />
+        <span className="absolute inset-0 bg-gradient-to-r from-[#102719]/90 via-[#102719]/65 to-[#102719]/20" aria-hidden="true" />
+        <div className="relative z-10 w-full px-4 pt-24 pb-10 text-left sm:px-6 md:px-8 md:py-12 lg:px-12">
+          <small className="text-[11px] font-bold tracking-[0.13em] text-white/85">VISIT THE CLINIC</small>
+          <h1 className="mb-0 mt-1.5 font-serif text-[clamp(27px,3.2vw,40px)] font-medium leading-tight text-white">Care, close to home.</h1>
+          <p className="mb-5 mt-3 max-w-[680px] text-base leading-[1.7] text-white/90">{clinic.address}</p>
+          <a
+            className="inline-flex min-h-11 items-center gap-2 rounded-[7px] bg-white px-4 py-3 text-sm font-semibold text-[#234d2d] shadow-lg transition-colors hover:bg-[#eef5eb] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+            target="_blank"
+            rel="noreferrer"
+            href={`https://www.google.com/maps/dir/?api=1&destination=${clinic.coordinates}`}
+          >
+            Plan your visit <span aria-hidden="true">→</span>
+          </a>
+        </div>
+        <nav aria-label="Breadcrumb" className="absolute bottom-3 left-3 z-10 text-[11px] text-white/80 sm:bottom-4 sm:left-5">
+          <a className="transition-colors hover:text-white" href="/">Home</a>
+          <span className="px-2 text-white/60" aria-hidden="true">/</span>
+          <span className="font-medium text-white" aria-current="page">Contact</span>
+        </nav>
+      </section>
+
+      <section className="w-full bg-[#f8f7f2] px-4 py-8 text-[#21352a] sm:px-6 md:px-8 md:py-10" aria-labelledby="contact-location-title">
+        <div className="grid w-full grid-cols-1 items-start gap-7 lg:grid-cols-2 lg:gap-10">
+          <div className="min-w-0">
+            <h2 className="mb-2 mt-0 font-serif text-[clamp(26px,3.2vw,38px)] font-medium leading-tight" id="contact-location-title">Visit us in Olongapo City</h2>
+            <div className="flex items-start gap-3">
+              <ContactIcon name="location" />
+              <p className="mb-2 mt-0 pt-1 text-[15px] leading-relaxed sm:text-base">{clinic.address}</p>
+            </div>
+            <a
+              className="mt-1 inline-flex min-h-11 items-center gap-3 text-sm font-medium text-spdmc-dark underline decoration-[#9bb99e] underline-offset-4 hover:text-[#123d23]"
+              href={`https://www.google.com/maps/dir/?api=1&destination=${clinic.coordinates}`}
+              target="_blank"
+              rel="noreferrer"
+            >
+              <ContactIcon name="directions" />
+              Get directions
             </a>
-            <a href={`mailto:${clinic.email}`}>
-              <span>Email</span>
-              <strong>{clinic.email}</strong>
-            </a>
-            <div className="contact-address">
-              <span>Visit</span>
-              <strong>{clinic.address}</strong>
+
+            <div className="mt-5 border-t border-[#cbd8cc] pt-5">
+              <HoursTable variant="plain" icon={<ContactIcon name="clock" />} />
+            </div>
+
+            <div className="mt-5 flex flex-col text-sm sm:flex-row sm:items-center sm:gap-8">
+              <a className="inline-flex min-h-11 items-center gap-3 text-spdmc-dark underline decoration-[#9bb99e] underline-offset-4 hover:text-[#123d23]" href={`tel:${clinic.phone.replaceAll(" ", "")}`}>
+                <ContactIcon name="phone" />
+                {clinic.phone}
+              </a>
+              <a className="inline-flex min-h-11 items-center gap-3 break-all text-spdmc-dark underline decoration-[#9bb99e] underline-offset-4 hover:text-[#123d23]" href={`mailto:${clinic.email}`}>
+                <ContactIcon name="email" />
+                {clinic.email}
+              </a>
             </div>
           </div>
 
-          <a
-            className="button contact-directions"
-            target="_blank"
-            rel="noreferrer"
-            href={`https://www.google.com/maps/dir/?api=1&destination=${clinic.coordinates}`}
-          >
-            Get directions <span aria-hidden="true">&rarr;</span>
-          </a>
-        </div>
-
-      </section>
-
-      <section className="contact-map-section">
-        <div className="contact-map-heading">
-          <div>
-            <small>FIND SPDMC</small>
-            <h2>Visit us in Olongapo City.</h2>
-          </div>
-          <a
-            className="contact-map-link"
-            href={`https://www.google.com/maps/dir/?api=1&destination=${clinic.coordinates}`}
-            target="_blank"
-            rel="noreferrer"
-          >
-            Open directions <span aria-hidden="true">â†’</span>
-          </a>
-        </div>
-        <div className="contact-map-grid">
           <iframe
+            className="block h-[300px] w-full border-0 bg-[#e2e5e1] sm:h-[360px] lg:h-full lg:min-h-[480px]"
             title="Map showing the SPDMC clinic location"
             loading="lazy"
-            src={`https://www.google.com/maps?q=${clinic.coordinates}&output=embed`}
+            src={`https://maps.google.com/maps?q=${clinic.coordinates}&z=16&output=embed`}
             referrerPolicy="no-referrer-when-downgrade"
           />
-          <img
-            src={mainBuilding}
-            alt="Main building containing the SPDMC clinic"
-            loading="lazy"
-          />
         </div>
       </section>
 
-      <section className="contact-details-grid" aria-label="Clinic information">
-        <div className="contact-hours-panel">
-          <HoursTable />
-        </div>
-
-        <form className="contact-form" onSubmit={submit}>
-          <div className="contact-form-heading">
-            <small>WE'RE HERE TO HELP</small>
-            <h2>Send a message</h2>
-            <p>Leave a note and the clinic team will get back to you.</p>
+      <section className="relative isolate w-full overflow-hidden border-t border-white/15 bg-[#1F5E37] px-4 py-8 text-white sm:px-6 md:px-8 md:py-10" aria-labelledby="contact-form-title">
+        <img
+          className="pointer-events-none absolute left-1/2 top-1/2 h-24 w-24 -translate-x-1/2 -translate-y-1/2 object-contain opacity-[0.1] md:h-32 md:w-32"
+          src={shortLogo}
+          alt=""
+          aria-hidden="true"
+        />
+        <div className="relative z-10 grid w-full grid-cols-1 gap-6 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:gap-12">
+          <div>
+            <h2 className="mb-2 mt-0 font-serif text-[clamp(26px,3.2vw,38px)] font-medium leading-tight text-white" id="contact-form-title">Send a message</h2>
+            <p className="m-0 max-w-[380px] text-[15px] leading-relaxed text-white/85 sm:text-base">Leave a note and the clinic team will get back to you.</p>
           </div>
-          <label>
-            Name
-            <input required name="name" maxLength="100" autoComplete="name" />
-          </label>
-          <label>
-            Email
-            <input
-              required
-              type="email"
-              name="email"
-              maxLength="254"
-              autoComplete="email"
-            />
-          </label>
-          <label>
-            Message
-            <textarea required name="message" maxLength="2000" rows="5" />
-          </label>
-          <button className="button" type="submit">
-            Send message
-          </button>
-          {message && (
-            <p className="contact-form-status" role="status">
-              {message}
+          <div className="flex min-w-0 flex-col items-start gap-4">
+            <p className="m-0 max-w-[540px] text-[15px] leading-relaxed text-white/85 sm:text-base">
+              Your email app will open with the clinic address and a subject line ready. Add your message and send it when you’re ready.
             </p>
-          )}
-        </form>
+            <a
+              className="inline-flex min-h-11 items-center justify-center gap-2 rounded-md bg-white px-5 py-2.5 text-sm font-semibold text-[#1F5E37] transition-colors hover:bg-[#eaf4e9] focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-white"
+              href={`mailto:${clinic.email}?subject=${encodeURIComponent("Clinic inquiry")}`}
+            >
+              Email the clinic <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
       </section>
-
-      
     </main>
   );
 }

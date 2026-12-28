@@ -19,19 +19,19 @@ export default function AdminLoginPage() {
     }
   };
   return (
-    <main className="page narrow">
-      <h1>Staff sign in</h1>
-      <form onSubmit={submit}>
-        <label>
+    <main className="mx-auto min-h-[65vh] w-full max-w-[700px] px-3 py-12 sm:px-5 md:py-[70px]">
+      <h1 className="my-5 font-serif text-[clamp(38px,5vw,60px)] font-medium leading-[1.1] tracking-[-0.03em]">Staff sign in</h1>
+      <form className="grid gap-4 rounded-xl border border-[#e8eee9] bg-white p-6" onSubmit={submit}>
+        <label className="block text-[13px] text-[#405146]">
           Email
-          <input name="email" type="email" required />
+          <input className="my-1.5 mb-4 w-full rounded-md border border-[#dce5dd] p-3 focus:border-spdmc-green focus:outline-2 focus:outline-[#22a12e]/25" name="email" type="email" required />
         </label>
-        <label>
+        <label className="block text-[13px] text-[#405146]">
           Password
-          <input name="password" type="password" required />
+          <input className="my-1.5 mb-4 w-full rounded-md border border-[#dce5dd] p-3 focus:border-spdmc-green focus:outline-2 focus:outline-[#22a12e]/25" name="password" type="password" required />
         </label>
-        <p>{error}</p>
-        <button className="button">Sign in</button>
+        <p className="m-0 text-sm text-red-700">{error}</p>
+        <button className="mt-2 inline-block w-max rounded-[7px] bg-spdmc-green px-[18px] py-[13px] text-sm font-semibold text-white">Sign in</button>
       </form>
     </main>
   );

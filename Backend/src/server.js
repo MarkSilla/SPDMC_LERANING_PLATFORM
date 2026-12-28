@@ -11,7 +11,6 @@ const adminVideoRoutes = require("./routes/adminVideos");
 const galleryRoutes = require("./routes/gallery");
 const adminGalleryRoutes = require("./routes/adminGallery");
 const highlightRoutes = require("./routes/highlights");
-const adminHighlightRoutes = require("./routes/adminHighlights");
 
 const Message = require("./models/Message");
 const Video = require("./models/Video");
@@ -96,7 +95,6 @@ app.use("/api/admin/videos", adminVideoRoutes);
 app.use("/api/gallery", galleryRoutes);
 app.use("/api/admin/gallery", adminGalleryRoutes);
 app.use("/api/highlights", highlightRoutes);
-app.use("/api/admin/highlights", adminHighlightRoutes);
 
 // Categories Route
 app.get("/api/categories", async (req, res, next) => {
