@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { api } from "../api/client";
 import clinicSign from "../assets/Green SPDMC Medical Clinic Sign.png";
-import spdmcLogo from "../assets/SPDMC_LOGO.png";
+import spdmcLogo from "../assets/Short_Logo.png";
 import useBodyScrollLock from "../hooks/useBodyScrollLock";
 import ContactCallout from "../components/layout/ContactCallout";
 import ExpandableCategoryFilters from "../components/layout/ExpandableCategoryFilters";
@@ -32,6 +32,15 @@ export default function HealthAwarenessPage() {
       )
       .finally(() => setLoading(false));
   }, []);
+
+  useEffect(() => {
+    if (!selected) return undefined;
+    const closeOnEscape = (event) => {
+      if (event.key === "Escape") setSelected(null);
+    };
+    window.addEventListener("keydown", closeOnEscape);
+    return () => window.removeEventListener("keydown", closeOnEscape);
+  }, [selected]);
 
   const categories = useMemo(
     () => ["All topics", ...new Set(posts.map((post) => post.category))],
@@ -147,14 +156,14 @@ export default function HealthAwarenessPage() {
 
       {selected && (
         <div
-          className="fixed inset-0 z-[100] grid place-items-center bg-black/70 p-3 backdrop-blur-sm sm:p-6"
+          className="fixed inset-0 z-[1000] grid place-items-center overflow-auto overscroll-contain bg-[#0c140ec7] p-6 max-[760px]:overflow-hidden max-[760px]:p-0"
           role="presentation"
           onMouseDown={(event) =>
             event.target === event.currentTarget && setSelected(null)
           }
         >
           <section
-            className="relative grid h-[min(92dvh,900px)] w-full max-w-6xl grid-cols-1 overflow-hidden rounded-xl bg-white shadow-2xl md:grid-cols-2"
+            className="relative mx-auto grid min-h-0 h-[min(92dvh,1000px)] max-h-[calc(100dvh-48px)] w-full max-w-[1480px] grid-cols-[minmax(0,1.5fr)_minmax(300px,0.8fr)] grid-rows-[minmax(0,1fr)] overflow-hidden rounded-2xl border border-[#e8eee9] bg-white shadow-[0_18px_50px_rgba(24,65,35,0.1)] max-[900px]:h-[min(86dvh,900px)] max-[900px]:max-h-[calc(100dvh-48px)] max-[900px]:grid-cols-1 max-[900px]:grid-rows-[minmax(0,1.15fr)_minmax(0,0.85fr)] max-[760px]:h-dvh max-[760px]:max-h-dvh max-[760px]:w-screen max-[760px]:grid-rows-[minmax(0,1fr)_minmax(180px,34dvh)] max-[760px]:rounded-none max-[760px]:border-0"
             role="dialog"
             aria-modal="true"
             aria-labelledby="awareness-modal-title"
@@ -167,22 +176,27 @@ export default function HealthAwarenessPage() {
             >
               ×
             </button>
-            <div className="grid min-h-0 place-items-center overflow-hidden bg-[#101411] p-3 sm:p-6">
-              <img className="max-h-full max-w-full object-contain" src={selected.imageUrl} alt={selected.altText} />
+            <div className="grid h-full min-h-0 min-w-0 place-items-center overflow-hidden bg-[#10241a] p-[clamp(16px,2.5vw,30px)] max-[900px]:p-[14px] max-[760px]:px-3 max-[760px]:py-4">
+              <img
+                className="block h-auto w-auto max-w-full object-contain max-[900px]:h-full max-[900px]:w-full"
+                style={{ maxHeight: "min(calc(92dvh - 108px), 940px)" }}
+                src={selected.imageUrl}
+                alt={selected.altText}
+              />
             </div>
-            <div className="min-h-0 overflow-y-auto p-5 sm:p-7">
-              <div className="mb-5 flex items-center gap-3 border-b border-[#e8eee9] pb-4">
-                <img className="h-[38px] w-[100px] shrink-0 object-contain" src={spdmcLogo} alt="SPDMC" />
-                <span className="text-xs font-medium text-[#405146]">
-                  Samuel P. Dizon Medical Clinic
-                  <small className="mt-1 block text-[10px] text-[#6e7a72]">Integrative Medicine &amp; Wellness Center</small>
+            <div className="awareness-modal-copy min-h-0 min-w-0 h-full overflow-y-auto overscroll-contain border-l border-[#e8eee9] p-[clamp(24px,3vw,42px)] max-[900px]:mx-auto max-[900px]:h-full max-[900px]:w-full max-[900px]:max-w-[900px] max-[900px]:border-l-0 max-[900px]:border-t max-[900px]:p-6 max-[760px]:max-w-none max-[760px]:px-5 max-[760px]:pt-6 max-[760px]:pb-[max(24px,env(safe-area-inset-bottom))]">
+              <div className="mb-6 flex items-center gap-3 border-b border-[#e8eee9] pb-[17px]">
+                <img className="size-[46px] shrink-0 rounded-full border border-[#e2ece3] bg-[#f5faf5] object-contain p-1" src={spdmcLogo} alt="SPDMC" />
+                <span>
+                  <strong className="block text-[13px] text-[#21352a]">Samuel P. Dizon Medical Clinic</strong>
+                  <small className="text-[11px] leading-relaxed text-[#6e7a72]">Integrative Medicine &amp; Wellness Center</small>
                 </span>
               </div>
-              <span className="text-[11px] font-bold uppercase tracking-[0.06em] text-spdmc-dark">{selected.category}</span>
-              <h2 className="my-3 font-serif text-2xl font-medium text-[#21352a]" id="awareness-modal-title">{selected.title}</h2>
+              <small className="mb-2.5 inline-block text-xs font-bold uppercase tracking-[0.05em] text-spdmc-green">{selected.category}</small>
+              <h2 className="mb-4 mt-0 font-serif text-[clamp(28px,3.4vw,40px)] font-medium leading-[1.15] text-spdmc-dark" id="awareness-modal-title">{selected.title}</h2>
               {selected.description && (
                 <>
-                  <p className={`text-sm leading-[1.7] text-[#6e7a72] ${captionExpanded ? "" : "line-clamp-4"}`}>
+                  <p className={`whitespace-pre-line leading-[1.75] text-[#6e7a72] ${captionExpanded ? "" : "line-clamp-3 overflow-hidden"}`}>
                     {selected.description}
                   </p>
                   {selected.description.length > 180 && (
